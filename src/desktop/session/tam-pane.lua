@@ -150,8 +150,49 @@ tp.bind("Meta+slash", tp.dsp.spawn("tam-hyprland-monitor-scaling up"), { desc = 
 tp.bind("Meta+Ctrl+slash", tp.dsp.spawn("tam-hyprland-monitor-scaling down"), { desc = "Monitor scaling down" })
 
 -- Universal clipboard shortcuts (synthesized with explicit modifiers).
-tp.bind("Meta+c", tp.dsp.send_key("Ctrl+c"), { desc = "Universal copy" })
-tp.bind("Meta+v", tp.dsp.send_key("Ctrl+v"), { desc = "Universal paste" })
+-- Terminals receive Ctrl+Shift+C / Ctrl+Shift+V so CLIPBOARD copy/paste works
+-- natively in tam-last, foot, and other Wayland terminals without sending
+-- SIGINT or raw Ctrl+V to foreground commands.
+local focused_app_id = nil
+tp.on("window.focus", function(ev)
+  focused_app_id = ev.focused and ev.app_id or nil
+end)
+
+local terminal_app_ids = {
+  ["Alacritty"] = true,
+  ["kitty"] = true,
+  ["com.mitchellh.ghostty"] = true,
+  ["foot"] = true,
+  ["org.codeberg.dnkl.foot"] = true,
+  ["wezterm"] = true,
+  ["tam-last"] = true,
+}
+
+local function focused_is_terminal()
+  local app_id = focused_app_id
+  if tp.focused_window then
+    local win = tp.focused_window()
+    app_id = win and win.app_id or nil
+  end
+  if not app_id or app_id == "" then
+    return false
+  end
+  return terminal_app_ids[app_id] == true
+    or app_id:match("^org%.tamlinux%.") ~= nil
+    or app_id:match("^TUI%.") ~= nil
+end
+
+local send_ctrl_c = tp.dsp.send_key("Ctrl+c")
+local send_ctrl_v = tp.dsp.send_key("Ctrl+v")
+local send_term_c = tp.dsp.send_key("Ctrl+Shift+c")
+local send_term_v = tp.dsp.send_key("Ctrl+Shift+v")
+
+tp.bind("Meta+c", function()
+  if focused_is_terminal() then send_term_c() else send_ctrl_c() end
+end, { desc = "Universal copy" })
+tp.bind("Meta+v", function()
+  if focused_is_terminal() then send_term_v() else send_ctrl_v() end
+end, { desc = "Universal paste" })
 tp.bind("Meta+x", tp.dsp.send_key("Ctrl+x"), { desc = "Universal cut" })
 tp.bind("Meta+Ctrl+v", tp.dsp.spawn("tam-shell clipboard toggle"), { desc = "Clipboard manager" })
 
