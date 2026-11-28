@@ -83,7 +83,7 @@ static const char *sample_menu =
 	"{\"id\":\"desktop\",\"category\":\"Graphical Desktop\","
 	"\"label\":\"Start graphical desktop shell\",\"check\":\"tam-desktop\","
 	"\"argv\":[\"tam-desktop\"],"
-	"\"description\":\"Leave the text shell and start the Tamlinux Hyprland desktop\"},"
+	"\"description\":\"Leave the text shell and start the Tamlinux tam-pane desktop\"},"
 	"{\"id\":\"hi\",\"category\":\"Orientation & Learning\","
 	"\"label\":\"Welcome to Tamlinux\",\"check\":\"tam\","
 	"\"argv\":[\"tam\",\"hi\"],"
@@ -280,6 +280,10 @@ static void test_packaged_menu_file(void)
 	expect_eq("14 activities", (int)menu.count, 14);
 	expect_streq("desktop first", menu.items[0].id, "desktop");
 	expect_streq("desktop argv", menu.items[0].argv[0], "tam-desktop");
+	expect_true("desktop desc mentions tam-pane",
+		    strstr(menu.items[0].description, "tam-pane") != NULL);
+	expect_true("desktop desc omits Hyprland",
+		    strstr(menu.items[0].description, "Hyprland") == NULL);
 	expect_streq("guide second", menu.items[1].id, "tam-guide");
 	expect_streq("guide argv", menu.items[1].argv[1], "show");
 	expect_streq("glossary argv", menu.items[3].argv[2], "glossary");

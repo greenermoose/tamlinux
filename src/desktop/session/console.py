@@ -11,18 +11,18 @@ import time
 
 
 COMPOSITORS = ("Hyprland", "tam-pane")
-DEFAULT_SESSION = "hyprland"
+DEFAULT_SESSION = "tam-pane"
 SESSION_ENDPOINTS = {
     "hyprland": "tam-hyprland-session",
     "tam-pane": "tam-pane-session",
     "pane": "tam-pane-session",
 }
 USAGE = "\n".join((
-    "Usage: tam-desktop [hyprland|tam-pane]",
+    "Usage: tam-desktop [tam-pane|hyprland]",
     "Start the installed Tamlinux desktop from your local text login.",
-    "  tam-desktop           Start the default desktop (Hyprland)",
+    "  tam-desktop           Start the default desktop (tam-pane)",
+    "  tam-desktop tam-pane  Start the tam-pane session (alias: pane)",
     "  tam-desktop hyprland  Start the Hyprland recovery session",
-    "  tam-desktop tam-pane  Start the tam-pane trial session (alias: pane)",
 ))
 
 

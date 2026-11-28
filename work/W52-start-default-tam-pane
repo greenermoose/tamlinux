@@ -1,0 +1,45 @@
+W52 DEFAULT START AND TAM-DESKTOP TO TAM-PANE
+
+Date: 2026-11-28
+AI harness: agy 1.5.19
+AI model: Gemini 4 Neon (Medium)
+Commits: the commit that adds this record
+Continues: W51
+
+GUIDANCE
+
+  Fred: "/plan Make start default to starting the tam-pane desktop"
+  Followed by plan clarifications (switch both bare tam-desktop and start
+  to default to tam-pane, keep a single desktop entry in start, update
+  tam knowledge/desktop/session/start.html together), "/plan show me your
+  plan in tam-view", and "Approved. Proceed."
+
+DONE
+
+  - Switched DEFAULT_SESSION in src/desktop/session/console.py from
+    hyprland to tam-pane and updated --help usage in console.py and
+    src/desktop/session/desktop to list tam-pane as the default and
+    hyprland as the explicit recovery session.
+  - Updated src/commands/start/menu.json item a ("desktop") description
+    to "Leave the text shell and start the Tamlinux tam-pane desktop"
+    (keeping argv ["tam-desktop"] and a single Graphical Desktop entry)
+    and bumped src/commands/start/VERSION from 0.3.2 to 0.3.3.
+  - Updated tests/test_console_desktop.py (bare tam-desktop now selects
+    tam-pane-session; updated --help assertions) and
+    src/commands/start/tests/test_start.c (verified desktop description
+    mentions tam-pane and omits Hyprland).
+  - Verified:
+    - make -C src/commands/start check: all passed (start 0.3.3)
+    - unittest test_console_desktop.py: 13/13 OK
+    - unittest test_tam_pane_battery.py: 3/3 OK
+
+FAILED
+
+  - Nothing.
+
+HANDOFF
+
+  - Companion tam corpus update (0.141.1, desktop/session/start.html)
+    lands on tam dev in the same session.
+  - No Test, Run, or Release action was taken; awaits Fred's candidate
+    instruction.

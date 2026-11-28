@@ -3,10 +3,18 @@ WHATNOW
 What tamlinux is doing now and what comes next. Read this first; revise
 it at the end of every session (work/README-work).
 
-Updated: 2026-11-28, with W51
+Updated: 2026-11-28, with W52
 
 
 STATE
+
+  Switched bare tam-desktop and the start activities menu to default to
+  tam-pane on dev (W52): console.py now sets DEFAULT_SESSION = "tam-pane"
+  (keeping tam-desktop hyprland for recovery), desktop and console.py
+  --help show tam-pane as default, start/menu.json item a describes the
+  tam-pane desktop (start 0.3.3), and unit tests in test_console_desktop.py
+  (13/13), test_tam_pane_battery.py (3/3), and src/commands/start check
+  pass.
 
   Prepared Tamlinux 0.7.7 (Northern Torch) source-install packaging on dev
   (W51): updated tam-pane to 0.4.5+ (3343910, P5 frame-clock animations

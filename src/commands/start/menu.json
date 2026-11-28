@@ -5,7 +5,7 @@
     "label": "Start graphical desktop shell",
     "check": "tam-desktop",
     "argv": ["tam-desktop"],
-    "description": "Leave the text shell and start the Tamlinux Hyprland desktop"
+    "description": "Leave the text shell and start the Tamlinux tam-pane desktop"
   },
   {
     "id": "tam-guide",
