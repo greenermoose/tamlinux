@@ -3,10 +3,21 @@ WHATNOW
 What tamlinux is doing now and what comes next. Read this first; revise
 it at the end of every session (work/README-work).
 
-Updated: 2026-11-28, with W52
+Updated: 2026-11-28, with W53
 
 
 STATE
+
+  Prepared Tamlinux 0.7.8 (Northern Torch) source-install packaging on dev
+  (W53): ships tamlinux 21a3b3f (default bare tam-desktop and start 0.3.3 to
+  tam-pane, keeping tam-desktop hyprland for recovery) and Makefile
+  DELIVERY_OUT support, updates libtam to 0.15.2 (facae66, wrap long table
+  cells in libtam-render), tam-knox to 1.1.7 (63f06d4), tam-last to 0.3.2
+  (845a159, 0.3.1 polish + 0.3.2 window header bar, scrollback badge, and
+  close button), tam-clam to 0.4.1 (b71623a, POSIX shell options -v/-b/-h/
+  ignoreeof), and tam (d76a84d, command 0.72.0 / corpus 0.141.1), while
+  holding tam-keys at 0.1.9 (95321c7) during codex's active 0.2.0 Ta trial,
+  and bumped VERSION/CHANGELOG.md to 0.7.8.
 
   Switched bare tam-desktop and the start activities menu to default to
   tam-pane on dev (W52): console.py now sets DEFAULT_SESSION = "tam-pane"

@@ -16,7 +16,7 @@ verify:
 	/usr/bin/python3 -I -B $(SOURCE_INSTALL) verify --repos "$(REPOS)" --work "$(SOURCE_BUILD)" $(if $(SOURCE_ROOT),--root "$(SOURCE_ROOT)")
 
 source-delivery:
-	@/usr/bin/python3 -I -B $(SOURCE_INSTALL) delivery --repos "$(REPOS)" --work "$(SOURCE_BUILD)"
+	@/usr/bin/python3 -I -B $(SOURCE_INSTALL) delivery --repos "$(REPOS)" --work "$(SOURCE_BUILD)" $(if $(DELIVERY_OUT),> "$(DELIVERY_OUT)")
 
 install:
 ifneq ($(strip $(SOURCE_PLAN)),)

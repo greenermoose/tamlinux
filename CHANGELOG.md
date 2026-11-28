@@ -6,6 +6,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.7.8]
+
+- Default bare `tam-desktop` and `start` (v0.3.3, item `a`) to `tam-pane`, keeping `tam-desktop hyprland` available for recovery (`21a3b3f`), and support `DELIVERY_OUT` in `Makefile` `source-delivery` to prevent GNU Make directory banners from corrupting delivery manifests.
+- Upgrade `libtam` to `0.15.2` (`facae66`): wrap long Markdown and HTML table cells across multiple lines in `libtam-render` while preserving inline styles and hyperlinks instead of truncating with ellipses.
+- Upgrade `tam-knox` to `1.1.7` (`63f06d4`): rebuild against `libtam 0.15.2` for wrapped table cells with regression coverage.
+- Upgrade `tam-last` to `0.3.2` (`845a159`): add daily-use polish (`0.3.1`: procedural Powerline/git/sextant symbols, OSC 9;4 top-edge progress strip, `Ctrl+Shift+S` scrollback UTF-8 save, foreground-process `confirm-close` guard) and a theme-aware client-side header bar (`0.3.2`: live OSC/`/proc` title, `↑N` scrollback badge, procedural `×` close button, `header = yes|no`).
+- Upgrade `tam-clam` to `0.4.1` (`b71623a`): record Tamlinux 0.7.0 dogfooding (`0.4.0`) and implement remaining POSIX.1-2024 shell options (`-v`/`verbose`, `-b`/`notify`, `-h`/`hashall`, `-o ignoreeof`).
+- Update `tam` (`d76a84d`, command `0.72.0`, corpus `0.141.1`): update `tam-start` guide sample output and refresh corpus indexes to match `start 0.3.3` defaulting to `tam-pane`.
+
 ## [0.7.7]
 
 - Upgrade `tam-pane` to `0.4.5` (`3343910`): add P5 frame-clock animations and battery gate (`0.4.4`, off by default), drop-to-split for Meta-dragged tiled windows (`0.4.5`), and `tp.focused_window()` in the Lua API.

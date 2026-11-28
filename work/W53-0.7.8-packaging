@@ -1,0 +1,44 @@
+W53 PACKAGE TAMLINUX 0.7.8
+
+Date: 2026-11-28
+AI harness: agy
+AI model: Gemini 4 Neon (Medium)
+Commits: pending
+Continues: W52
+
+GUIDANCE
+
+  Fred: "Decide what we should include in Tamlinux 0.7.8. Are there any
+  bugs we should fix or programs we should upgrade? Decide what to do next
+  and get it done." (Plan approved 2026-11-28: keep default desktop switch
+  to tam-pane, generate Bosgame VT bump scripts, keep Arch/Mise updates
+  separate.)
+
+DONE
+
+  - Fixed malformed tamlinux-packages/deliveries/tamlinux-0.7.7.json
+    (stripped GNU Make directory banners that broke fred-tamlinux-status)
+    and added DELIVERY_OUT support to Makefile source-delivery.
+  - Updated components.lock pins for libtam 0.15.2 (facae66: wrap long
+    table cells in libtam-render), tam-knox 1.1.7 (63f06d4: wrapped table
+    cells via libtam 0.15.2), tam-last 0.3.2 (845a159: 0.3.1 daily-use
+    polish + 0.3.2 window header bar, scrollback badge, close button),
+    tam-clam 0.4.1 (b71623a: 0.4.0 dogfooding record + remaining POSIX
+    shell options), and tam 0.72.0 / corpus 0.141.1 (d76a84d: tam-start
+    guide sample output for tam-pane default).
+  - Carried forward six sibling pins from 0.7.7 (tam-pane, tam-hide,
+    tam-keys held at 0.1.9 due to active codex 0.2.0 Ta trial claim,
+    tam-edit, tam-data, tam-view, tamlinux-tools).
+  - Bumped VERSION to 0.7.8 and added the 0.7.8 section to CHANGELOG.md,
+    shipping tamlinux 21a3b3f (default tam-desktop and start to tam-pane).
+
+FAILED
+
+  - Nothing.
+
+HANDOFF
+
+  - Stage 0.7.8 with make source / make preflight, record
+    deliveries/tamlinux-0.7.8.json cleanly, run component, frozen product,
+    and isolated 0.7.7 -> 0.7.8 -> 0.7.7 rehearsal suites, and prepare
+    Bosgame Test scripts awaiting Fred's Test 0.7.8 approval.
