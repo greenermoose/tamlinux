@@ -3,10 +3,18 @@ WHATNOW
 What tamlinux is doing now and what comes next. Read this first; revise
 it at the end of every session (work/README-work).
 
-Updated: 2026-11-27, with W49
+Updated: 2026-11-28, with W50
 
 
 STATE
+
+  Prepared Tamlinux 0.7.6 (Northern Torch) source-install wiring on dev
+  (W50): added tam-keys 0.1.9 (95321c7) with efl prerequisite in
+  arch-packages/preflight.py/verify.py, updated tam-pane to 0.4.3
+  (9688bc8, zwp_keyboard_shortcuts_inhibit_manager_v1 + P5 blur +
+  opening-key chord confirmation), updated tam-knox to 1.1.5 (912f284,
+  guidance sorting/grouping/refresh), and bumped VERSION/CHANGELOG.md to
+  0.7.6.
 
   Wired tam-menu-keybindings and src/desktop/session/tam-pane.lua to
   launch the new EFL Keybinding Explorer (tam-keys) centered as a

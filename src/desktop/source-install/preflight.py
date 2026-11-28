@@ -24,6 +24,8 @@ BUILD_HEADERS = (
     ("wayland-protocols", None, "wayland-protocols"),
     ("wlroots-0.20", "wlr/version.h", "wlroots0.20"),
     ("xkbcommon", "xkbcommon/xkbcommon.h", "libxkbcommon"),
+    ("elementary", "Elementary.h", "efl"),
+    ("ecore-wl2", "Ecore_Wl2.h", "efl"),
     (None, "magic.h", "file"),
 )
 
@@ -50,6 +52,8 @@ RUNTIME_FILES = {
     "usr/lib/libwayland-server.so.0": "wayland",
     "usr/lib/libwlroots-0.20.so": "wlroots0.20",
     "usr/lib/libxkbcommon.so.0": "libxkbcommon",
+    "usr/lib/libelementary.so.1": "efl",
+    "usr/lib/libecore_wl2.so.1": "efl",
     "usr/lib/xdg-desktop-portal": "xdg-desktop-portal",
     "usr/lib/xdg-desktop-portal-gtk": "xdg-desktop-portal-gtk",
     "usr/lib/xdg-desktop-portal-wlr": "xdg-desktop-portal-wlr",

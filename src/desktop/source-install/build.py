@@ -15,7 +15,7 @@ from transaction import PAYLOAD_CURRENT, _clone_or_copy, inventory, write_json
 
 PRODUCT = Path(__file__).resolve().parents[3]
 COMPONENTS = ("libtam", "tam", "tamlinux-tools", "tam-edit", "tam-data", "tam-last", "tam-clam", "tam-pane",
-              "tam-view", "tam-knox", "tam-hide")
+              "tam-view", "tam-knox", "tam-hide", "tam-keys")
 CACHE_SCHEMA = "v2"
 CACHE_KEEP = 2
 BUILD_ENV = {
@@ -281,6 +281,9 @@ def build(repos, work):
         # service are not installed.
         ("tam-hide", lambda src, dest, env: run_make(
             src, env, "install", f"PREFIX={private}", f"DESTDIR={dest}",
+        )),
+        ("tam-keys", lambda src, dest, env: run_make(
+            src, env, "install", f"PREFIX={private}", f"DESTDIR={dest}", link,
         )),
     )
 

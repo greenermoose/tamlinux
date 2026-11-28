@@ -1,0 +1,34 @@
+W50 PACKAGE TAMLINUX 0.7.6 WITH TAM-KEYS 0.1.9
+
+Date: 2026-11-28
+AI harness: agy
+AI model: Gemini 4 Neon (Medium)
+Commits: pending
+Continues: W49
+
+GUIDANCE
+
+  Fred: "Include tam-keys in Tamlinux 0.7.6. Decide what else to include,
+  then package up and test Tamlinux 0.7.6." (Plan approved 2026-11-28.)
+
+DONE
+
+  - Wired tam-keys 0.1.9 (95321c7717329e6ed88a26064824af246cf891e7) into
+    components.lock, src/desktop/source-install/build.py, arch-packages
+    (efl), preflight.py (elementary/ecore-wl2 headers and runtime libs),
+    and verify.py (executable bin/tam-keys check).
+  - Updated components.lock pins for tam-pane 0.4.3 (9688bc89bb518099fe92ab28a11a76433f1f5e8b,
+    adding zwp_keyboard_shortcuts_inhibit_manager_v1 for tam-keys Capture Mode,
+    P5 Dual-Kawase backdrop blur off by default, exclusive OVERLAY focus, and
+    opening-key chord confirmation) and tam-knox 1.1.5 (912f28425adc1fedd6e912cd689321aa8ec2db2a,
+    guidance sorting, open-file refresh, chord-prefix grouping, and sort-column lead).
+  - Bumped VERSION to 0.7.6 and added the 0.7.6 section to CHANGELOG.md.
+
+FAILED
+
+  - Nothing.
+
+HANDOFF
+
+  - Stage 0.7.6 with make source / make preflight, record deliveries/tamlinux-0.7.6.json,
+    run frozen verification suites, and prepare Bosgame Test scripts.

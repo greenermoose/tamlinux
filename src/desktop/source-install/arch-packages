@@ -29,6 +29,8 @@ cairo
 pango
 argon2
 pam
+# tam-keys (keybinding explorer): EFL / Elementary UI
+efl
 
 # Core runtime and desktop session
 bash

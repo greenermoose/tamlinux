@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.7.6]
+
+- Package `tam-keys` 0.1.9 (EFL Keybinding Explorer and Text Macro Manager) in the source install, declare its `efl` Arch prerequisite, and launch it centered (1040×720 floating) on `Meta + K` under `tam-pane` while keeping the Quickshell fallback under Hyprland.
+- Upgrade `tam-pane` to 0.4.3 (`9688bc8`): implement `zwp_keyboard_shortcuts_inhibit_manager_v1` for safe `tam-keys` Capture Mode, add P5 Dual-Kawase backdrop blur with damage tracking (off by default), allow direct same-UID clients exclusive OVERLAY keyboard focus, and confirm one-handed chords with the opening key.
+- Upgrade `tam-knox` to 1.1.5 (`912f284`): add guidance sorting and open-file disk refresh, group guidance keys by chord prefix, and lead guidance rows with the active sort column.
+- Keep `SHELL` valid in `/etc/shells` for `tam-clam` and `pkexec`.
+
 ## [0.7.5]
 
 - Package tam-pane 0.4.1. Keep focus-follows-mouse enabled and prevent
