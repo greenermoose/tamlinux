@@ -113,6 +113,19 @@ class Runs(unittest.TestCase):
         self.assertEqual(done.returncode, 2)
         self.assertIsNone(report)
 
+    def test_runtime_dir_is_isolated_and_leaked_grandchildren_do_not_hang(self):
+        probe = (
+            "import os, subprocess, unittest\n"
+            "class T(unittest.TestCase):\n"
+            "    def test_isolated(self):\n"
+            "        self.assertNotEqual(os.environ.get('XDG_RUNTIME_DIR'), '/run/user/live-caller')\n"
+            "        subprocess.Popen(['sleep', '60'])\n"
+        )
+        repository = Repository(self.base / "repo", {"test_a.py": probe})
+        done, report = repository.run(env={"XDG_RUNTIME_DIR": "/run/user/live-caller"})
+        self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+        self.assertTrue(report["passed"])
+
 
 if __name__ == "__main__":
     unittest.main()

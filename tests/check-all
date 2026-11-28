@@ -27,6 +27,7 @@ import os
 from pathlib import Path
 import re
 import shutil
+import signal
 import subprocess
 import sys
 import tarfile
@@ -78,19 +79,51 @@ def parse_skips(output):
     return reasons
 
 
+def _run_isolated(argv, cwd, env, limit):
+    """Run a command in its own process group and reap any leaked descendants."""
+    proc = subprocess.Popen(
+        argv, cwd=cwd, env=env, stdin=subprocess.DEVNULL,
+        stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+        start_new_session=True, text=True, errors="replace",
+    )
+    chunks = []
+    def _drain():
+        assert proc.stdout is not None
+        try:
+            chunks.append(proc.stdout.read())
+        except OSError:
+            pass
+    reader = threading.Thread(target=_drain, daemon=True)
+    reader.start()
+    timed_out = False
+    try:
+        code = proc.wait(timeout=limit)
+    except subprocess.TimeoutExpired:
+        timed_out = True
+        code = "timeout"
+    finally:
+        try:
+            os.killpg(proc.pid, signal.SIGKILL)
+        except ProcessLookupError:
+            pass
+        if timed_out:
+            try:
+                proc.wait(timeout=5)
+            except subprocess.TimeoutExpired:
+                pass
+        reader.join(timeout=5)
+        if proc.stdout is not None:
+            proc.stdout.close()
+    output = "".join(chunks)
+    if timed_out:
+        output += f"\nstopped after {limit} seconds\n"
+    return code, output
+
+
 def run_unit(unit, env, limit=UNIT_LIMIT_SECONDS):
     kind, name, directory, argv = unit
     started = time.monotonic()
-    try:
-        done = subprocess.run(argv, cwd=directory, env=env, stdin=subprocess.DEVNULL,
-                              stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
-                              start_new_session=True, text=True, errors="replace", timeout=limit)
-        code, output = done.returncode, done.stdout
-    except subprocess.TimeoutExpired as expired:
-        partial = expired.stdout or ""
-        if isinstance(partial, bytes):
-            partial = partial.decode(errors="replace")
-        code, output = "timeout", partial + f"\nstopped after {limit} seconds\n"
+    code, output = _run_isolated(argv, directory, env, limit)
     return {"kind": kind, "name": name, "result": code,
             "seconds": round(time.monotonic() - started, 1),
             "skips": parse_skips(output),
@@ -360,6 +393,9 @@ def main(argv=None):
             return 2
         env = clean_environment(os.environ, args.proofs)
         env.pop("PWD", None)
+        runtime_dir = Path(parent) / "runtime"
+        runtime_dir.mkdir(mode=0o700, exist_ok=True)
+        env["XDG_RUNTIME_DIR"] = str(runtime_dir)
         env["TAM_CHECK_ALL"] = "1"
         try:
             libtam = prepare_libtam(repo, clone, parent, env)

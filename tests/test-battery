@@ -363,18 +363,22 @@ class DesktopTestRunner:
         if pos:
             self.initial_cursor_pos = pos
 
-        try:
-            self.initial_clipboard = subprocess.check_output(
-                ["wl-paste", "--no-newline"], text=True, timeout=1
-            )
-        except Exception:
-            self.initial_clipboard = ""
+        if not self.dry_run:
+            try:
+                self.initial_clipboard = subprocess.check_output(
+                    ["wl-paste", "--no-newline"], text=True, timeout=1
+                )
+            except Exception:
+                self.initial_clipboard = ""
 
-        try:
-            self.initial_primary = subprocess.check_output(
-                ["wl-paste", "--primary", "--no-newline"], text=True, timeout=1
-            )
-        except Exception:
+            try:
+                self.initial_primary = subprocess.check_output(
+                    ["wl-paste", "--primary", "--no-newline"], text=True, timeout=1
+                )
+            except Exception:
+                self.initial_primary = ""
+        else:
+            self.initial_clipboard = ""
             self.initial_primary = ""
 
         self.journal_cursor_start = self._get_journal_cursor()
@@ -449,15 +453,25 @@ class DesktopTestRunner:
                 pass
 
         # 7. Restore clipboard contents
-        if self.initial_clipboard:
+        if not self.dry_run and self.initial_clipboard:
             try:
-                p = subprocess.Popen(["wl-copy"], stdin=subprocess.PIPE)
+                p = subprocess.Popen(
+                    ["wl-copy"],
+                    stdin=subprocess.PIPE,
+                    stdout=subprocess.DEVNULL,
+                    stderr=subprocess.DEVNULL,
+                )
                 p.communicate(self.initial_clipboard.encode("utf-8"), timeout=1)
             except Exception:
                 pass
-        if self.initial_primary:
+        if not self.dry_run and self.initial_primary:
             try:
-                p = subprocess.Popen(["wl-copy", "--primary"], stdin=subprocess.PIPE)
+                p = subprocess.Popen(
+                    ["wl-copy", "--primary"],
+                    stdin=subprocess.PIPE,
+                    stdout=subprocess.DEVNULL,
+                    stderr=subprocess.DEVNULL,
+                )
                 p.communicate(self.initial_primary.encode("utf-8"), timeout=1)
             except Exception:
                 pass
