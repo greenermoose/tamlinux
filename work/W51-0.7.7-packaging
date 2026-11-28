@@ -1,0 +1,41 @@
+W51 PACKAGE TAMLINUX 0.7.7
+
+Date: 2026-11-28
+AI harness: agy
+AI model: Gemini 4 Neon (Medium)
+Commits: pending
+Continues: W50
+
+GUIDANCE
+
+  Fred: "Decide what to include in Tamlinux 0.7.7. Then package up and
+  test Tamlinux 0.7.7." (Plan approved 2026-11-28.)
+
+DONE
+
+  - Updated components.lock pins for tam-pane 0.4.5+ (334391044ce44cad41778fae5a1960b31065f4b4:
+    P5 frame-clock animations and battery gate off by default, W52
+    drag-drop-to-split, and tp.focused_window() Lua API), tam-clam
+    (1943fdfd6d75be303d91511acdbe0c884ed05f83: Wayland/X11 system clipboard
+    read on Ctrl+V with internal fallback), tam-knox 1.1.6
+    (2f06387503245ddb6b32164dfc535151e447ae30: default diff word-wrap and w
+    toggle-wrap), and tam 0.72.0 / corpus 0.141.0
+    (6524a84a0e6d061c9525d3884061b4e31226ac88: Typography and Clipboards
+    teaching series and Northern Torch tam-pane trial docs).
+  - Carried forward the eight unchanged or doc-only sibling pins from
+    0.7.6 (libtam, tamlinux-tools, tam-edit, tam-data, tam-last, tam-view,
+    tam-hide, tam-keys).
+  - Bumped VERSION to 0.7.7 and added the 0.7.7 section to CHANGELOG.md,
+    shipping alongside tamlinux 8ed1169 (terminal-aware Meta+C/Meta+V in
+    tam-pane.lua) and b8119e6 (check-all/test-battery isolation).
+
+FAILED
+
+  - Nothing.
+
+HANDOFF
+
+  - Stage 0.7.7 with make source / make preflight, record
+    deliveries/tamlinux-0.7.7.json, run frozen verification suites and
+    isolated 0.7.6 -> 0.7.7 -> 0.7.6 rehearsal, and prepare Bosgame Test
+    scripts.

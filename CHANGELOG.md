@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.7.7]
+
+- Upgrade `tam-pane` to `0.4.5` (`3343910`): add P5 frame-clock animations and battery gate (`0.4.4`, off by default), drop-to-split for Meta-dragged tiled windows (`0.4.5`), and `tp.focused_window()` in the Lua API.
+- Make `Meta + C` and `Meta + V` terminal-aware in `tam-pane.lua` using `tp.focused_window()`, and harden `tests/check-all` (`XDG_RUNTIME_DIR` isolation and process-group reaping) and `tests/test-battery` dry-run isolation.
+- Update `tam-clam` (`1943fdf`): read the Wayland/X11 system clipboard on `Ctrl + V` with internal clipboard fallback.
+- Upgrade `tam-knox` to `1.1.6` (`2f06387`): word-wrap diff display panels by default in Unified and Side-by-Side modes and add the `w` / `W` `toggle-wrap` widget.
+- Update `tam` (`6524a84`, command `0.72.0`, corpus `0.141.0`): add the Desktop-to-Typography curriculum (`0.140.0`), Northern Torch `tam-pane` trial docs, Clipboards and copying teaching series (`0.141.0`), glossary hub updates, and corpus coverage repairs.
+
 ## [0.7.6]
 
 - Package `tam-keys` 0.1.9 (EFL Keybinding Explorer and Text Macro Manager) in the source install, declare its `efl` Arch prerequisite, and launch it centered (1040×720 floating) on `Meta + K` under `tam-pane` while keeping the Quickshell fallback under Hyprland.

@@ -3,10 +3,19 @@ WHATNOW
 What tamlinux is doing now and what comes next. Read this first; revise
 it at the end of every session (work/README-work).
 
-Updated: 2026-11-28, with W50
+Updated: 2026-11-28, with W51
 
 
 STATE
+
+  Prepared Tamlinux 0.7.7 (Northern Torch) source-install packaging on dev
+  (W51): updated tam-pane to 0.4.5+ (3343910, P5 frame-clock animations
+  off by default, W52 drag-drop-to-split, tp.focused_window() Lua API),
+  tam-clam (1943fdf, Wayland/X11 system clipboard on Ctrl+V), tam-knox to
+  1.1.6 (2f06387, default diff word-wrap and w toggle-wrap), and tam
+  (6524a84, command 0.72.0 / corpus 0.141.0), alongside tamlinux 8ed1169
+  (terminal-aware Meta+C/Meta+V in tam-pane.lua) and b8119e6 (check-all
+  isolation), and bumped VERSION/CHANGELOG.md to 0.7.7.
 
   Prepared Tamlinux 0.7.6 (Northern Torch) source-install wiring on dev
   (W50): added tam-keys 0.1.9 (95321c7) with efl prerequisite in
