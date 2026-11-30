@@ -16,7 +16,8 @@ DONE
 
 FAILED
 
-  Nothing in this slice.
+  The migrated tam-keys pin defaults to Ta and requires tam-atom.
+  The source installer selects EFL, the interface in the prior payload.
 
 HANDOFF
 

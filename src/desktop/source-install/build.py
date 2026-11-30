@@ -282,8 +282,9 @@ def build(repos, work):
         ("tam-hide", lambda src, dest, env: run_make(
             src, env, "install", f"PREFIX={private}", f"DESTDIR={dest}",
         )),
+        # Preserve the packaged EFL UI. The development default needs tam-atom.
         ("tam-keys", lambda src, dest, env: run_make(
-            src, env, "install", f"PREFIX={private}", f"DESTDIR={dest}", link,
+            src, env, "install", f"PREFIX={private}", f"DESTDIR={dest}", link, "UI=efl",
         )),
     )
 
