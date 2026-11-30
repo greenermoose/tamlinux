@@ -10,6 +10,7 @@ STATE
 
   The source builder stages tam-atom and five more commands from locked
   clones (W55). tam-dock links the locked atom and libtam archives.
+  The dev source version is 0.7.9 with release notes for the selected pins.
 
   Pin tam-grid for future source builds.
 

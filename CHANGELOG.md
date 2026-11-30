@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.7.9]
+
+- Build and ship tam-atom 0.4.10, tam-clif 0.1.4, tam-dock 0.2.5, tam-dump 0.4.0, tam-file 0.1.1, and tam-ring 0.2.1 from locked sources. The dock links against the locked tam-atom and libtam builds.
+- Update libtam to 0.20.7 and tam to command 0.72.3 (corpus 0.141.1).
+- Update tam-clam to 0.4.7, tam-edit to 1.3.2, tam-grid to 1.0.6, tam-hide to 0.3.3, tam-keys to 0.2.7, tam-knox to 1.1.10, tam-last to 0.3.7, tam-pane to 0.4.10, and tam-view to 0.4.8.
+
 ## [0.7.8]
 
 - Default bare `tam-desktop` and `start` (v0.3.3, item `a`) to `tam-pane`, keeping `tam-desktop hyprland` available for recovery (`21a3b3f`), and support `DELIVERY_OUT` in `Makefile` `source-delivery` to prevent GNU Make directory banners from corrupting delivery manifests.

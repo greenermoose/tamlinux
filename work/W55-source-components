@@ -10,6 +10,7 @@ GUIDANCE
 
   Fred: "Package up and test Tamlinux 0.7.9"
   Fred: "Do the next step"
+  Fred: "Keep going"
 
 DONE
 
@@ -19,6 +20,7 @@ DONE
     atom pin in the dock cache key and checked the dock's Arch providers.
   - Selected the recorded tam-pane revision in the component lock.
   - Passed the 33 source-install tests and an isolated build and preflight.
+  - Bumped VERSION and added release notes for the selected 0.7.9 pins.
 
 FAILED
 
@@ -26,4 +28,4 @@ FAILED
 
 HANDOFF
 
-  Prepare the versioned delivery and the target-bound Test plan.
+  Build the exact 0.7.9 delivery and prepare the target-bound Test plan.
