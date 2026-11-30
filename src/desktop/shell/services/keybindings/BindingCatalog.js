@@ -1301,8 +1301,8 @@ var entries = [
     "mask": 0,
     "key": "XF86Calculator",
     "dispatcher": "exec",
-    "arg": "uwsm-app -- qalculate-gtk",
-    "action": "Open the calculator for a quick calculation.",
+    "arg": "uwsm-app -- tam-math",
+    "action": "Open tam-math, the Tamlinux calculator, for a quick calculation.",
     "why": "The dedicated hardware key gives quick access to this device control.",
     "mnemonic": "Use the calculator key."
   },

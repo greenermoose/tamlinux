@@ -84,6 +84,7 @@ tp.rule{ match = { app_id = "^org%.tamlinux%.keys$" }, floating = true, size = {
 tp.rule{ match = { app_id = "^tam%-keys$" }, floating = true, size = { 1040, 720 }, position = "center" }
 tp.rule{ match = { app_id = "^dev%.tensaku%.Tensaku$" }, floating = true, position = "center" }
 tp.rule{ match = { app_id = "^qalculate%-gtk$" }, floating = true, position = "center" }
+tp.rule{ match = { app_id = "^tam%-math$" }, floating = true, position = "center" }
 tp.rule{ match = { app_id = "^localsend$" }, floating = true, size = { 1100, 700 }, position = "center" }
 tp.rule{ match = { app_id = "^Share$" }, floating = true, position = "center" }
 tp.rule{ match = { title = "Picture.?in.?[Pp]icture" }, floating = true, size = { 600, 338 } }
@@ -221,7 +222,7 @@ tp.bind("XF86PowerOff", tp.dsp.spawn("tam-menu toggle system"), { locked = true,
 tp.bind("Meta+k", tp.dsp.spawn("tam-menu-keybindings"), { desc = "Keybindings" })
 tp.bind("Meta+Shift+k", tp.dsp.spawn("tam-menu-tmux-keybindings"), { desc = "Tmux keybindings" })
 tp.bind("Meta+Ctrl+k", tp.dsp.spawn("tam-menu-herdr-keybindings"), { desc = "Herdr keybindings" })
-tp.bind("XF86Calculator", tp.dsp.spawn("uwsm-app -- qalculate-gtk"), { desc = "Calculator" })
+tp.bind("XF86Calculator", tp.dsp.spawn("uwsm-app -- tam-math"), { desc = "Calculator" })
 
 tp.bind("Meta+Shift+Space", tp.dsp.spawn("tam-shell tamlinux-shell toggleBar"), { desc = "Toggle top bar" })
 tp.bind("Meta+Ctrl+Space", tp.dsp.spawn("tam-menu toggle background"), { desc = "Background switcher" })
