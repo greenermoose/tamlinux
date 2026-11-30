@@ -1,6 +1,6 @@
 #ifndef TAM_BOOT_VERSION_H
 #define TAM_BOOT_VERSION_H
 
-#define TAM_BOOT_VERSION "0.1.2"
+#define TAM_BOOT_VERSION "0.1.3"
 
 #endif

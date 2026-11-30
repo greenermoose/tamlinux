@@ -4,8 +4,10 @@
 #include <tam.h>
 
 /* tam_install_guard and the JSON, process and key helpers: libtam 0.11.0. */
-#if TAM_VERSION_MAJOR == 0 && TAM_VERSION_MINOR < 11
-#error "this command needs libtam 0.11.0 or later"
+/* Built and tested against libtam 0.20.7 (libtam work/W36). */
+#if TAM_VERSION_MAJOR == 0 && (TAM_VERSION_MINOR < 20 || \
+    (TAM_VERSION_MINOR == 20 && TAM_VERSION_PATCH < 7))
+#error "this command needs libtam 0.20.7 or later"
 #endif
 #include <errno.h>
 #include <fcntl.h>

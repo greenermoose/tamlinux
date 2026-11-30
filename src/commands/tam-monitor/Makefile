@@ -31,13 +31,13 @@ ifneq ($(strip $(LIBTAM_PREFIX)),)
 		{ echo 'Missing libtam-display development files under LIBTAM_PREFIX' >&2; exit 1; }
 	@PKG_CONFIG_PATH='$(LIBTAM_PREFIX)/lib/pkgconfig:$(PKG_CONFIG_PATH)' $(PKG_CONFIG) --atleast-version=$(DISPLAY_MIN_VERSION) libtam-display-session || \
 		{ echo 'Need libtam-display >= $(DISPLAY_MIN_VERSION), including its pkg-config metadata' >&2; exit 1; }
-	@PKG_CONFIG_PATH='$(LIBTAM_PREFIX)/lib/pkgconfig:$(PKG_CONFIG_PATH)' $(PKG_CONFIG) --atleast-version=0.6.0 libtam || \
-		{ echo 'Need libtam >= 0.6.0 for the bundle startup guard' >&2; exit 1; }
+	@PKG_CONFIG_PATH='$(LIBTAM_PREFIX)/lib/pkgconfig:$(PKG_CONFIG_PATH)' $(PKG_CONFIG) --atleast-version=0.20.7 libtam || \
+		{ echo 'Need libtam >= 0.20.7' >&2; exit 1; }
 else
 	@$(PKG_CONFIG) --atleast-version=$(DISPLAY_MIN_VERSION) libtam-display-session || \
 		{ echo 'Need libtam-display >= $(DISPLAY_MIN_VERSION); set PKG_CONFIG_PATH or LIBTAM_PREFIX' >&2; exit 1; }
-	@$(PKG_CONFIG) --atleast-version=0.6.0 libtam || \
-		{ echo 'Need libtam >= 0.6.0 for the bundle startup guard' >&2; exit 1; }
+	@$(PKG_CONFIG) --atleast-version=0.20.7 libtam || \
+		{ echo 'Need libtam >= 0.20.7' >&2; exit 1; }
 endif
 
 build/.native-flags: FORCE | build

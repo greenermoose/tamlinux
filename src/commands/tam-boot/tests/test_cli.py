@@ -32,7 +32,7 @@ class TamBootCli(unittest.TestCase):
                 p = subprocess.run(
                     [str(BIN), flag], capture_output=True, text=True, check=True
                 )
-                self.assertEqual(p.stdout.strip(), "0.1.2")
+                self.assertEqual(p.stdout.strip(), "0.1.3")
 
     def test_explain_human(self):
         p = subprocess.run(

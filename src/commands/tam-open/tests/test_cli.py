@@ -57,7 +57,7 @@ class TamOpenCli(unittest.TestCase):
     def test_version(self):
         p = self.run_cmd("--version")
         self.assertEqual(p.returncode, 0)
-        self.assertEqual(p.stdout.strip(), "0.2.0")
+        self.assertEqual(p.stdout.strip(), "0.2.1")
 
     def test_unknown_option(self):
         p = self.run_cmd("--bogus")

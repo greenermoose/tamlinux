@@ -3,8 +3,10 @@
 #include <tam_uni.h>
 
 /* tam_which, tam_run_foreground and tam_spawn_detached: libtam 0.11.0. */
-#if TAM_VERSION_MAJOR == 0 && TAM_VERSION_MINOR < 11
-#error "tam-open needs libtam 0.11.0 or later"
+/* Built and tested against libtam 0.20.7 (libtam work/W36). */
+#if TAM_VERSION_MAJOR == 0 && (TAM_VERSION_MINOR < 20 || \
+    (TAM_VERSION_MINOR == 20 && TAM_VERSION_PATCH < 7))
+#error "tam-open needs libtam 0.20.7 or later"
 #endif
 
 #include "version.h"
