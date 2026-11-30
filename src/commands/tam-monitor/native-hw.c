@@ -232,11 +232,9 @@ int tam_monitor_read_brightness(struct tam_monitor_info *m, char *err, size_t er
         snprintf(max_path, sizeof(max_path), "%s/max_brightness", bl_dir);
         read_text_file(cur_path, cur_str, sizeof(cur_str));
         read_text_file(max_path, max_str, sizeof(max_str));
-        char *end1 = NULL, *end2 = NULL;
-        errno = 0;
-        long current = strtol(cur_str, &end1, 10);
-        long maximum = strtol(max_str, &end2, 10);
-        if (errno || !*cur_str || *end1 || !*max_str || *end2 ||
+        int64_t current = 0, maximum = 0;
+        if (tam_parse_i64(cur_str, strlen(cur_str), 10, TAM_PARSE_NEWLINE, &current) != 0 ||
+            tam_parse_i64(max_str, strlen(max_str), 10, TAM_PARSE_NEWLINE, &maximum) != 0 ||
             maximum <= 0 || current < 0 || current > maximum) {
             if (err && err_cap) snprintf(err, err_cap, "Invalid or unavailable backlight range");
             return -1;
@@ -247,10 +245,9 @@ int tam_monitor_read_brightness(struct tam_monitor_info *m, char *err, size_t er
         if (err && err_cap) snprintf(err, err_cap, "%s", m->brightness_detail);
         return -1;
     }
-    char *end = NULL;
-    errno = 0;
-    long percent = strtol(value_str, &end, 10);
-    if (errno || !*value_str || *end || percent < 0 || percent > 100) {
+    int64_t percent = 0;
+    if (tam_parse_i64(value_str, strlen(value_str), 10, TAM_PARSE_NEWLINE, &percent) != 0 ||
+        percent < 0 || percent > 100) {
         if (err && err_cap) snprintf(err, err_cap, "Invalid brightness response");
         return -1;
     }
@@ -425,7 +422,9 @@ int tam_monitor_set_brightness(const char *name, int percent,
         snprintf(max_path, sizeof(max_path), "%s/%s/max_brightness",
             tam_monitor_sysfs_backlight_path(), m.backlight);
         read_text_file(max_path, max_str, sizeof(max_str));
-        long maximum = strtol(max_str, NULL, 10);
+        int64_t maximum = 0;
+        if (tam_parse_i64(max_str, strlen(max_str), 10, TAM_PARSE_NEWLINE, &maximum) != 0)
+            maximum = 0;
         if (maximum > 0 && 100.0 / (double)maximum > 1.0)
             tolerance = 100.0 / (double)maximum;
     }
@@ -448,10 +447,8 @@ int tam_monitor_console_idle_seconds(int *seconds_out)
     char buf[64];
     read_text_file(tam_monitor_consoleblank_path(), buf, sizeof(buf));
     if (!strcmp(buf, "unknown") || !*buf) return -1;
-    char *end = NULL;
-    errno = 0;
-    long v = strtol(buf, &end, 10);
-    if (errno || !*buf || *end || v < 0) return -1;
+    int64_t v = 0;
+    if (tam_parse_i64(buf, strlen(buf), 10, TAM_PARSE_NEWLINE, &v) != 0 || v < 0 || v > INT_MAX) return -1;
     *seconds_out = (int)v;
     return 0;
 }

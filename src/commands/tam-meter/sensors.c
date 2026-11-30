@@ -10,6 +10,17 @@
 #include <unistd.h>
 #include <sys/types.h>
 #include <sys/stat.h>
+#include <tam_parse.h>
+
+/* A decimal number, strictly (libtam's tam_parse; one trailing newline is
+ * allowed, as sysfs and procfs write them), or fallback. */
+static long long num_or(const char *s, long long fallback)
+{
+    int64_t v = 0;
+    if (!s || tam_parse_i64(s, strlen(s), 10, TAM_PARSE_NEWLINE, &v) != 0)
+        return fallback;
+    return (long long)v;
+}
 
 static void safe_strcpy(char *dest, const char *src, size_t dest_size)
 {
@@ -159,7 +170,7 @@ int tam_meter_init_sensors(tam_meter_sensors_t *s, const char *sysfs_override, c
                         char *pn_path = tam_path_join(bat_dir, "power_now");
                         if (pn_path && access(pn_path, R_OK) == 0) {
                             char buf[64];
-                            if (read_single_line(pn_path, buf, sizeof(buf)) && atoll(buf) > 0) {
+                            if (read_single_line(pn_path, buf, sizeof(buf)) && num_or(buf, 0) > 0) {
                                 safe_strcpy(s->power_path, pn_path, sizeof(s->power_path));
                                 s->power_available = true;
                                 safe_strcpy(s->power_source, "battery discharge", sizeof(s->power_source));
@@ -177,7 +188,7 @@ int tam_meter_init_sensors(tam_meter_sensors_t *s, const char *sysfs_override, c
                             char buf1[64], buf2[64];
                             if (read_single_line(cn_path, buf1, sizeof(buf1)) &&
                                 read_single_line(vn_path, buf2, sizeof(buf2)) &&
-                                atoll(buf1) > 0 && atoll(buf2) > 0) {
+                                num_or(buf1, 0) > 0 && num_or(buf2, 0) > 0) {
                                 safe_strcpy(s->power_current_path, cn_path, sizeof(s->power_current_path));
                                 safe_strcpy(s->power_voltage_path, vn_path, sizeof(s->power_voltage_path));
                                 s->power_is_battery_calc = true;
@@ -218,14 +229,14 @@ int tam_meter_read_power_w(const tam_meter_sensors_t *s, double *out_w)
         char buf1[64], buf2[64];
         if (!read_single_line(s->power_current_path, buf1, sizeof(buf1))) return -1;
         if (!read_single_line(s->power_voltage_path, buf2, sizeof(buf2))) return -1;
-        long long ua = atoll(buf1);
-        long long uv = atoll(buf2);
+        long long ua = num_or(buf1, 0);
+        long long uv = num_or(buf2, 0);
         *out_w = (double)ua * (double)uv / 1e12;
         return 0;
     }
     char buf[64];
     if (!read_single_line(s->power_path, buf, sizeof(buf))) return -1;
-    long long uw = atoll(buf);
+    long long uw = num_or(buf, 0);
     *out_w = (double)uw / 1e6;
     return 0;
 }
@@ -235,7 +246,7 @@ int tam_meter_read_temp_c(const tam_meter_sensors_t *s, double *out_c)
     if (!s || !s->temp_available || !out_c) return -1;
     char buf[64];
     if (!read_single_line(s->temp_path, buf, sizeof(buf))) return -1;
-    long long mc = atoll(buf);
+    long long mc = num_or(buf, 0);
     *out_c = (double)mc / 1e3;
     return 0;
 }
@@ -293,7 +304,8 @@ int tam_meter_read_ticks(const tam_meter_sensors_t *s, tam_meter_ticks_t *out)
     struct dirent *ent;
     while ((ent = readdir(d)) != NULL) {
         if (ent->d_name[0] < '0' || ent->d_name[0] > '9') continue;
-        int pid = atoi(ent->d_name);
+        long long pid_v = num_or(ent->d_name, 0);
+        int pid = pid_v > 0 && pid_v <= INT_MAX ? (int)pid_v : 0;
         if (pid <= 0) continue;
 
         char *pid_dir = tam_path_join(s->proc_root, ent->d_name);
@@ -330,9 +342,9 @@ int tam_meter_read_ticks(const tam_meter_sensors_t *s, tam_meter_ticks_t *out)
         unsigned long long utime = 0, stime = 0;
         while (tok) {
             if (idx == 11) {
-                utime = strtoull(tok, NULL, 10);
+                utime = (unsigned long long)num_or(tok, 0);
             } else if (idx == 12) {
-                stime = strtoull(tok, NULL, 10);
+                stime = (unsigned long long)num_or(tok, 0);
                 break;
             }
             tok = strtok_r(NULL, " ", &saveptr);
@@ -532,9 +544,9 @@ double tam_meter_read_self_cpu_seconds(const tam_meter_sensors_t *s)
     unsigned long long utime = 0, stime = 0;
     while (tok) {
         if (idx == 11) {
-            utime = strtoull(tok, NULL, 10);
+            utime = (unsigned long long)num_or(tok, 0);
         } else if (idx == 12) {
-            stime = strtoull(tok, NULL, 10);
+            stime = (unsigned long long)num_or(tok, 0);
             break;
         }
         tok = strtok_r(NULL, " ", &saveptr);

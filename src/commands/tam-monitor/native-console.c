@@ -71,14 +71,17 @@ static bool read_small(const char *path, char *out, size_t cap)
 
 static bool parse_pair(const char *s, char sep, uint32_t *a, uint32_t *b)
 {
-    char *end = NULL;
-    if (!s || *s < '0' || *s > '9') return false;
-    errno = 0;
-    unsigned long x = strtoul(s, &end, 10);
-    if (errno || !end || *end != sep || end[1] < '0' || end[1] > '9' || x > 65535) return false;
-    const char *rest = end + 1;
-    unsigned long y = strtoul(rest, &end, 10);
-    if (errno || !end || (*end && *end != 'p' && *end != 'i' && *end != '-') || y > 65535) return false;
+    /* <x><sep><y>, then nothing or a p, i or - suffix (1920x1080p). */
+    if (!s) return false;
+    size_t xn = strspn(s, "0123456789");
+    if (s[xn] != sep) return false;
+    const char *rest = s + xn + 1;
+    size_t yn = strspn(rest, "0123456789");
+    const char *end = rest + yn;
+    uint64_t x = 0, y = 0;
+    if (tam_parse_u64(s, xn, 10, 0, &x) != 0 || x > 65535 ||
+        tam_parse_u64(rest, yn, 10, 0, &y) != 0 || y > 65535 ||
+        (*end && *end != 'p' && *end != 'i' && *end != '-')) return false;
     *a = (uint32_t)x;
     *b = (uint32_t)y;
     return true;

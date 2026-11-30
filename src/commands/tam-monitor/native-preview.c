@@ -1084,10 +1084,15 @@ cleanup:
 int tam_monitor_guard_entry(int argc, char **argv)
 {
     if (argc != 4) return 2;
-    int fd = atoi(argv[0]);
-    int control_fd = atoi(argv[1]);
-    int seconds = atoi(argv[2]);
-    pid_t pgrp = (pid_t)atol(argv[3]);
+    int64_t v[4];
+    for (int k = 0; k < 4; k++)
+        if (tam_parse_i64(argv[k], strlen(argv[k]), 10, 0, &v[k]) != 0 ||
+            v[k] < INT_MIN || v[k] > INT_MAX)
+            return 2;
+    int fd = (int)v[0];
+    int control_fd = (int)v[1];
+    int seconds = (int)v[2];
+    pid_t pgrp = (pid_t)v[3];
     if (fd < 0 || control_fd < 0 || seconds < 1 || seconds > 60 || pgrp <= 0)
         return 2;
     const int ign[] = {SIGHUP, SIGINT, SIGTSTP, SIGTTIN, SIGTTOU};

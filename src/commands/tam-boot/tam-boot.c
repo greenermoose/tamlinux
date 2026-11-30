@@ -8,6 +8,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <tam_parse.h>
 
 static void print_usage(FILE *f)
 {
@@ -65,7 +66,15 @@ int main(int argc, char **argv)
     while ((opt = getopt_long(argc, argv, "jt:hv", long_opts, NULL)) != -1) {
         switch (opt) {
             case 'j': json = true; break;
-            case 't': top_k = atoi(optarg); break;
+            case 't': {
+                int64_t k = 0;
+                if (tam_parse_i64(optarg, strlen(optarg), 10, 0, &k) != 0 || k < 0 || k > INT_MAX) {
+                    fprintf(stderr, "tam-boot: --top needs a whole number, not '%s'\n", optarg);
+                    return 1;
+                }
+                top_k = (int)k;
+                break;
+            }
             case 'v': printf("%s\n", TAM_BOOT_VERSION); return 0;
             case 'h': print_usage(stdout); return 0;
             default:
@@ -79,7 +88,12 @@ int main(int argc, char **argv)
         if (strlen(arg) == 32) {
             boot_id = arg;
         } else {
-            boot_index = atoi(arg);
+            int64_t idx = 0;
+            if (tam_parse_i64(arg, strlen(arg), 10, 0, &idx) != 0 || idx < INT_MIN || idx > INT_MAX) {
+                fprintf(stderr, "tam-boot: '%s' is neither a boot index nor a 32-character boot ID\n", arg);
+                return 1;
+            }
+            boot_index = (int)idx;
         }
     }
 

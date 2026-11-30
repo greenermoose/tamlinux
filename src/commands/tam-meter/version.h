@@ -1,6 +1,6 @@
 #ifndef TAM_METER_VERSION_H
 #define TAM_METER_VERSION_H
 
-#define TAM_METER_VERSION "0.1.2"
+#define TAM_METER_VERSION "0.1.3"
 
 #endif

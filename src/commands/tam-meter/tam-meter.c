@@ -13,6 +13,21 @@
 #include <time.h>
 #include <unistd.h>
 #include <sys/utsname.h>
+#include <tam_parse.h>
+
+static int bad_opt(const char *opt, const char *value)
+{
+    fprintf(stderr, "tam-meter: %s needs a nonnegative number, not '%s'\n", opt, value);
+    return 1;
+}
+
+/* A positive decimal option value (libtam's tam_parse_f64), or -1. */
+static double opt_num(const char *s)
+{
+    double v = 0;
+    if (!s || tam_parse_f64(s, strlen(s), 0, &v) != 0) return -1;
+    return v;
+}
 
 static void safe_strcpy(char *dest, const char *src, size_t dest_size)
 {
@@ -353,9 +368,9 @@ int main(int argc, char **argv)
         int opt;
         while ((opt = getopt_long(argc, argv, "s:m:i:jh", long_opts, NULL)) != -1) {
             switch (opt) {
-                case 's': settle = atoi(optarg); break;
-                case 'm': minutes = atof(optarg); break;
-                case 'i': interval = atof(optarg); break;
+                case 's': settle = (int)opt_num(optarg); if (settle < 0) return bad_opt("--settle", optarg); break;
+                case 'm': minutes = opt_num(optarg); if (minutes < 0) return bad_opt("--minutes", optarg); break;
+                case 'i': interval = opt_num(optarg); if (interval < 0) return bad_opt("--interval", optarg); break;
                 case 'j': json = true; break;
                 case 'h': print_usage(stdout); return 0;
                 default:
@@ -397,7 +412,7 @@ int main(int argc, char **argv)
         int opt;
         while ((opt = getopt_long(argc, argv, "i:h", long_opts, NULL)) != -1) {
             switch (opt) {
-                case 'i': interval = atof(optarg); break;
+                case 'i': interval = opt_num(optarg); if (interval < 0) return bad_opt("--interval", optarg); break;
                 case 'h': print_usage(stdout); return 0;
                 default:
                     print_usage(stderr);

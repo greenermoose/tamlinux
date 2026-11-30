@@ -146,10 +146,8 @@ static void print_list_json(const struct tam_monitor_info *monitors, size_t coun
 static bool parse_bounded_uint(const char *value, unsigned min_v, unsigned max_v, unsigned *out)
 {
     if (!value || !*value || *value < '0' || *value > '9') return false;
-    char *end = NULL;
-    errno = 0;
-    unsigned long n = strtoul(value, &end, 10);
-    if (errno || !end || *end || n < min_v || n > max_v) return false;
+    uint64_t n = 0;
+    if (tam_parse_u64(value, strlen(value), 10, 0, &n) != 0 || n < min_v || n > max_v) return false;
     *out = (unsigned)n;
     return true;
 }
@@ -430,10 +428,8 @@ int main(int argc, char **argv)
                 target = value;
             } else if ((!strcmp(option, "--card") && card == 64) ||
                        (!strcmp(option, "--seconds") && seconds == 0)) {
-                char *end;
-                errno = 0;
-                unsigned long n = strtoul(value, &end, 10);
-                if (errno || !*value || *end || *value < '0' || *value > '9' ||
+                uint64_t n = 0;
+                if (tam_parse_u64(value, strlen(value), 10, 0, &n) != 0 ||
                     (!strcmp(option, "--card") ? n >= 64 : n < 1 || n > 60))
                     return failure(json, TAM_DISPLAY_INVALID, 0, "Invalid card or bounded duration");
                 if (!strcmp(option, "--card")) card = (unsigned)n;
@@ -454,10 +450,8 @@ int main(int argc, char **argv)
         if (!strcmp(argv[i], "--json")) continue;
         if (!strcmp(argv[i], "--fd") && i + 1 < argc && fd == -1) {
             const char *value = argv[++i];
-            char *end;
-            errno = 0;
-            long n = strtol(value, &end, 10);
-            if (errno || !*value || *end || n < 0 || n > INT_MAX)
+            int64_t n = 0;
+            if (tam_parse_i64(value, strlen(value), 10, 0, &n) != 0 || n < 0 || n > INT_MAX)
                 return failure(json, TAM_DISPLAY_INVALID, 0, "Invalid descriptor number");
             fd = (int)n;
         } else if (!strcmp(argv[i], "--keep") && i + 1 < argc && !keep) {

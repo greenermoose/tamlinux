@@ -7,6 +7,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include <unistd.h>
+#include <tam_parse.h>
 
 static void safe_strcpy(char *dest, const char *src, size_t dest_size)
 {
@@ -218,9 +219,9 @@ static void parse_journal_export_stream(const char *data, size_t len, tam_boot_a
                 memcpy(user_unit, lp + 10, l);
                 user_unit[l] = '\0';
             } else if (strncmp(lp, "__MONOTONIC_TIMESTAMP=", 22) == 0) {
-                mono_ts = strtoull(lp + 22, NULL, 10);
+                { uint64_t v = 0; mono_ts = tam_parse_u64(lp + 22, line_len - 22, 10, TAM_PARSE_NEWLINE, &v) == 0 ? v : 0; }
             } else if (strncmp(lp, "_SOURCE_MONOTONIC_TIMESTAMP=", 28) == 0) {
-                src_mono_ts = strtoull(lp + 28, NULL, 10);
+                { uint64_t v = 0; src_mono_ts = tam_parse_u64(lp + 28, line_len - 28, 10, TAM_PARSE_NEWLINE, &v) == 0 ? v : 0; }
             } else if (strncmp(lp, "_TRANSPORT=kernel", 17) == 0) {
                 is_kernel = true;
             } else if (strncmp(lp, "_BOOT_ID=", 9) == 0) {

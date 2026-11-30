@@ -9,6 +9,17 @@
 #include <sys/utsname.h>
 
 #include <libcpuid.h>
+#include <tam_parse.h>
+
+/* A decimal number, strictly (libtam's tam_parse; one trailing newline is
+ * allowed, as sysfs and procfs write them), or fallback. */
+static long long num_or(const char *s, long long fallback)
+{
+	int64_t v = 0;
+	if (!s || tam_parse_i64(s, strlen(s), 10, TAM_PARSE_NEWLINE, &v) != 0)
+		return fallback;
+	return (long long)v;
+}
 
 static void unavailable_add(struct tam_hardware_report *r, const char *key)
 {
@@ -131,26 +142,26 @@ static int load_cpu_fixture(struct tam_hardware_report *r, const char *path)
 		else if (strcmp(key, "codename") == 0)
 			snprintf(r->codename, sizeof(r->codename), "%s", val);
 		else if (strcmp(key, "family") == 0)
-			r->family = atoi(val);
+			r->family = (int)num_or(val, 0);
 		else if (strcmp(key, "model") == 0)
-			r->model = atoi(val);
+			r->model = (int)num_or(val, 0);
 		else if (strcmp(key, "stepping") == 0)
-			r->stepping = atoi(val);
+			r->stepping = (int)num_or(val, 0);
 		else if (strcmp(key, "cores") == 0)
-			r->cores = atoi(val);
+			r->cores = (int)num_or(val, 0);
 		else if (strcmp(key, "logical_cpus") == 0)
-			r->logical_cpus = atoi(val);
+			r->logical_cpus = (int)num_or(val, 0);
 		else if (strcmp(key, "l1d_kb") == 0) {
-			r->l1d_kb = atoi(val);
+			r->l1d_kb = (int)num_or(val, 0);
 			r->caches_ok = 1;
 		} else if (strcmp(key, "l1i_kb") == 0) {
-			r->l1i_kb = atoi(val);
+			r->l1i_kb = (int)num_or(val, 0);
 			r->caches_ok = 1;
 		} else if (strcmp(key, "l2_kb") == 0) {
-			r->l2_kb = atoi(val);
+			r->l2_kb = (int)num_or(val, 0);
 			r->caches_ok = 1;
 		} else if (strcmp(key, "l3_kb") == 0) {
-			r->l3_kb = atoi(val);
+			r->l3_kb = (int)num_or(val, 0);
 			r->caches_ok = 1;
 		} else if (strcmp(key, "features") == 0) {
 			char *tok;
