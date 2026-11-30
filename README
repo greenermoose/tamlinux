@@ -232,6 +232,7 @@ WHERE THINGS ARE
                     theme, and locked source-install machinery
   src/share/        shared console and firewall templates
   tests/            unit tests, fixtures, proofs, and check-all runner
+  playpen/          interactive demos and scripts for playing with tamlinux
   arch/             architecture and development documents
   keys/             keybinding pointer (tam-idol/keys/keybindings.md)
   bugs/             defect records (B1, B2, ...)
