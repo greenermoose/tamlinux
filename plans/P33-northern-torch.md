@@ -12,7 +12,7 @@
 ## Goal
 
 Move the workstation and fleet laptops onto `tam-pane` (alongside
-`tam-last`, `tam-clam`, `tam-edit`, `tam-view`, `tam-data`, `tam-knox`,
+`tam-last`, `tam-clam`, `tam-edit`, `tam-view`, `tam-grid`, `tam-knox`,
 and `tam-hide`), replace every Hyprland helper and ecosystem tool, delete
 all Hyprland code and configuration from `tamlinux`, and remove the
 Hyprland package tree and every superseded dependency. Northern Torch is
@@ -30,7 +30,7 @@ passing and Hyprland kept as an independent recovery session.
    launchers, bindings, shell services, and plugin manifests with
    `tam-pane` recovery paths.
 2. **Deliver a reproducible session (W31, Done):** Pinned `tam-pane`,
-   `tam-hide`, `tam-last`, `tam-clam`, `tam-edit`, `tam-view`, `tam-data`,
+   `tam-hide`, `tam-last`, `tam-clam`, `tam-edit`, `tam-view`, `tam-grid`,
    `tam-knox`, and `libtam` for the [locked source install](P21-source-install.md)
    with `XWAYLAND=0`.
 3. **Provide guarded console launches (W33, Done):** Added
@@ -125,7 +125,7 @@ M11–M14 replacement workflows.
 ## Dependencies
 
 `tam-pane`, `tam-hide`, `tam-last`, `tam-clam`, `tam-edit`, `tam-view`,
-`tam-data`, `tam-knox`, `libtam`, Quickshell, `xdg-desktop-portal-wlr`,
+`tam-grid`, `tam-knox`, `libtam`, Quickshell, `xdg-desktop-portal-wlr`,
 UWSM.
 
 ## Risks

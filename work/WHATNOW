@@ -3,10 +3,12 @@ WHATNOW
 What tamlinux is doing now and what comes next. Read this first; revise
 it at the end of every session (work/README-work).
 
-Updated: 2026-11-28, with W53
+Updated: 2026-11-30, with W54
 
 
 STATE
+
+  Pin tam-grid for future source builds.
 
   Prepared Tamlinux 0.7.8 (Northern Torch) source-install packaging on dev
   (W53): ships tamlinux 21a3b3f (default bare tam-desktop and start 0.3.3 to

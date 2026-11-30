@@ -47,9 +47,9 @@ class BuildCacheTests(unittest.TestCase):
             self.assertTrue(p2.is_dir())
             self.assertTrue(p3.is_dir())
 
-            # Sibling names sharing a prefix ('tam', 'tam-edit', 'tam-data') never prune each other.
+            # Sibling names sharing a prefix ('tam', 'tam-edit', 'tam-grid') never prune each other.
             edit_p, edit_hit = build.ensure_cached(cache_root, "tam-edit", "ekey", make_builder("edit"))
-            data_p, data_hit = build.ensure_cached(cache_root, "tam-data", "dkey", make_builder("data"))
+            data_p, data_hit = build.ensure_cached(cache_root, "tam-grid", "dkey", make_builder("data"))
             self.assertFalse(edit_hit)
             self.assertFalse(data_hit)
             _, tam_hit = build.ensure_cached(cache_root, "tam", "key3", make_builder("v3"))
