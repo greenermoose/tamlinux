@@ -14,6 +14,8 @@ Work is handed from session to session in `work/`, as
   `AI-Model:` trailers.
 - Transcripts are kept privately by the author.
 
+2026-11-30: Codex CLI `0.172.0` (`gpt-6.2-sol`) integrates six pinned components into the Make source delivery. [Record](work/W55-source-components).
+
 ## Before 2026-11-17
 
 Until 2026-11-17 this repository kept its session records in `docs/ai/`.

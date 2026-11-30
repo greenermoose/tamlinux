@@ -31,6 +31,9 @@ argon2
 pam
 # tam-keys (keybinding explorer): EFL / Elementary UI
 efl
+# tam-dock (native dock): weather data and application launch
+json-c
+glib2
 
 # Core runtime and desktop session
 bash

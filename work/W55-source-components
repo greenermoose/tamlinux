@@ -1,0 +1,29 @@
+W55 SOURCE DELIVERY COMPONENTS
+
+Date: 2026-11-30
+AI harness: codex 0.172.0
+AI model: gpt-6.2-sol
+Transcript: Retained privately by the author.
+Commits: This record accompanies its implementation commit.
+
+GUIDANCE
+
+  Fred: "Package up and test Tamlinux 0.7.9"
+  Fred: "Do the next step"
+
+DONE
+
+  - Staged tam-atom as a library and tam-clif, tam-dock, tam-dump,
+    tam-file, and tam-ring as commands.
+  - Linked the dock with the pinned atom and libtam archives. Included the
+    atom pin in the dock cache key and checked the dock's Arch providers.
+  - Selected the recorded tam-pane revision in the component lock.
+  - Passed the 33 source-install tests and an isolated build and preflight.
+
+FAILED
+
+  Nothing in the integration checks.
+
+HANDOFF
+
+  Prepare the versioned delivery and the target-bound Test plan.

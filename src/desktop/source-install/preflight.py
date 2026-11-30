@@ -26,6 +26,8 @@ BUILD_HEADERS = (
     ("xkbcommon", "xkbcommon/xkbcommon.h", "libxkbcommon"),
     ("elementary", "Elementary.h", "efl"),
     ("ecore-wl2", "Ecore_Wl2.h", "efl"),
+    ("json-c", "json-c/json.h", "json-c"),
+    ("gio-unix-2.0", "gio/gdesktopappinfo.h", "glib2"),
     (None, "magic.h", "file"),
 )
 
@@ -54,6 +56,7 @@ RUNTIME_FILES = {
     "usr/lib/libxkbcommon.so.0": "libxkbcommon",
     "usr/lib/libelementary.so.1": "efl",
     "usr/lib/libecore_wl2.so.1": "efl",
+    "usr/lib/libjson-c.so.5": "json-c", "usr/lib/libgio-2.0.so.0": "glib2",
     "usr/lib/xdg-desktop-portal": "xdg-desktop-portal",
     "usr/lib/xdg-desktop-portal-gtk": "xdg-desktop-portal-gtk",
     "usr/lib/xdg-desktop-portal-wlr": "xdg-desktop-portal-wlr",

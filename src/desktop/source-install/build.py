@@ -15,7 +15,8 @@ from transaction import PAYLOAD_CURRENT, _clone_or_copy, inventory, write_json
 
 PRODUCT = Path(__file__).resolve().parents[3]
 COMPONENTS = ("libtam", "tam", "tamlinux-tools", "tam-edit", "tam-grid", "tam-last", "tam-clam", "tam-pane",
-              "tam-view", "tam-knox", "tam-hide", "tam-keys")
+              "tam-view", "tam-knox", "tam-hide", "tam-keys", "tam-atom", "tam-clif", "tam-dock",
+              "tam-dump", "tam-file", "tam-ring")
 CACHE_SCHEMA = "v2"
 CACHE_KEEP = 2
 BUILD_ENV = {
@@ -227,6 +228,23 @@ def build(repos, work):
     component_trees.append(tamlinux_tree)
 
     # 3. Build or reuse sibling components into their own cached DESTDIRs.
+    atom_key = cache_key(CACHE_SCHEMA, "tam-atom", pins["tam-atom"], libtam_key, arch, PAYLOAD_CURRENT)
+
+    def build_atom(tmp_dir, _target):
+        src_dir = tmp_dir / "src"
+        dest = tmp_dir / "dest"
+        snapshot(repos / "tam-atom", pins["tam-atom"], src_dir)
+        run_make(src_dir, make_env(tmp_dir, library), "install",
+                 f"PREFIX={private}", f"DESTDIR={dest}", link)
+        return dest
+
+    atom_tree, hit = ensure_cached(cache_root, "tam-atom", atom_key, build_atom)
+    record("tam-atom", hit)
+    component_trees.append(atom_tree)
+
+    def install_command(src, dest, env):
+        run_make(src, env, "install", f"PREFIX={private}", f"DESTDIR={dest}")
+
     def install_tam_edit(src, dest, env):
         run_make(src, env, "install", f"PREFIX={private}", f"DESTDIR={dest}",
                  f"PKG_CONFIG_PATH={library}/lib/pkgconfig")
@@ -286,10 +304,19 @@ def build(repos, work):
         ("tam-keys", lambda src, dest, env: run_make(
             src, env, "install", f"PREFIX={private}", f"DESTDIR={dest}", link, "UI=efl",
         )),
+        ("tam-clif", install_command),
+        ("tam-dock", lambda src, dest, env: run_make(
+            src, env, "install", f"PREFIX={private}", f"DESTDIR={dest}", link,
+            f"ATOM_PREFIX={atom_tree / PAYLOAD_CURRENT}",
+        )),
+        ("tam-dump", install_command),
+        ("tam-file", install_command),
+        ("tam-ring", install_command),
     )
 
     for comp, runner in sibling_specs:
-        comp_key = cache_key(CACHE_SCHEMA, comp, pins[comp], libtam_key, arch, PAYLOAD_CURRENT)
+        dependencies = (libtam_key, atom_key) if comp == "tam-dock" else (libtam_key,)
+        comp_key = cache_key(CACHE_SCHEMA, comp, pins[comp], *dependencies, arch, PAYLOAD_CURRENT)
 
         def build_sibling(tmp_dir, _target, _comp=comp, _runner=runner):
             src_dir = tmp_dir / "src"
