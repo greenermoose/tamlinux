@@ -397,7 +397,7 @@ elif name == 'uwsm-app':
         result = self.run_command('tam-restart-shell')
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(self.calls('systemctl')[0]['args'],
-                         ['--user', 'try-restart', 'tamlinux-shell.service'])
+                         ['--user', 'try-restart', 'tamlinux-shell.service', 'tamlinux-dock.service'])
 
 
     def audio_env(self, responses):
@@ -662,6 +662,101 @@ elif name == 'uwsm-app':
         self.assertNotEqual(result.returncode, 0)
         self.assertEqual((state / 'default-nodes').read_text(), nodes)
         self.assertEqual((state / 'default-routes').read_text(), routes)
+
+    def test_owner_routing_dispatches_dock_surfaces_and_keeps_quickshell_services(self):
+        fake_dock = self.bin / 'tam-dock'
+        fake_dock.write_text(
+            f'#!{sys.executable}\n'
+            'import json, os, sys, time\n'
+            'if os.environ.get("TEST_DOCK_SLEEP"):\n'
+            '    time.sleep(5)\n'
+            'log = os.environ.get("TEST_DOCK_LOG")\n'
+            'if log:\n'
+            '    with open(log, "a") as fh:\n'
+            '        fh.write(json.dumps(sys.argv[1:]) + "\\n")\n'
+            'status = int(os.environ.get("TEST_DOCK_STATUS", "0"))\n'
+            'out = os.environ.get("TEST_DOCK_OUTPUT", "ok")\n'
+            'if status == 0 and out:\n'
+            '    print(out)\n'
+            'sys.exit(status)\n'
+        )
+        fake_dock.chmod(0o755)
+        dock_log = self.temp / 'dock-calls.jsonl'
+        def dock_calls():
+            if not dock_log.exists():
+                return []
+            return [json.loads(line) for line in dock_log.read_text().splitlines() if line]
+
+        owner_file = self.config / 'tamlinux/shell/owner'
+        owner_file.parent.mkdir(parents=True, exist_ok=True)
+        owner_file.write_text('# active owner\n  tam-dock  \n')
+
+        # Menu, tamlinux.panels, and dock-owned tamlinux-shell calls route to tam-dock.
+        for args, expected in (
+            (('menu', 'toggle', 'apps'), ['menu', 'toggle', 'apps']),
+            (('menu', 'summon'), ['menu', 'summon', 'root']),
+            (('menu', 'ping'), ['menu', 'ping']),
+            (('menu', 'refresh'), ['menu', 'refresh']),
+            (('menu', 'status'), ['menu', 'status']),
+            (('menu', 'close'), ['menu', 'close']),
+            (('menu', 'open', '{"prompt":"Pick"}'), ['menu', 'open', '{"prompt":"Pick"}']),
+            (('tamlinux.panels', 'summon', 'tamlinux.disk-speedtest'), ['shell', 'summon', 'tamlinux.disk-speedtest']),
+            (('tamlinux-shell', 'toggle', 'fred.clock'), ['shell', 'toggle', 'fred.clock']),
+            (('tamlinux-shell', 'toggleBar'), ['shell', 'toggleBar']),
+            (('tamlinux-shell', 'setBarPosition', 'bottom'), ['shell', 'setBarPosition', 'bottom']),
+            (('tamlinux-shell', 'toggleBarTransparency'), ['shell', 'toggleBarTransparency']),
+            (('tamlinux-shell', 'togglePanelAt', 'right', '1'), ['shell', 'togglePanelAt', 'right', '1']),
+            (('tamlinux-shell', 'call', 'tamlinux.network', 'showQr'), ['shell', 'call', 'tamlinux.network', 'showQr']),
+            (('tamlinux-shell', 'refreshIndicators'), ['shell', 'refreshIndicators']),
+        ):
+            with self.subTest(args=args):
+                dock_log.unlink(missing_ok=True)
+                res = self.run_command('tam-shell', *args,
+                                       TAMLINUX_DOCK=str(fake_dock),
+                                       TEST_DOCK_LOG=str(dock_log))
+                self.assertEqual(res.returncode, 0, res.stderr)
+                self.assertEqual(res.stdout.strip(), 'ok')
+                self.assertEqual(dock_calls(), [expected])
+                self.assertFalse(self.calls('qs'))
+
+        # Non-dock targets and non-dock tamlinux-shell methods still route to Quickshell.
+        dock_log.unlink(missing_ok=True)
+        for args in (
+            ('notifications', 'dismissOne'),
+            ('osd', 'close'),
+            ('theme', 'reload'),
+            ('tamlinux-shell', 'compositorRefresh'),
+        ):
+            res = self.run_command('tam-shell', *args,
+                                   TAMLINUX_DOCK=str(fake_dock),
+                                   TEST_DOCK_LOG=str(dock_log))
+            self.assertEqual(res.returncode, 0, res.stderr)
+        self.assertEqual(dock_calls(), [])
+        self.assertEqual(len(self.calls('qs')), 4)
+
+        # Quiet mode, failure, and timeout match Quickshell semantics.
+        res_fail = self.run_command('tam-shell', 'menu', 'ping',
+                                    TAMLINUX_DOCK=str(fake_dock), TEST_DOCK_STATUS='1')
+        self.assertNotEqual(res_fail.returncode, 0)
+        self.assertIn('not running', res_fail.stderr)
+        res_quiet = self.run_command('tam-shell', '-q', 'menu', 'ping',
+                                     TAMLINUX_DOCK=str(fake_dock), TEST_DOCK_STATUS='1')
+        self.assertEqual((res_quiet.returncode, res_quiet.stdout, res_quiet.stderr), (0, '', ''))
+        res_to = self.run_command('tam-shell', 'menu', 'ping',
+                                  TAMLINUX_DOCK=str(fake_dock), TEST_DOCK_SLEEP='1',
+                                  TAMLINUX_SHELL_IPC_TIMEOUT='0.05s')
+        self.assertNotEqual(res_to.returncode, 0)
+        self.assertIn('not responding', res_to.stderr)
+
+        # Env override back to quickshell routes menu calls to qs again.
+        dock_log.unlink(missing_ok=True)
+        res_qs = self.run_command('tam-shell', 'menu', 'ping',
+                                  TAMLINUX_SURFACE_OWNER='quickshell',
+                                  TAMLINUX_DOCK=str(fake_dock),
+                                  TEST_DOCK_LOG=str(dock_log))
+        self.assertEqual(res_qs.returncode, 0, res_qs.stderr)
+        self.assertEqual(dock_calls(), [])
+        self.assertEqual(self.calls('qs')[-1]['args'][-2:], ['menu', 'ping'])
 
 
 if __name__ == '__main__':

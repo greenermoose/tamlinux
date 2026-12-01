@@ -279,3 +279,53 @@ class SessionLauncherTests(unittest.TestCase):
             self.assertIn("OMARCHY=unset\n", logged)
             self.assertTrue((Path(temp) / ".config/tamlinux/shell/layout.json").is_file())
             self.assertTrue((Path(temp) / ".config/tamlinux/shell/settings.json").is_file())
+
+    def test_session_environment_suppresses_quickshell_surfaces_for_tam_dock(self):
+        spec = importlib.util.spec_from_file_location(
+            "session_start", SOURCE.parent / "shell/host/session_start.py")
+        session_start = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(session_start)
+        with tempfile.TemporaryDirectory() as temp:
+            base = {
+                "HOME": temp,
+                "PATH": "/usr/local/bin:/usr/bin",
+                "TAMLINUX_SERVICES": (
+                    "theme,notifications,osd,clipboard,emojis,imagepicker,reminders,"
+                    "menu,background,polkit,media,idle,nightlight,battery,keybindings,panels"
+                ),
+                "TAMLINUX_PANELS": "audio,bluetooth,network,wifiqr,power,speedtest,disk-speedtest",
+            }
+            # Under default quickshell owner, bar, menu, and panels remain enabled.
+            qs_env, _ = session_start.session_environment(base)
+            self.assertNotEqual(qs_env.get("TAMLINUX_BAR"), "0")
+            self.assertIn("menu", qs_env["TAMLINUX_SERVICES"].split(","))
+            self.assertIn("panels", qs_env["TAMLINUX_SERVICES"].split(","))
+            self.assertEqual(qs_env["TAMLINUX_PANELS"], base["TAMLINUX_PANELS"])
+
+            # Under tam-dock owner (via config file), suppress bar, menu, and panels
+            # while keeping all other Quickshell session services active.
+            owner_file = Path(temp) / ".config/tamlinux/shell/owner"
+            owner_file.parent.mkdir(parents=True, exist_ok=True)
+            owner_file.write_text("tam-dock\n")
+            dock_env, notes = session_start.session_environment(base)
+            self.assertEqual(dock_env.get("TAMLINUX_BAR"), "0")
+            services = dock_env["TAMLINUX_SERVICES"].split(",")
+            self.assertNotIn("menu", services)
+            self.assertNotIn("panels", services)
+            for kept in (
+                "theme", "notifications", "osd", "clipboard", "emojis", "imagepicker",
+                "reminders", "background", "polkit", "media", "idle", "nightlight",
+                "battery", "keybindings",
+            ):
+                self.assertIn(kept, services)
+            self.assertEqual(dock_env["TAMLINUX_PANELS"], "")
+            self.assertNotIn("TAMLINUX_PLUGIN_ENTRIES", dock_env)
+            self.assertTrue(any("suppressing Quickshell bar, menu, and panels" in n for n in notes))
+
+            # Explicit env override back to quickshell restores full Quickshell ownership.
+            rb_env, _ = session_start.session_environment(
+                dict(base, TAMLINUX_SURFACE_OWNER="quickshell")
+            )
+            self.assertNotEqual(rb_env.get("TAMLINUX_BAR"), "0")
+            self.assertIn("menu", rb_env["TAMLINUX_SERVICES"].split(","))
+            self.assertIn("panels", rb_env["TAMLINUX_SERVICES"].split(","))

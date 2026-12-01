@@ -3,4 +3,4 @@
 #
 # try-restart leaves an inactive unit inactive, so the command never starts a
 # second shell.
-exec systemctl --user try-restart tamlinux-shell.service
+exec systemctl --user try-restart tamlinux-shell.service tamlinux-dock.service

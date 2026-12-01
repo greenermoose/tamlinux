@@ -28,6 +28,7 @@ SHELL = HOST.parent
 sys.path.insert(0, str(HOST))
 
 from registry import plugin_entries  # noqa: E402
+from surface_owner import resolve_surface_owner  # noqa: E402
 
 
 def resolve_quickshell(env: dict[str, str] | None = None) -> str:
@@ -202,6 +203,22 @@ def session_environment(environ: dict[str, str]) -> tuple[dict[str, str], list[s
     if notes_file:
         env["TAMLINUX_VERSION_NOTES"] = notes_file
     env["TAMLINUX_HYPRLAND_VERSION"] = compositor_version(env)
+    owner, source, owner_notes = resolve_surface_owner(env)
+    notes.extend(owner_notes)
+    if owner == "tam-dock":
+        env["TAMLINUX_BAR"] = "0"
+        if "TAMLINUX_SERVICES" in env:
+            kept = [
+                item.strip()
+                for item in env["TAMLINUX_SERVICES"].split(",")
+                if item.strip() and item.strip() not in ("menu", "panels")
+            ]
+            env["TAMLINUX_SERVICES"] = ",".join(kept)
+        if "TAMLINUX_PANELS" in env:
+            env["TAMLINUX_PANELS"] = ""
+        notes.append(
+            f"surface owner is tam-dock ({source}); suppressing Quickshell bar, menu, and panels"
+        )
     if env.get("TAMLINUX_BAR") == "0":
         return env, notes
     config = config_home(env)
