@@ -71,7 +71,9 @@ def packaged_plugins_dir() -> Path:
 
 
 def select(workspace, name):
-    if name in ('tam', 'libtam', 'tamlinux-tools', 'tam-pane'):
+    if name == 'tam':
+        return workspace/'tam-bud', ['.'], '.'
+    if name in ('libtam', 'tamlinux-tools', 'tam-pane'):
         return workspace/name, ['.'], '.'
     repo = workspace/'tamlinux'
     desktop, commands, tests, widget_proof = repo_layout(repo)
@@ -171,21 +173,7 @@ def prune_builds(current):
         if str(candidate) not in protected:remove_build(candidate)
 
 
-def build(workspace, name):
-    repo, scopes, make_dir = select(workspace, name)
-    key, files = identity(repo, scopes)
-    revision=run('git','rev-parse','HEAD',cwd=repo,capture=True).strip()
-    dirty=bool(run('git','status','--porcelain','--',*scopes,cwd=repo,capture=True))
-    dependency_key = toolchain_key(name)
-    build_key = hashlib.sha256((key+dependency_key).encode()).hexdigest()
-    folder = state_root()/'builds'/name.replace(':', '-')/build_key
-    manifest = folder/'build.json'
-    if manifest.exists():
-        return json.loads(manifest.read_text())
-    if folder.exists():
-        remove_build(folder)
-    source = folder/'source'
-    source.mkdir(parents=True, exist_ok=True)
+def copy_source(repo, files, source):
     for relative, entry in files.items():
         target = source/relative
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -195,8 +183,32 @@ def build(workspace, name):
             target.symlink_to(entry[1])
         else:
             shutil.copy2(repo/relative, target)
+
+
+def build(workspace, name):
+    repo, scopes, make_dir = select(workspace, name)
+    key, files = identity(repo, scopes)
+    revision=run('git','rev-parse','HEAD',cwd=repo,capture=True).strip()
+    dirty=bool(run('git','status','--porcelain','--',*scopes,cwd=repo,capture=True))
+    guide = workspace/'tam-alot' if name == 'tam' else None
+    guide_key, guide_files = identity(guide, ['.']) if guide else ('', {})
+    dependency_key = toolchain_key(name)
+    build_key = hashlib.sha256((key+dependency_key+guide_key).encode()).hexdigest()
+    folder = state_root()/'builds'/name.replace(':', '-')/build_key
+    manifest = folder/'build.json'
+    if manifest.exists():
+        return json.loads(manifest.read_text())
+    if folder.exists():
+        remove_build(folder)
+    source = folder/'source'
+    source.mkdir(parents=True, exist_ok=True)
+    copy_source(repo, files, source)
     if identity(repo, scopes)[0] != key:
         raise DevError('source changed while snapshotting; retry build')
+    if guide:
+        copy_source(guide, guide_files, folder/'tam-alot')
+        if identity(guide, ['.'])[0] != guide_key:
+            raise DevError('Guide sources changed while snapshotting; retry build')
     if name.startswith('plugin:'):
         packaged=packaged_shell_dir()
         if not (packaged/'shell.qml').is_file():
@@ -209,7 +221,9 @@ def build(workspace, name):
     if make_dir is not None:
         directory = source/make_dir
         # Native targets install into an isolated prefix before overriding any command.
-        targets=['install']
+        targets=['install-full'] if guide else ['install']
+        if guide:
+            make_arguments.append('TAM_ALOT_SRC='+str(folder/'tam-alot'))
         if name=='libtam' and 'install-session:' in (directory/'Makefile').read_text():
             targets += ['install-display','install-session']
         run('make', '-C', directory, *targets, 'PREFIX='+str(prefix),*make_arguments,
@@ -218,7 +232,7 @@ def build(workspace, name):
     record = {'schema': 1, 'component': name, 'repo': str(repo), 'scopes': scopes,
               'revision': revision,'dirty':dirty,
               'sourceKey': key, 'dependencyKey': dependency_key, 'files': files, 'source': str(source), 'prefix': str(prefix),
-              'makeDirectory': make_dir,'makeArguments':make_arguments}
+              'guideSourceKey': guide_key, 'makeDirectory': make_dir,'makeArguments':make_arguments}
     save(manifest, record)
     prune_builds(folder)
     return record
@@ -233,7 +247,7 @@ def check(record, live=False):
     if record['makeDirectory'] is not None:
         directory = source/record['makeDirectory']
         target = 'test' if record['component'] in ('tam', 'libtam', 'tamlinux-tools', 'tam-pane') else 'check'
-        targets=[target]
+        targets=['test-command', 'corpus-check'] if record['component']=='tam' else [target]
         if record['component']=='libtam' and 'test-session:' in (directory/'Makefile').read_text():
             targets += ['test-display','test-session']
         run('make', '-C', directory,*targets, 'PREFIX='+record['prefix'],*record.get('makeArguments',[]),
