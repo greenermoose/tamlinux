@@ -16,7 +16,7 @@ from transaction import PAYLOAD_CURRENT, _clone_or_copy, inventory, write_json
 PRODUCT = Path(__file__).resolve().parents[3]
 COMPONENTS = ("libtam", "tam", "tamlinux-tools", "tam-edit", "tam-grid", "tam-last", "tam-clam", "tam-pane",
               "tam-view", "tam-knox", "tam-hide", "tam-keys", "tam-atom", "tam-clif", "tam-dock",
-              "tam-dump", "tam-file", "tam-ring")
+              "tam-dump", "tam-file", "tam-ring", "tam-math")
 CACHE_SCHEMA = "v2"
 CACHE_KEEP = 2
 BUILD_ENV = {
@@ -267,6 +267,18 @@ def build(repos, work):
         client.write_text('#!/bin/sh\nexec "$(dirname "$0")/tam-last" --client "$@"\n')
         client.chmod(0o755)
 
+    def install_tam_math(src, dest, env):
+        run_make(src, env, "install", f"PREFIX={private}", f"DESTDIR={dest}", link,
+                 f"ATOM_PREFIX={atom_tree / PAYLOAD_CURRENT}")
+        desktop_src = dest / PAYLOAD_CURRENT / "share/applications/tam-math.desktop"
+        if desktop_src.is_file():
+            desktop_dst = dest / "usr/share/applications/tamlinux/tam-math.desktop"
+            desktop_dst.parent.mkdir(parents=True, exist_ok=True)
+            content = desktop_src.read_text().replace("Exec=tam-math", "Exec=/usr/bin/tamlinux/tam-math")
+            desktop_dst.write_text(content)
+            desktop_dst.chmod(0o644)
+            desktop_src.unlink()
+
     sibling_specs = (
         ("tam", lambda src, dest, env: run_make(
             src, env, "install", "install-tldr", f"PREFIX={private}", f"DESTDIR={dest}", link,
@@ -312,10 +324,11 @@ def build(repos, work):
         ("tam-dump", install_command),
         ("tam-file", install_command),
         ("tam-ring", install_command),
+        ("tam-math", install_tam_math),
     )
 
     for comp, runner in sibling_specs:
-        dependencies = (libtam_key, atom_key) if comp == "tam-dock" else (libtam_key,)
+        dependencies = (libtam_key, atom_key) if comp in ("tam-dock", "tam-math") else (libtam_key,)
         comp_key = cache_key(CACHE_SCHEMA, comp, pins[comp], *dependencies, arch, PAYLOAD_CURRENT)
 
         def build_sibling(tmp_dir, _target, _comp=comp, _runner=runner):

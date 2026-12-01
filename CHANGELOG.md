@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.7.10]
+
+- Build and ship `tam-math` 0.1.0 (simple, scientific, and 1D/2D/3D graphing calculator), linked against locked `tam-atom` and `libtam`, and bind `Meta + M`, the Calculator key, and Quick Launch Calculator to open `tam-math`.
+- Update `libtam` to 0.20.8 (man3 pages, examples, B7 split-key fix) and `tam` to command 0.73.0 (corpus 0.146.1).
+- Update `tam-atom` to 0.4.14 (polygon/canvas widget, caret entry insertion), `tam-clif` to 0.4.1 (JWZ threading, intent dispatch, attachments), `tam-dock` to 0.3.11 (native display, tray, and power modules; seat-safe progressive icons), `tam-grid` to 1.2.0 (sort keys, 16-byte cells, streaming JSONL), `tam-last` to 0.3.8 (Noto Sans Devanagari fallback), `tam-pane` to 0.4.10 (three-zone sibling drag-drop split/swap and live drop-zone highlight), and `tam-view` to 0.4.9 (in-place scroll repaint, B4).
+- Refresh pinned revisions for `tam-clam` 0.4.7, `tam-dump` 0.4.0, `tam-edit` 1.3.2, `tam-file` 0.1.1, `tam-hide` 0.3.3, `tam-keys` 0.2.7, `tam-knox` 1.1.10, `tam-ring` 0.2.1, and `tamlinux-tools` 0.1.3.
+
 ## [0.7.9]
 
 - Build and ship tam-atom 0.4.10, tam-clif 0.1.4, tam-dock 0.2.5, tam-dump 0.4.0, tam-file 0.1.1, and tam-ring 0.2.1 from locked sources. The dock links against the locked tam-atom and libtam builds.

@@ -1,0 +1,32 @@
+W56 TAMLINUX 0.7.10 SOURCE COMPONENTS
+
+Date: 2026-12-01
+AI harness: agy 1.5.21
+AI model: gemini-4-neon-medium
+Transcript: Retained privately by the author.
+Commits: Accompanies the 0.7.10 source-install wiring and pin commit.
+
+GUIDANCE
+
+  Fred: "Include the most recent versions of all the Tamlinux programs
+    and libtam in Tamlinux 0.7.10"
+  Fred: "Package up and test Tamlinux 0.7.10"
+
+DONE
+
+  - Added tam-math to src/desktop/source-install/build.py, linking
+    against locked tam-atom and libtam and installing its desktop entry
+    under usr/share/applications/tamlinux/tam-math.desktop.
+  - Updated components.lock to pin all 19 components at their latest
+    dev revisions.
+  - Bumped VERSION to 0.7.10 and added 0.7.10 release notes to
+    CHANGELOG.md.
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  Build the exact 0.7.10 stage, run preflight and test suites, record
+  the delivery in tamlinux-packages, and prepare the Bosgame Test plan.
