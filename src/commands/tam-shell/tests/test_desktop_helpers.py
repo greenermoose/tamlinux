@@ -103,7 +103,13 @@ elif name == 'pactl':
         sys.exit(int(os.environ.get('TEST_AUDIO_STATUS', '0')))
 elif name == 'systemctl':
     if args[1] in ('is-active', 'is-enabled'):
-        print('inactive' if args[1] == 'is-active' else 'disabled')
+        unit = args[-1]
+        active = set(os.environ.get('TEST_ACTIVE_UNITS', '').split(','))
+        if args[1] == 'is-active' and unit in active:
+            if '--quiet' not in args: print('active')
+            sys.exit(0)
+        if '--quiet' not in args:
+            print('inactive' if args[1] == 'is-active' else 'disabled')
         sys.exit(1)
 elif name == 'pgrep': sys.exit(1)
 elif name == 'match-machine': pass
@@ -393,11 +399,30 @@ elif name == 'uwsm-app':
         self.assertEqual(len(list(cache.iterdir())), 3)  # Unrelated and two non-code entries.
         self.assertTrue((immutable / 'Main.qml').exists())
 
-    def test_shell_restart_uses_try_restart_without_starting_an_inactive_unit(self):
+    def test_shell_restart_does_not_start_inactive_units(self):
         result = self.run_command('tam-restart-shell')
         self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertEqual(self.calls('systemctl')[0]['args'],
-                         ['--user', 'try-restart', 'tamlinux-shell.service', 'tamlinux-dock.service'])
+        self.assertEqual([c['args'] for c in self.calls('systemctl')], [
+            ['--user', 'is-active', '--quiet', 'tamlinux-shell.service'],
+            ['--user', 'is-active', '--quiet', 'tamlinux-dock.service'],
+        ])
+
+    def test_shell_restart_restarts_both_units_when_shell_active(self):
+        result = self.run_command('tam-restart-shell', TEST_ACTIVE_UNITS='tamlinux-shell.service')
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual([c['args'] for c in self.calls('systemctl')], [
+            ['--user', 'is-active', '--quiet', 'tamlinux-shell.service'],
+            ['--user', 'restart', 'tamlinux-shell.service', 'tamlinux-dock.service'],
+        ])
+
+    def test_shell_restart_restarts_both_units_when_dock_active(self):
+        result = self.run_command('tam-restart-shell', TEST_ACTIVE_UNITS='tamlinux-dock.service')
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual([c['args'] for c in self.calls('systemctl')], [
+            ['--user', 'is-active', '--quiet', 'tamlinux-shell.service'],
+            ['--user', 'is-active', '--quiet', 'tamlinux-dock.service'],
+            ['--user', 'restart', 'tamlinux-shell.service', 'tamlinux-dock.service'],
+        ])
 
 
     def audio_env(self, responses):
