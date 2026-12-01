@@ -155,8 +155,24 @@ tp.bind("Meta+Ctrl+slash", tp.dsp.spawn("tam-hyprland-monitor-scaling down"), { 
 -- natively in tam-last, foot, and other Wayland terminals without sending
 -- SIGINT or raw Ctrl+V to foreground commands.
 local focused_app_id = nil
+local tam_math_modal = true
+local function is_tam_math(win)
+  return win and win.app_id and win.app_id:match("^tam%-math$") ~= nil
+end
 tp.on("window.focus", function(ev)
   focused_app_id = ev.focused and ev.app_id or nil
+  if tam_math_modal and ev.focused and ev.app_id and ev.app_id:match("^tam%-math$") then
+    tp.dsp.pin("on")()
+  end
+end)
+tp.on("window.open", function(ev)
+  if ev.app_id and ev.app_id:match("^tam%-math$") then
+    tam_math_modal = true
+    local win = tp.focused_window and tp.focused_window() or nil
+    if is_tam_math(win) then
+      tp.dsp.pin("on")()
+    end
+  end
 end)
 
 local terminal_app_ids = {
@@ -222,6 +238,24 @@ tp.bind("XF86PowerOff", tp.dsp.spawn("tam-menu toggle system"), { locked = true,
 tp.bind("Meta+k", tp.dsp.spawn("tam-menu-keybindings"), { desc = "Keybindings" })
 tp.bind("Meta+Shift+k", tp.dsp.spawn("tam-menu-tmux-keybindings"), { desc = "Tmux keybindings" })
 tp.bind("Meta+Ctrl+k", tp.dsp.spawn("tam-menu-herdr-keybindings"), { desc = "Herdr keybindings" })
+tp.bind("Meta+m", tp.dsp.spawn("uwsm-app -- tam-math"), { desc = "Calculator" })
+tp.bind("Meta+Shift+m", function()
+  local win = tp.focused_window and tp.focused_window() or nil
+  if not win or not win.app_id or not win.app_id:match("^tam%-math$") then
+    return
+  end
+  if tam_math_modal then
+    tp.dsp.pin("off")()
+    tp.dsp.toggle_float()()
+    tam_math_modal = false
+  else
+    if not win.floating then
+      tp.dsp.toggle_float()()
+    end
+    tp.dsp.pin("on")()
+    tam_math_modal = true
+  end
+end, { desc = "Toggle tam-math modal/tiled" })
 tp.bind("XF86Calculator", tp.dsp.spawn("uwsm-app -- tam-math"), { desc = "Calculator" })
 
 tp.bind("Meta+Shift+Space", tp.dsp.spawn("tam-shell tamlinux-shell toggleBar"), { desc = "Toggle top bar" })

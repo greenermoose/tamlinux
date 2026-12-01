@@ -1298,6 +1298,24 @@ var entries = [
     "mnemonic": "Remember K for herdr keybindings."
   },
   {
+    "mask": 64,
+    "key": "M",
+    "dispatcher": "exec",
+    "arg": "uwsm-app -- tam-math",
+    "action": "Open tam-math, the Tamlinux calculator, for a quick calculation.",
+    "why": "M is for math, giving a fast keyboard shortcut alongside the calculator key.",
+    "mnemonic": "M for math."
+  },
+  {
+    "mask": 65,
+    "key": "M",
+    "dispatcher": "exec",
+    "arg": "tam-math-modal-toggle",
+    "action": "Toggle tam-math between modal (pinned above other windows) and tiled as a regular window.",
+    "why": "Shift+M extends the calculator shortcut to change how it stays on screen.",
+    "mnemonic": "Shift+M toggles modal mode."
+  },
+  {
     "mask": 0,
     "key": "XF86Calculator",
     "dispatcher": "exec",
