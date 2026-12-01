@@ -1,5 +1,12 @@
 # The `tam` command and offline guide
 
+**Development ownership (2026-12-01):** The command and essential Guide
+live in [tam-bud](https://github.com/greenermoose/tam-bud). The extended
+Guide and curated reference collection live in
+[tam-alot](https://github.com/greenermoose/tam-alot). Workstation builds
+pin both revisions and install the combined Guide.
+
+
 **Project scope (2026-10-06):** Tamlinux is an independent, continuing Linux
 workstation environment aimed at the best possible user experience on any
 hardware. The workstation package remains `tamlinux`; the terminal command is `tam`

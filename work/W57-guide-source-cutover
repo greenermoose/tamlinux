@@ -1,0 +1,19 @@
+W57 GUIDE SOURCE CUTOVER
+
+Date: 2026-12-01
+AI harness: Codex 0.172.0
+AI model: gpt-6.2-sol
+
+GUIDANCE
+
+  Fred: "Implement the plan."
+
+DONE
+
+  The source installer now builds the full Guide from exact tam-bud
+  and tam-alot pins. It checks the pair before building and keys the
+  cached reader and Guide on both revisions.
+
+HANDOFF
+
+  Verify the cutover on the next authorized Test.

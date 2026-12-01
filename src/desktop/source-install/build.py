@@ -14,7 +14,7 @@ from preflight import build_problems
 from transaction import PAYLOAD_CURRENT, _clone_or_copy, inventory, write_json
 
 PRODUCT = Path(__file__).resolve().parents[3]
-COMPONENTS = ("libtam", "tam", "tamlinux-tools", "tam-edit", "tam-grid", "tam-last", "tam-clam", "tam-pane",
+COMPONENTS = ("libtam", "tam-bud", "tam-alot", "tamlinux-tools", "tam-edit", "tam-grid", "tam-last", "tam-clam", "tam-pane",
               "tam-view", "tam-knox", "tam-hide", "tam-keys", "tam-atom", "tam-clif", "tam-dock",
               "tam-dump", "tam-file", "tam-ring", "tam-math")
 CACHE_SCHEMA = "v2"
@@ -47,6 +47,10 @@ def revisions(repos):
             git(repos / name, "cat-file", "-e", f"{pins[name]}^{{commit}}")
         except subprocess.CalledProcessError as error:
             raise ValueError(f"{name}: fetch locked commit {pins[name]} into the local clone") from error
+    bud_manifest = json.loads(git(repos / "tam-bud", "show",
+                                  f"{pins['tam-bud']}:source-build.json"))
+    if bud_manifest.get("tam_alot_revision") != pins["tam-alot"]:
+        raise ValueError("tam-alot lock must match tam-bud/source-build.json")
     return {"tamlinux": product, **pins}
 
 
@@ -279,12 +283,15 @@ def build(repos, work):
             desktop_dst.chmod(0o644)
             desktop_src.unlink()
 
+    def install_tam_bud(src, dest, env):
+        alot = src.parent / "tam-alot"
+        snapshot(repos / "tam-alot", pins["tam-alot"], alot)
+        run_make(src, env, "install-full", f"PREFIX={private}", f"DESTDIR={dest}", link,
+                 f"TAM_ALOT_SRC={alot}", f"CULTIVAR_ROOT={private}",
+                 f"DATADIR={private}/share/tamlinux/knowledge", f"DOCDIR={private}/share/doc")
+
     sibling_specs = (
-        ("tam", lambda src, dest, env: run_make(
-            src, env, "install", "install-tldr", f"PREFIX={private}", f"DESTDIR={dest}", link,
-            f"CULTIVAR_ROOT={private}",
-            f"DATADIR={private}/share/tamlinux/knowledge", f"DOCDIR={private}/share/doc",
-        )),
+        ("tam-bud", install_tam_bud),
         ("tamlinux-tools", lambda src, dest, env: run_make(
             src, env, "install-file-select", "install-journal", f"PREFIX={private}", f"DESTDIR={dest}", link,
         )),
@@ -329,6 +336,8 @@ def build(repos, work):
 
     for comp, runner in sibling_specs:
         dependencies = (libtam_key, atom_key) if comp in ("tam-dock", "tam-keys", "tam-math") else (libtam_key,)
+        if comp == "tam-bud":
+            dependencies += (pins["tam-alot"],)
         comp_key = cache_key(CACHE_SCHEMA, comp, pins[comp], *dependencies, arch, PAYLOAD_CURRENT)
 
         def build_sibling(tmp_dir, _target, _comp=comp, _runner=runner):

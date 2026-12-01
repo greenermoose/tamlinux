@@ -3,10 +3,12 @@ WHATNOW
 What tamlinux is doing now and what comes next. Read this first; revise
 it at the end of every session (work/README-work).
 
-Updated: 2026-12-01, with W56
+Updated: 2026-12-01, with W57
 
 
 STATE
+ 
+  The full Guide now builds from tam-bud and tam-alot (W57).
 
   The source builder now stages tam-math 0.1.0 alongside the other 18
   locked components (W56). The dev source version is 0.7.10 with release

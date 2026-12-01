@@ -540,7 +540,7 @@ The public Tamlinux inventory was checked against GitHub on 2026-10-09. Each rep
 | omawrite | [File](https://github.com/greenermoose/omawrite/blob/patchset/v0.5.0/ACKNOWLEDGEMENTS.md) |
 | plugin-fred-tamlinux | [File](https://github.com/greenermoose/plugin-fred-tamlinux/blob/main/ACKNOWLEDGEMENTS.md) |
 | sysinfo-fred-tamlinux | [File](https://github.com/greenermoose/sysinfo-fred-tamlinux/blob/main/ACKNOWLEDGEMENTS.md) |
-| tam | [File](https://github.com/greenermoose/tam/blob/main/ACKNOWLEDGEMENTS.md) |
+| tam | [File](https://github.com/greenermoose/tam-alot/blob/dev/ACKNOWLEDGEMENTS.md) |
 | tamlinux | [File](https://github.com/greenermoose/tamlinux/blob/main/ACKNOWLEDGEMENTS.md) |
 | tides-fred-tamlinux | [File](https://github.com/greenermoose/tides-fred-tamlinux/blob/main/ACKNOWLEDGEMENTS.md) |
 | weather-fred-tamlinux | [File](https://github.com/greenermoose/weather-fred-tamlinux/blob/main/ACKNOWLEDGEMENTS.md) |
