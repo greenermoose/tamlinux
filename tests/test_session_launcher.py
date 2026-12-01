@@ -4,6 +4,7 @@ import json
 import os
 from pathlib import Path
 import subprocess
+import sys
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -192,3 +193,89 @@ class SessionLauncherTests(unittest.TestCase):
         self.assertIn(",polkit,", shell_unit)
         monitor_unit = (units / "tamlinux-monitor-watch.service").read_text()
         self.assertIn("ConditionEnvironment=HYPRLAND_INSTANCE_SIGNATURE\n", monitor_unit)
+        dock_unit = (units / "tamlinux-dock.service").read_text()
+        self.assertIn("After=graphical-session.target\n", dock_unit)
+        self.assertIn("PartOf=graphical-session.target\n", dock_unit)
+        self.assertIn("ConditionEnvironment=WAYLAND_DISPLAY\n", dock_unit)
+        self.assertIn("Restart=on-failure\n", dock_unit)
+        self.assertIn("WantedBy=graphical-session.target\n", dock_unit)
+
+    def test_surface_owner_resolution_and_dock_start(self):
+        owner_spec = importlib.util.spec_from_file_location(
+            "surface_owner", SOURCE.parent / "shell/host/surface_owner.py")
+        surface_owner = importlib.util.module_from_spec(owner_spec)
+        owner_spec.loader.exec_module(surface_owner)
+
+        dock_spec = importlib.util.spec_from_file_location(
+            "dock_start", SOURCE.parent / "shell/host/dock_start.py")
+        dock_start = importlib.util.module_from_spec(dock_spec)
+        dock_spec.loader.exec_module(dock_start)
+
+        with tempfile.TemporaryDirectory() as temp:
+            base = {"HOME": temp, "PATH": "/usr/local/bin:/usr/bin"}
+            # Default when neither env nor config file exists.
+            self.assertEqual(surface_owner.resolve_surface_owner(base), ("quickshell", "default", []))
+
+            # Config file selects tam-dock, ignoring blank lines and comments.
+            owner_file = Path(temp) / ".config/tamlinux/shell/owner"
+            owner_file.parent.mkdir(parents=True, exist_ok=True)
+            owner_file.write_text("# surface owner\n\n  TAM-DOCK \n")
+            self.assertEqual(surface_owner.resolve_surface_owner(base), ("tam-dock", "config", []))
+
+            # Environment variable overrides config file.
+            env_override = dict(base, TAMLINUX_SURFACE_OWNER="quickshell")
+            self.assertEqual(surface_owner.resolve_surface_owner(env_override), ("quickshell", "env", []))
+
+            # Unknown environment value falls back safely to quickshell with a note.
+            bad_env = dict(base, TAMLINUX_SURFACE_OWNER="bogus")
+            owner, source, notes = surface_owner.resolve_surface_owner(bad_env)
+            self.assertEqual((owner, source), ("quickshell", "fallback"))
+            self.assertTrue(notes)
+
+            # Unknown config file value falls back safely to quickshell with a note.
+            owner_file.write_text("bogus\n")
+            owner, source, notes = surface_owner.resolve_surface_owner(base)
+            self.assertEqual((owner, source), ("quickshell", "fallback"))
+            self.assertTrue(notes)
+
+            # dock_start exits 0 cleanly when owner is quickshell (standby for Restart=on-failure).
+            owner_file.unlink()
+            res = subprocess.run(
+                [sys.executable, "-I", str(SOURCE.parent / "shell/host/dock_start.py")],
+                env=base, capture_output=True, text=True,
+            )
+            self.assertEqual(res.returncode, 0, res.stderr)
+            self.assertIn("standing by", res.stderr)
+
+            # dock_start rejects relative TAMLINUX_DOCK executables when tam-dock is selected.
+            res_rel = subprocess.run(
+                [sys.executable, "-I", str(SOURCE.parent / "shell/host/dock_start.py")],
+                env=dict(base, TAMLINUX_SURFACE_OWNER="tam-dock", TAMLINUX_DOCK="relative/tam-dock"),
+                capture_output=True, text=True,
+            )
+            self.assertEqual(res_rel.returncode, 2, res_rel.stderr)
+
+            # dock_start seeds shared layout.json & settings.json and execs --menu-control.
+            fake_dock = Path(temp) / "fake-tam-dock"
+            log_file = Path(temp) / "dock.log"
+            fake_dock.write_text(
+                "#!/bin/sh\n"
+                "printf '%s\\n' \"$*\" > \"$TEST_DOCK_LOG\"\n"
+                "printf 'LAYOUT=%s\\n' \"$TAMLINUX_BAR_LAYOUT\" >> \"$TEST_DOCK_LOG\"\n"
+                "printf 'OMARCHY=%s\\n' \"${OMARCHY_STALE:-unset}\" >> \"$TEST_DOCK_LOG\"\n"
+            )
+            fake_dock.chmod(0o755)
+            owner_file.write_text("tam-dock\n")
+            res_run = subprocess.run(
+                [sys.executable, "-I", str(SOURCE.parent / "shell/host/dock_start.py")],
+                env=dict(base, TAMLINUX_DOCK=str(fake_dock), TEST_DOCK_LOG=str(log_file),
+                         OMARCHY_STALE="old"),
+                capture_output=True, text=True,
+            )
+            self.assertEqual(res_run.returncode, 0, res_run.stderr)
+            logged = log_file.read_text()
+            self.assertIn("--menu-control\n", logged)
+            self.assertIn(f"LAYOUT={temp}/.config/tamlinux/shell/layout.json\n", logged)
+            self.assertIn("OMARCHY=unset\n", logged)
+            self.assertTrue((Path(temp) / ".config/tamlinux/shell/layout.json").is_file())
+            self.assertTrue((Path(temp) / ".config/tamlinux/shell/settings.json").is_file())

@@ -121,10 +121,14 @@ class ProductInstall(unittest.TestCase):
             self.assertNotIn("tam-bundle", desktop)
             unit = stage / "usr/lib/systemd/user/tamlinux-shell.service"
             self.assertIn("/usr/lib/tamlinux/current/share/tamlinux/shell", unit.read_text())
+            dock_unit = stage / "usr/lib/systemd/user/tamlinux-dock.service"
+            dock_unit_text = dock_unit.read_text()
+            self.assertIn("/usr/lib/tamlinux/current/share/tamlinux/shell/host/dock_start.py", dock_unit_text)
+            self.assertIn("/usr/lib/tamlinux/current/bin/tam-dock", dock_unit_text)
             wants = unit.parent / "graphical-session.target.d/50-tamlinux-services.conf"
             self.assertEqual(
                 wants.read_text(),
-                "[Unit]\nWants=tam-bt-agent.service tam-crash-watch.service tam-fcitx5.service tamlinux-shell.service\n",
+                "[Unit]\nWants=tam-bt-agent.service tam-crash-watch.service tam-fcitx5.service tamlinux-dock.service tamlinux-shell.service\n",
             )
             timer_wants = unit.parent / "timers.target.d/50-tamlinux-services.conf"
             self.assertEqual(

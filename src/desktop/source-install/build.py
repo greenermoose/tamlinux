@@ -312,9 +312,9 @@ def build(repos, work):
         ("tam-hide", lambda src, dest, env: run_make(
             src, env, "install", f"PREFIX={private}", f"DESTDIR={dest}",
         )),
-        # Preserve the packaged EFL UI. The development default needs tam-atom.
         ("tam-keys", lambda src, dest, env: run_make(
-            src, env, "install", f"PREFIX={private}", f"DESTDIR={dest}", link, "UI=efl",
+            src, env, "install", f"PREFIX={private}", f"DESTDIR={dest}", link,
+            f"ATOM_PREFIX={atom_tree / PAYLOAD_CURRENT}",
         )),
         ("tam-clif", install_command),
         ("tam-dock", lambda src, dest, env: run_make(
@@ -328,7 +328,7 @@ def build(repos, work):
     )
 
     for comp, runner in sibling_specs:
-        dependencies = (libtam_key, atom_key) if comp in ("tam-dock", "tam-math") else (libtam_key,)
+        dependencies = (libtam_key, atom_key) if comp in ("tam-dock", "tam-keys", "tam-math") else (libtam_key,)
         comp_key = cache_key(CACHE_SCHEMA, comp, pins[comp], *dependencies, arch, PAYLOAD_CURRENT)
 
         def build_sibling(tmp_dir, _target, _comp=comp, _runner=runner):

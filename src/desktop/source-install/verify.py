@@ -137,11 +137,14 @@ def permission_problems(system):
 def session_problems(system):
     runtime_pane = system.root / PAYLOAD_CURRENT / "bin/tam-pane"
     runtime_keys = system.root / PAYLOAD_CURRENT / "bin/tam-keys"
+    runtime_dock = system.root / PAYLOAD_CURRENT / "bin/tam-dock"
     problems = []
     if runtime_pane.exists() and not (runtime_pane.is_file() and os.access(runtime_pane, os.X_OK)):
         problems.append(f"packaged tam-pane binary is not executable: {runtime_pane}")
     if runtime_keys.exists() and not (runtime_keys.is_file() and os.access(runtime_keys, os.X_OK)):
         problems.append(f"packaged tam-keys binary is not executable: {runtime_keys}")
+    if runtime_dock.exists() and not (runtime_dock.is_file() and os.access(runtime_dock, os.X_OK)):
+        problems.append(f"packaged tam-dock binary is not executable: {runtime_dock}")
     if system.root != Path("/"):
         return problems
     config = Path(os.environ.get("XDG_CONFIG_HOME") or Path(os.environ["HOME"]) / ".config")
