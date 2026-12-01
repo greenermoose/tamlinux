@@ -1,5 +1,6 @@
 """Stage a workstation from committed, local Git objects with per-component caching."""
 import hashlib
+import json
 import os
 from pathlib import Path
 import re

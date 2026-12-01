@@ -65,6 +65,9 @@ def local_make_install(base, root, stage):
     for name in COMPONENTS:
         (base / name).mkdir()
         commits[name] = commit(base / name)
+    write_json(base / "tam-bud/source-build.json",
+               {"tam_alot_revision": commits["tam-alot"]})
+    commits["tam-bud"] = commit(base / "tam-bud")
     (checkout / "components.lock").write_text("".join(f"{name} {rev}\n" for name, rev in commits.items()))
     commits["tamlinux"] = commit(checkout)
     manifest = stage / "manifest.json"
