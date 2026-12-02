@@ -4,7 +4,8 @@ STATE
 
   Northern Torch Develop is 0.7.11. tamlinux owns the cultivar pins,
   tam-stem owns desktop integration, and tam-bud owns the grow engine.
-  W59 pins the cleanup for the retired Quickshell plugin command.
+  W59 pins and verifies retirement of the Quickshell plugin command
+  in an isolated upgrade and rollback rehearsal.
 
 NEXT
 
