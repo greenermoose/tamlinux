@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.7.14]
+
+- Update `tam-stem` to 0.2.3 (`1046335`): own the graphical session via a named systemd user scope and target (`tamlinux-session.target`), replace the wlr capture portal with the native Tamlinux capture portal (compositor grant, Ta consent, screenshots, and PipeWire streams), route desktop clipboard actions through `tam-twig`, and clean up retired Quickshell tests.
+- Update `tam-twig` to 0.4.6 (`cab5279`, replacing `tam-dock`): add native clipboard commands and launch dock desktop entries inside the session app scope.
+- Update `tam-bud` to 0.76.4 (`57c0baf`): stage and verify the native systemd session, capture portal, and staged `tam-twig` clipboard without requiring UWSM or `xdg-desktop-portal-wlr`.
+
 ## [0.7.13]
 
 - Update `tam-dock` to 0.4.5 (`9cebb52`): keep the current bar row stable on pointer hover when revealing inactive indicators would exceed the bar width and force Overflow under the pointer.
