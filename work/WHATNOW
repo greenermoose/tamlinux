@@ -1,28 +1,12 @@
 WHATNOW
 
-What tamlinux is doing now and what comes next. Read this first; revise
-it at the end of every session (work/README-work).
-
-Updated: 2026-12-01, with W58
-
-
 STATE
 
-  tamlinux is now strictly a cultivar-pinning and delivery-record
-  repository with zero executable code (W58). VERSION is 0.7.11
-  (Northern Torch).
-
-  - Workstation commands, desktop stem, and tam-file-select /
-    tam-journal now live in tam-stem (pinned at 7bd6503, 0.2.0, zero
-    Quickshell/QML).
-  - Scion grow/preflight/layout/transaction/verify/rollback machinery
-    and rootstock tools now live in tam-bud (pinned at d83ecf3, 0.75.0).
-  - Historical deliveries/ and notes/ were imported from retiring
-    tamlinux-packages.
-
+  Northern Torch Develop is 0.7.11. tamlinux owns the cultivar pins,
+  tam-stem owns desktop integration, and tam-bud owns the grow engine.
+  W59 pins the cleanup for the retired Quickshell plugin command.
 
 NEXT
 
-  1. Rehearse a full tam grow build from tam-bud against tamlinux 0.7.11.
-  2. Candidate preparation, Test, Run, and Release happen only on Fred's
-     exact stage word.
+  1. Finish the tam-pane and tam-dock session cutover.
+  2. Use an exact recorded candidate for a separately authorized Test.

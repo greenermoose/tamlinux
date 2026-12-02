@@ -185,47 +185,13 @@ VALUES
 
 DESKTOP SHELL
 
-Tamlinux's desktop is Hyprland and Quickshell. The fred.* plugin suite is
-owned here, one directory per plugin under src/desktop/plugins/
-<src/desktop/plugins/README>, hosted by the shell in src/desktop/shell/
-<src/desktop/README>. History, releases, and development branches from the
-earlier independent repositories are preserved as namespaced fred.<name>/
-refs in this repository.
+Northern Torch develops tam-pane as its Wayland compositor and tam-dock
+as its native bar, menu, and panels. tam-stem supplies session integration
+and the retained clock, keyboard and monitor helpers used by tam-dock.
+See components.lock for the exact revisions.
 
-  fred.workspaces
-  <src/desktop/plugins/fred.workspaces>
-
-  fred.clock
-  <src/desktop/plugins/fred.clock>
-
-  fred.keyboard
-  <src/desktop/plugins/fred.keyboard>
-
-  fred.sysinfo
-  <src/desktop/plugins/fred.sysinfo>
-
-  fred.tides
-  <src/desktop/plugins/fred.tides>
-
-  fred.weather
-  <src/desktop/plugins/fred.weather>
-
-  fred.monitor
-  <src/desktop/plugins/fred.monitor>
-
-  fred.agents
-  <src/desktop/plugins/fred.agents>
-
-  fred.tamversion
-  <src/desktop/plugins/fred.tamversion>
-
-The independent greenermoose/*-fred-tamlinux plugin repositories and the
-Omarchy-era showcase site are frozen; their released 1.x versions remain for
-reference. Product plugins and tam-plugin <src/commands/tam-plugin/README>
-live in this repository. Carried third-party patches are recorded in
-ecosystem-fred-tamlinux
-<https://github.com/greenermoose/ecosystem-fred-tamlinux>.
-
+Earlier Quickshell plugin releases are preserved in Tamlinux history and
+the frozen greenermoose/*-fred-tamlinux repositories.
 
 WHERE THINGS ARE
 

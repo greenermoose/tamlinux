@@ -1,0 +1,24 @@
+W59 RETIRE THE PLUGIN CLI
+
+Date: 2026-12-02
+AI harness: Codex CLI 0.173.0
+AI model: gpt-6.2-sol
+Transcript: Retained privately by the author.
+
+GUIDANCE
+
+  Fred: "Implement the plan."
+
+DONE
+
+  - Pinned the native helper docs, Guide lesson, and explicit selection
+    for archived delivery audits.
+  - Kept CLI retirement on the existing source-generation switch.
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  Check the assembled stage and rollback in an isolated root.

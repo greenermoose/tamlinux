@@ -142,10 +142,9 @@ checks and version numbers do not replace Fred's physical acceptance.
 
 ## What Tamlinux version is not
 
-Plugin versions (`fred.workspaces`, `fred.clock`, and the rest), the
-`tam-plugin` CLI, and the `ecosystem-fred-tamlinux` patch registry stay
-independent artifacts. They have their own `VERSION` or `manifest.json`
-numbers.
+Pinned components have their own versions. `components.lock` identifies the
+exact revisions assembled for a cultivar. The ecosystem patch registry and
+historical Quickshell plugin releases have independent versions.
 
 The last overlay-era workstation composite was **1.5.1**. Those git
 tags stay. They are no longer the product version. 0.0.1 is that overlay
