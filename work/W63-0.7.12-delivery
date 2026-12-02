@@ -1,0 +1,33 @@
+W63 RECORD 0.7.12 SOURCE DELIVERY
+
+Date: 2026-12-02
+AI harness: agy 1.5.22
+AI model: gemini-4-neon-medium
+Transcript: Retained privately by the author.
+Commits: f07a7e0, plus this record's commit.
+
+GUIDANCE
+
+  Fred: "yes to #2" (fix tam knowledge corpus lookup, pin tam-dock
+    660cbfc, and prepare Tamlinux 0.7.12 for slowhp Test)
+  Fred: "the knowledge corpus should be installed ot
+    /usr/share/doc/tamlinux. Where else would it go?"
+
+DONE
+
+  - Pinned libtam 0.21.0 (7d1643e), tam-dock 0.4.4 (660cbfc), and
+    tam-bud 0.76.3 (155ed81) in Tamlinux 0.7.12 (cultivar commit
+    f07a7e0).
+  - Verified tam-dock 0.4.4 full test suite (all C unit tests,
+    native-device-bus, prog-rows, smoke, control-routing), 39 tam-bud
+    grow tests, and full local 0.7.12 build + preflight (manifest
+    d952e91435fa12225cfb4092ae0b0d5381a7f1d4b91876c2d7cb21d7b38e43df).
+  - Recorded deliveries/tamlinux-0.7.12.json and notes/tamlinux-0.7.12.txt.
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  Stage and run live 0.7.12 source-install Test on slowhp.

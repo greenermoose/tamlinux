@@ -1,0 +1,12 @@
+Tamlinux 0.7.12 version notes
+
+- Update `libtam` to 0.21.0 (`7d1643e`) with native D-Bus integration
+  (`libtam-dbus`) and stage it in `tam-bud` `grow/build.py`.
+- Update `tam-dock` to 0.4.4 (`660cbfc`): port tray, Bluetooth, network,
+  and power integrations to native D-Bus (replacing the `bluetoothctl`
+  parser that crashed on hosts without a Bluetooth adapter) and replace
+  `json-c` with `libtam` JSON.
+- Update `tam-bud` to 0.76.3 (`155ed81`): install the Guide knowledge
+  corpus under `/usr/share/doc/tamlinux/knowledge` (alongside
+  `/usr/share/doc/tamlinux/tldr`) so `/usr/bin/tam` resolves the corpus
+  out of the box.
