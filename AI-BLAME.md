@@ -14,6 +14,8 @@ Work is handed from session to session in `work/`, as
   `AI-Model:` trailers.
 - Transcripts are kept privately by the author.
 
+2026-12-02: Antigravity `1.5.22` (`gemini-4-neon-medium`) pins `tam-dock` 0.4.5 and `tam-bud` 0.76.4 and records the Tamlinux 0.7.13 source delivery and version notes. [Record](work/W64-0.7.13-delivery).
+
 2026-12-02: Antigravity `1.5.22` (`gemini-4-neon-medium`) pins `libtam` 0.21.0, `tam-dock` 0.4.4, and `tam-bud` 0.76.3 and records the Tamlinux 0.7.12 source delivery and version notes. [Record](work/W63-0.7.12-delivery).
 
 2026-12-02: Antigravity `1.5.22` (`gemini-4-neon-medium`) builds, verifies, and records the Tamlinux 0.7.11 source delivery and version notes. [Record](work/W62-0.7.11-delivery).

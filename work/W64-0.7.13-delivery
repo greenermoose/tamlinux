@@ -1,0 +1,30 @@
+W64 RECORD 0.7.13 SOURCE DELIVERY
+
+Date: 2026-12-02
+AI harness: agy 1.5.22
+AI model: gemini-4-neon-medium
+Transcript: Retained privately by the author.
+Commits: 75d061f, plus this record's commit.
+
+GUIDANCE
+
+  Fred: "yes to 1, 2, and 3. Package up Tamlinux 0.7.13 and on slowhp
+    test Tamlinux 0.7.13."
+
+DONE
+
+  - Pinned tam-dock 0.4.5 (9cebb52, hover stability fix) and tam-bud
+    0.76.4 (d2a61f9, wl-clipboard prerequisite) in Tamlinux 0.7.13
+    (cultivar commit 75d061f).
+  - Verified tam-dock 0.4.5 full test suite, 39 tam-bud grow tests,
+    and cached local 0.7.13 build + preflight (manifest
+    5b887747afdf84e0222acf923b073e8148bd6d266634ecd48f0c5f31add3bb77).
+  - Recorded deliveries/tamlinux-0.7.13.json and notes/tamlinux-0.7.13.txt.
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  Build, stage, and run live 0.7.13 source-install Test on slowhp.

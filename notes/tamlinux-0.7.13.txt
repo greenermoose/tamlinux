@@ -1,0 +1,9 @@
+Tamlinux 0.7.13 version notes
+
+- Update `tam-dock` to 0.4.5 (`9cebb52`): keep the current bar row
+  stable on pointer hover when revealing inactive indicators would
+  exceed the bar width and force Overflow under the pointer.
+- Update `tam-bud` to 0.76.4 (`d2a61f9`): declare `wl-clipboard` in
+  `grow/arch-packages` and verify `wl-copy`/`wl-paste` in
+  `grow/preflight.py` so screenshot clipboard paste works out of the
+  box.
