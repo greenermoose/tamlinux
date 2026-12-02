@@ -2,12 +2,10 @@ WHATNOW
 
 STATE
 
-  Northern Torch Develop is 0.7.11. tamlinux owns the cultivar pins,
-  tam-stem owns desktop integration, and tam-bud owns the grow engine.
-  W59 pins and verifies retirement of the Quickshell plugin command
-  in an isolated upgrade and rollback rehearsal.
+  Northern Torch Develop is 0.7.11. W60 pins the native dock session,
+  Hyprland-free Arch preflight and native compositor idle power.
 
 NEXT
 
-  1. Finish the tam-pane and tam-dock session cutover.
+  1. Verify the isolated grow and rollback.
   2. Use an exact recorded candidate for a separately authorized Test.
