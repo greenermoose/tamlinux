@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.7.12]
+
+- Update `tam-dock` to 0.4.4 (`660cbfc`): port tray, Bluetooth, network, and power integrations to native D-Bus (replacing the `bluetoothctl` parser that crashed on hosts without a Bluetooth adapter) and replace `json-c` with `libtam` JSON.
+- Update `tam-bud` to 0.76.3 (`3772f07`): install the Guide knowledge corpus under `/usr/share/doc/tamlinux/knowledge` (alongside `/usr/share/doc/tamlinux/tldr`) so `/usr/bin/tam` resolves the corpus out of the box.
+
 ## [0.7.11]
 
 - Start the native tam-dock session by default and remove Hyprland, hyprbars, and hypridle from the Arch prerequisite checks. Use tam-pane 0.4.12 for native idle display blanking and suspend.
