@@ -3,249 +3,26 @@ WHATNOW
 What tamlinux is doing now and what comes next. Read this first; revise
 it at the end of every session (work/README-work).
 
-Updated: 2026-12-01, with W57
+Updated: 2026-12-01, with W58
 
 
 STATE
- 
-  The full Guide now builds from tam-bud and tam-alot (W57).
 
-  The source builder now stages tam-math 0.1.0 alongside the other 18
-  locked components (W56). The dev source version is 0.7.10 with release
-  notes for all 19 updated component pins.
+  tamlinux is now strictly a cultivar-pinning and delivery-record
+  repository with zero executable code (W58). VERSION is 0.7.11
+  (Northern Torch).
 
-  The source builder stages tam-atom and five more commands from locked
-  clones (W55). tam-dock links the locked atom and libtam archives.
-  The dev source version is 0.7.9 with release notes for the selected pins.
-
-  Pin tam-grid for future source builds.
-
-  Prepared Tamlinux 0.7.8 (Northern Torch) source-install packaging on dev
-  (W53): ships tamlinux 21a3b3f (default bare tam-desktop and start 0.3.3 to
-  tam-pane, keeping tam-desktop hyprland for recovery) and Makefile
-  DELIVERY_OUT support, updates libtam to 0.15.2 (facae66, wrap long table
-  cells in libtam-render), tam-knox to 1.1.7 (63f06d4), tam-last to 0.3.2
-  (845a159, 0.3.1 polish + 0.3.2 window header bar, scrollback badge, and
-  close button), tam-clam to 0.4.1 (b71623a, POSIX shell options -v/-b/-h/
-  ignoreeof), and tam (d76a84d, command 0.72.0 / corpus 0.141.1), while
-  holding tam-keys at 0.1.9 (95321c7) during codex's active 0.2.0 Ta trial,
-  and bumped VERSION/CHANGELOG.md to 0.7.8.
-
-  Switched bare tam-desktop and the start activities menu to default to
-  tam-pane on dev (W52): console.py now sets DEFAULT_SESSION = "tam-pane"
-  (keeping tam-desktop hyprland for recovery), desktop and console.py
-  --help show tam-pane as default, start/menu.json item a describes the
-  tam-pane desktop (start 0.3.3), and unit tests in test_console_desktop.py
-  (13/13), test_tam_pane_battery.py (3/3), and src/commands/start check
-  pass.
-
-  Prepared Tamlinux 0.7.7 (Northern Torch) source-install packaging on dev
-  (W51): updated tam-pane to 0.4.5+ (3343910, P5 frame-clock animations
-  off by default, W52 drag-drop-to-split, tp.focused_window() Lua API),
-  tam-clam (1943fdf, Wayland/X11 system clipboard on Ctrl+V), tam-knox to
-  1.1.6 (2f06387, default diff word-wrap and w toggle-wrap), and tam
-  (6524a84, command 0.72.0 / corpus 0.141.0), alongside tamlinux 8ed1169
-  (terminal-aware Meta+C/Meta+V in tam-pane.lua) and b8119e6 (check-all
-  isolation), and bumped VERSION/CHANGELOG.md to 0.7.7.
-
-  Prepared Tamlinux 0.7.6 (Northern Torch) source-install wiring on dev
-  (W50): added tam-keys 0.1.9 (95321c7) with efl prerequisite in
-  arch-packages/preflight.py/verify.py, updated tam-pane to 0.4.3
-  (9688bc8, zwp_keyboard_shortcuts_inhibit_manager_v1 + P5 blur +
-  opening-key chord confirmation), updated tam-knox to 1.1.5 (912f284,
-  guidance sorting/grouping/refresh), and bumped VERSION/CHANGELOG.md to
-  0.7.6.
-
-  Wired tam-menu-keybindings and src/desktop/session/tam-pane.lua to
-  launch the new EFL Keybinding Explorer (tam-keys) centered as a
-  1040x720 floating window on Meta + K when running under tam-pane,
-  while preserving the Quickshell fallback under Hyprland (W49).
-
-  Updated the Northern Torch (PH03) section of ROADMAP.md and
-  plans/P33-northern-torch.md for 0.7.5 (W48): recorded 0.7.0-0.7.2
-  (M1-M8), 0.7.3 (M11-M14 wiring), 0.7.4 (cultivar guard), and 0.7.5
-  (Test accepted 2026-11-27) as done, gave 0.7.4 and 0.7.5 separate rows,
-  and aligned the remaining stages (Stage 3 physical/fleet acceptance and
-  default switch, Stage 4 complete Hyprland removal).
-
-  Prepared and tested the Northern Torch 0.7.5 source selection with
-  tam-pane 0.4.1 (W47). It preserves pointer focus, fixes repeating macro
-  keys, and adjusts centered Dwindle placement. Fred accepted 0.7.5 Test
-  on 2026-11-27.
-
-  VERSION reads 0.7.4 and CULTIVAR reads Northern Torch on dev (all eleven
-  component pins in components.lock unchanged from 0.7.3). Fixed the stale
-  KBN WB cultivar name shown before the console login prompt and in
-  installed cultivar metadata, and added a build-time VERSION/CULTIVAR
-  consistency check in src/desktop/install-product.py.
-
-  VERSION read 0.7.3 on dev. components.lock pins tam-pane 0.3.0 (2de3b52),
-  tam-hide 0.3.1 (9d4fe8b), and tam-last (673777d) while keeping the other
-  eight component pins unchanged from 0.7.2.
-
-  Milestones 11-14 (Northern Torch Stage 2) are wired on `dev` against
-  `tam-pane 0.2.17` (`7859658`) in `components.lock` while keeping Hyprland
-  fallback intact until Stage 3 (W45): `tam-system-sleep-lock` polls
-  `tam-pane msg lock_state`; `tam-toggle-nightlight` uses native `gamma` IPC;
-  `tam-capture-region`/`screenshot`/`text`/`qr` and `Meta+Print` color picker
-  use native `freeze` and `pixel` IPC; laptop/clamshell/input/window commands
-  (`tam-hw-touchpad`, `tam-hw-touchscreen`, `tam-hyprland-monitor-*`,
-  `tam-hyprland-focus-app`, `tam-hyprland-window-close-all`,
-  `tam-hyprland-window-pop`, `tam-hyprland-workspace-layout-toggle`) speak
-  `tam-pane` IPC; and `tam-pane.lua.tpl` + `tam-restart-hyprctl` style and
-  live-reload `tam-pane` borders on theme switches. Verified with
-  `test_tam_pane_milestones_11_14.py` (5/5), `test_tam_pane_controls.py` (3/3),
-  `test_tam_pane_adapter.py` (3/3), and `test_tam_pane_battery.py` (3/3).
-
-  ROADMAP.md lists PH01 through PH05 in milestone order (W46, W48).
-  Northern Torch is PH03. Its 17 milestones are in P33-northern-torch.md
-  across four chronological stages. KBN WB is PH02; 0.6.42 is released as
-  the final KBN WB baseline (2026-11-27).
-
-  VERSION reads 0.7.2 on dev (superseding unshipped 0.7.1 after fixing
-  the retired tam-bundle packaging-suite error in tamlinux-packages).
-  The 0.7.1 desktop work is implemented in
-  dev (W42). Both launch
-  spellings, the benchmark, macro targeting, pointer focus, right-drag,
-  and per-display tags passed focused checks. The new compositor pin
-  is staged for the next candidate. Physical comparison awaits Test.
-
-  The focus-border and lock change first pinned tam-pane 0.2.11 (W41).
-  The packaged session sets a three-logical-pixel bright green focus
-  border and routes manual Lock to tam-hide. The headless compositor
-  and desktop suites pass. Physical focus and unlock await Test.
-
-  Tamlinux 0.7.0 Northern Torch was prepared with
-  tam-pane 0.2.10, tam-knox 1.1.2, tam 0.72.0 / 0.139.1, libtam 0.15.1,
-  tam-clam 0.3.10, tam-data 1.0.3, tam-edit 1.2.0, tam-last 0.2.5,
-  tamlinux-tools 0.1.2, tam-view 0.4.6, and tam-hide). Previous Run on
-  bosgame is 0.6.42 (724b78a / 9e41c33). Meta + Return launches a new
-  tam-last 0.2.4 window using tam-clam 0.3.5, preferring executable
-  $HOME/.local/bin/tam-last and $HOME/.local/bin/tam-clam when present
-  and falling back to /usr/bin/tamlinux/ (W29). Source installs pin both
-  commands, and clipboard history paste targets the originating
-  tam-last window. The current release is 0.5.12. Tamlinux 0.6 is the
-  dependable Arch/Hyprland baseline.
-
-  For Tamlinux 0.7.0 Northern Torch:
-  - Milestone 1 (bosgame app and launcher checklist) is complete (W26).
-  - Milestone 2 (reproducible tam-pane session and local development
-    loop) is complete on dev (W31): components.lock pins tam-pane
-    7ca46a8 (0.2.6 + one-handed chord composer) with libtam 0.9.1
-    (a3e0901); build.py stages the native-Wayland (XWAYLAND=0) build;
-    preflight.py and arch-packages check wayland, wayland-protocols,
-    wlroots0.20, and libxkbcommon; install-cultivar-layout.py stages
-    /usr/share/wayland-sessions/tam-pane.desktop, tam-pane-session, and
-    versioned tam-pane.lua defaults; tam-pane-session honors
-    TAM_PANE_BIN and PATH (~/.local/bin/tam-pane) with fallback to the
-    packaged cultivar binary; and tam-dev supports tam-pane.
-  - Milestone 3 (two guarded console launches) is complete on dev (W33):
-    tam-desktop pane launches tam-pane trials, tam-desktop hyprland
-    launches Hyprland recovery, and bare tam-desktop (and start) stays
-    routed to the default desktop (Hyprland until Milestone 10). Local VT,
-    duplicate-session, TAM_PANE_SOCKET cleanup, and shutdown-wait checks in
-    console.py and wait-stopped.py cover both Hyprland and tam-pane, and
-    session_settings.py validates each session independently (--session
-    hyprland|pane) so Hyprland starts even if tam-pane.lua is unavailable.
-  - Milestone 4 (bring up the complete session) is complete on dev (W34):
-    uwsm-env preserves XDG_CURRENT_DESKTOP/XDG_SESSION_DESKTOP set by uwsm
-    start -e -D <desktop> and exports UWSM_WAIT_VARNAMES and
-    UWSM_FINALIZE_VARNAMES with TAM_PANE_SOCKET for tam-pane; tam-pane.lua
-    runs uwsm finalize TAM_PANE_SOCKET and launches xdg-desktop-portal-wlr
-    via tp.capture for PipeWire ScreenCast/Screenshot; cultivar defaults
-    and session_settings.py publish and validate tam-pane-portals.conf
-    independently of Hyprland; and arch-packages/preflight.py declare the
-    portal and PipeWire prerequisites (xdg-desktop-portal-wlr still needs
-    installation on bosgame before hardware ScreenCast proof).
-  - Milestone 5 (connect the shell to tam-pane) is complete on dev (W36):
-    components.lock pins tam-pane 0.2.7 (418bd62, adding monitors dpms and
-    description, keyboards query, dispatch dpms/focus_app/keyboard next,
-    per-monitor tag targeting, and monitor.focus/output.power/
-    keyboard.layout/config.reload events); ProtocolState and
-    protocol_model.js add opt-in perOutput/allowMultipleActive support
-    without changing Hyprland or ProtocolShadow behaviour; TamPaneAdapter
-    and tam_pane_model.js connect to $TAM_PANE_SOCKET via native
-    Quickshell.Io.Socket with automatic reconnection, multiple visible
-    tags per output, windows spanning multiple tags, JSON binds, keyboard
-    layout, DPMS, focus, and pointer queries; Compositor.qml selects
-    TamPaneAdapter in tam-pane sessions; verified with offscreen two-output
-    mock/reconnect and real headless two-output tam-pane tests.
-  - Milestone 6 (port bosgame's controls) is complete on dev (W37):
-    components.lock pins tam-pane 0.2.8 (665c94c, adding tp.monitor
-    geometry/mode/scale/transform rules with live reload, XKB/pointer
-    config, tp.home/tp.config_dir/tp.include, code:<N> keycodes, release
-    binds, tp.mouse_bind, directional focus, send_key, authorized capture
-    dispatch, and window id/pid + monitor phys/refresh/transform IPC);
-    src/desktop/session/tam-pane.lua translates Tamlinux defaults (input,
-    window rules, shortcuts, mouse bindings including Meta+Right-click
-    Start menu, autostart, and personal override/macro includes preserved
-    across reloads); 13 desktop commands (tam-launch-or-focus,
-    tam-launch-browser, tam-cmd-terminal-cwd, tam-hyprland-monitor-focused,
-    tam-hyprland-monitor-focused-apple, tam-brightness-display,
-    tam-hyprland-monitor-scaling, tam-toggle-nightlight,
-    tam-capture-region, tam-capture-screenshot,
-    tam-capture-screenrecording, tam-macro, tam-system-lock) are now
-    tam-pane aware while keeping Hyprland intact; bosgame personal
-    overrides live in ~/.config/tam-pane/init.lua and generated macros in
-    ~/.config/tamlinux/tam-pane/macros.lua.
-  - Milestone 7 (prove the shell and apps) is complete on dev (W38):
-    src/desktop/shell/host/hyprland_backend.py speaks tam-pane Unix socket
-    IPC when TAM_PANE_SOCKET is set and HYPRLAND_INSTANCE_SIGNATURE is
-    unset; BarApi.qml and fred.* plugin closed environments
-    (fred.workspaces, fred.monitor, fred.keyboard, fred.clock) forward
-    TAM_PANE_SOCKET; fred-monitor-layout persists tp.monitor(...) rules to
-    ~/.config/tamlinux/tam-pane/monitors.lua; clipboard paste-text.sh
-    targets focused tam-last windows via tam-pane msg windows and dispatch
-    send_key Ctrl+Shift+V; tam-launch-about skips hyprctl on tam-pane; and
-    tests/test_tam_pane_shell_proof.py proves the backend, plugin helpers,
-    real Quickshell + all nine fred.* plugins on headless two-output
-    tam-pane 0.2.8, tam-last + tam-clam, and tam-edit save with Hyprland
-    stopped.
-  - Milestone 8 (automate repeatable checks) is complete on dev (W39):
-    tests/headless_compositor.py migrates the offscreen suite
-    (tests/check-panels, tests/test_menu_jsonc.py, tests/test_start_menu.py)
-    from Sway to headless tam-pane (with Sway fallback only when tam-pane is
-    unavailable); tests/test-battery is tam-pane-aware while keeping the
-    Hyprland fallback; tests/test_tam_pane_battery.py automates session
-    selection, Hyprland fallback, multi-output tags/DPMS, shell IPC actions,
-    app launches, clipboard, and capture on headless tam-pane; and
-    tests/run-nested-tam-pane-session provides an opt-in isolated nested
-    session running the packaged shell and tam-last together before hardware
-    Test.
-
-  The repository follows the tam-idol 1.1.0 layout (W16). Source
-  installation builds pinned clones, verifies native prerequisites and
-  destination ownership, and selects the installed cultivar by digest.
-  The shared keybinding standard now lives in tam-idol under
-  keys/keybindings.md. The old arch/keybindings.md links to it (W32).
+  - Workstation commands, desktop stem, and tam-file-select /
+    tam-journal now live in tam-stem (pinned at 7bd6503, 0.2.0, zero
+    Quickshell/QML).
+  - Scion grow/preflight/layout/transaction/verify/rollback machinery
+    and rootstock tools now live in tam-bud (pinned at d83ecf3, 0.75.0).
+  - Historical deliveries/ and notes/ were imported from retiring
+    tamlinux-packages.
 
 
 NEXT
 
-  1. Optionally run tests/run-nested-tam-pane-session interactively for a
-     visual check of the packaged shell and clients inside a nested tam-pane
-     window.
-  2. Record PH03 M9 hardware, lock and recovery checks for the exact
-     Test candidate. With Fred's Run instruction and daily-use acceptance,
-     switch the default desktop for M10.
-  3. Verify the M11-M14 replacement workflows on the fleet. Retire the
-     Hyprland code and packages in M15-M17 after the switch and fleet
-     acceptance.
-
-
-WAITING FOR FRED
-
-  - Exact candidate instructions for packaging, Test, Run or Release.
-
-
-WATCH OUT
-
-  - Use the recorded source delivery and host manifest for each install.
-  - Boot, login, disk, firmware and package-removal work on protected
-    hosts needs separate approval and a recorded rollback point.
-  - Warn Fred before running tests/check-all --proofs, which launches
-    programs that may crash. Run source-install tests under umask 022.
-  - Agents push only dev and feature branches. Test, main, tags and
-    releases move on Fred's words.
-  - Older plugin and product records live in work/history/ or in the
-    corresponding plugin's history. Preserve them as dated records.
+  1. Rehearse a full tam grow build from tam-bud against tamlinux 0.7.11.
+  2. Candidate preparation, Test, Run, and Release happen only on Fred's
+     exact stage word.

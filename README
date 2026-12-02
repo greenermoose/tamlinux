@@ -18,13 +18,15 @@ Wayland, River, Hyprland, Quickshell, and Omarchy.
   GPL-3.0-or-later
 
   Desktop
-  Hyprland + Quickshell (tam-pane trials in Northern Torch 0.7.x)
+  tam-pane + tam-dock (native Wayland + tam-atom; no Quickshell)
 
-  Plugin suite
-  In-repo src/desktop/plugins/ <src/desktop/plugins/README> (fred.* 2.x)
+  Role
+  Cultivar version pinning and delivery records only (zero executable
+  code). Workstation commands and desktop stem live in tam-stem; scion
+  growth and installation live in tam-bud.
 
   Standard
-  Follows the tam-idol 1.4.0 standard.
+  Follows the tam-idol 1.5.1 standard.
 
   Status
   Developed in public and used daily. Gate A complete (0.4.8), Blue
@@ -227,24 +229,23 @@ ecosystem-fred-tamlinux
 
 WHERE THINGS ARE
 
-  src/commands/     product CLI commands (native C and scripts)
-  src/desktop/      Quickshell shell, fred.* plugins, assets, session,
-                    theme, and locked source-install machinery
-  src/share/        shared console and firewall templates
-  tests/            unit tests, fixtures, proofs, and check-all runner
-  playpen/          interactive demos and scripts for playing with tamlinux
-  arch/             architecture and development documents
+  VERSION           current cultivar version on this branch
+  CULTIVAR          current cultivar name (e.g. Northern Torch)
+  components.lock   pinned 40-hex commits for every bespoke component
+  CHANGELOG.md      release and candidate version notes
+  deliveries/       committed source-install delivery records
+  notes/            archived candidate version notes
+  arch/             architecture and cultivar delivery documents
   keys/             keybinding pointer (tam-idol/keys/keybindings.md)
   bugs/             defect records (B1, B2, ...)
   ideas/            ideas from other projects
-  plans/            product development plans (P1, P2, ...)
+  plans/            product development plans (P01, P02, ...)
   reviews/          implementation reviews (R1, ...)
   work/             WHATNOW, W<n> session records, ai-blame-standard.md,
                     and history/
   upstream/         upstream survey notes
-  Makefile          source install, product install, test, and clean
   ROADMAP.md        version milestones
-  UPSTREAM.md       carried third-party code and origins
+  UPSTREAM.md       upstream notes (no third-party code is carried here)
   AI-BLAME.md       how AI work is recorded here
   COPYRIGHT         copyright and license notices
   LICENSE           GNU General Public License, version 3

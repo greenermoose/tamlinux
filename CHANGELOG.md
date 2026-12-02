@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.7.11]
+
+- Separate executable code out of `tamlinux` so this repository is strictly responsible for cultivar version pinning (`VERSION`, `CULTIVAR`, `CHANGELOG.md`, `components.lock`, `deliveries/`, and `notes/`).
+- Extract workstation commands, desktop session/theme/menu assets, and `tam-file-select` + `tam-journal` (from retired `tamlinux-tools`) into `tam-stem` 0.2.0 (`7bd6503`), with all Quickshell UI and QML plugins removed in favor of `tam-dock`.
+- Migrate the scion grow/preflight/layout/transaction/verify/rollback engine and active rootstock/candidate tools (from retired `tamlinux-packages`) into `tam-bud` 0.75.0 (`d83ecf3`), wired behind `tam grow`, `tam install`, and `tam rollback`.
+- Migrate historical cultivar delivery records (`deliveries/`) and version notes (`notes/`) from `tamlinux-packages` into `tamlinux`.
+
 ## [0.7.10]
 
 - Build and ship `tam-math` 0.1.0 (simple, scientific, and 1D/2D/3D graphing calculator), linked against locked `tam-atom` and `libtam`, and bind `Meta + M`, the Calculator key, and Quick Launch Calculator to open `tam-math`.
