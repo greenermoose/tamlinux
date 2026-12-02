@@ -2,10 +2,10 @@ WHATNOW
 
 STATE
 
-  Northern Torch 0.7.13 source delivery is verified and recorded in
-  deliveries/tamlinux-0.7.13.json (cultivar commit 75d061f, manifest
-  5b887747afdf84e0222acf923b073e8148bd6d266634ecd48f0c5f31add3bb77).
+  Northern Torch 0.7.14 source delivery is verified and recorded in
+  deliveries/tamlinux-0.7.14.json (cultivar commit baa128b, manifest
+  f530ad80e002f94d4b978f5d95cb1e94991514380b7c60e332f4fa76cdb56d78).
 
 NEXT
 
-  1. Run live 0.7.13 source-install Test on slowhp.
+  1. Run live 0.7.14 source-install Test on slowhp.

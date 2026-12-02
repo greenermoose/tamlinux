@@ -1,0 +1,36 @@
+W65 RECORD 0.7.14 SOURCE DELIVERY
+
+Date: 2026-12-02
+AI harness: agy 1.5.22 (continued from codex 0.173.0)
+AI model: gemini-4-neon-medium (continued from gpt-6.2-sol)
+Transcript: Retained privately by the author.
+Commits: baa128b, plus this record's commit.
+
+GUIDANCE
+
+  Fred: "Complete all the planned work for Tamlinux 0.7.14, then package
+  up Tamlinux 0.7.14. On slowhp, test Tamlinux 0.7.14."
+
+  Fred: "codex has run out of tokens as it was working on Tamlinux
+  0.7.14. Examine its session to understand what it was doing, then take
+  over its work claims, and carry on."
+
+DONE
+
+  - Pinned tam-stem 0.2.3 (1046335), tam-bud 0.76.4 (57c0baf), and
+    tam-twig 0.4.6 (cab5279, replacing tam-dock) in Tamlinux 0.7.14
+    (cultivar commit baa128b).
+  - Verified full clean-clone tam-stem check-all (269/269 passed, 0
+    core dumps), 42 tam-bud grow tests, and full local 0.7.14 build +
+    preflight (manifest
+    f530ad80e002f94d4b978f5d95cb1e94991514380b7c60e332f4fa76cdb56d78).
+  - Recorded deliveries/tamlinux-0.7.14.json and
+    notes/tamlinux-0.7.14.txt.
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  Build, stage, and run live 0.7.14 source-install Test on slowhp.
