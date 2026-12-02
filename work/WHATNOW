@@ -2,8 +2,10 @@ WHATNOW
 
 STATE
 
-  Northern Torch 0.7.11 pins the native desktop from W61.
+  Northern Torch 0.7.11 source delivery is verified and recorded in
+  deliveries/tamlinux-0.7.11.json (cultivar commit 6505f16, manifest
+  a7759188279f5871283dbb1a22e129ecf79feece6fe163714fe85c20749a4e09).
 
 NEXT
 
-  1. Verify and record the source delivery for live Test.
+  1. Run live 0.7.11 source-install Test on slowhp first.

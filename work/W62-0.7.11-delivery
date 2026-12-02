@@ -1,0 +1,31 @@
+W62 RECORD 0.7.11 SOURCE DELIVERY
+
+Date: 2026-12-02
+AI harness: agy 1.5.22
+AI model: gemini-4-neon-medium
+Transcript: Retained privately by the author.
+Commits: This record's commit.
+
+GUIDANCE
+
+  Fred: "codex ran out of tokens. See if you can take over its work claims
+    and continue to package up and test Tamlinux 0.7.11. We will be testing
+    that on slowhp first to see how it goes."
+
+DONE
+
+  - Verified the pinned 0.7.11 cultivar commit 6505f16 with tam grow build,
+    preflight, and an isolated scratch-root install rehearsal (manifest
+    a7759188279f5871283dbb1a22e129ecf79feece6fe163714fe85c20749a4e09).
+  - Verified 39 tam-bud grow unit tests and 35 focused native tam-stem
+    tests pass; confirmed staged tam 0.76.2 / corpus 0.147.2 / libtam
+    0.20.8 / Northern Torch 0.7.11.
+  - Recorded deliveries/tamlinux-0.7.11.json and notes/tamlinux-0.7.11.txt.
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  Prepare and run the live 0.7.11 source-install Test on slowhp.
