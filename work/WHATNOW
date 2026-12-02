@@ -2,10 +2,8 @@ WHATNOW
 
 STATE
 
-  Northern Torch Develop is 0.7.11. W60 pins the native dock session,
-  Hyprland-free Arch preflight and native compositor idle power.
+  Northern Torch 0.7.11 pins the native desktop from W61.
 
 NEXT
 
-  1. Verify the isolated grow and rollback.
-  2. Use an exact recorded candidate for a separately authorized Test.
+  1. Verify and record the source delivery for live Test.

@@ -9,8 +9,9 @@ as defined in [`VERSIONING.md`](VERSIONING.md).
 ## [0.7.11]
 
 - Start the native tam-dock session by default and remove Hyprland, hyprbars, and hypridle from the Arch prerequisite checks. Use tam-pane 0.4.12 for native idle display blanking and suspend.
-- Clipboard history, emoji and image pickers, notification controls, reminders, media transport keys, and the graphical authorization prompt await native replacements.
-- Update tam-bud to 0.76.1 and tam-stem to 0.2.1, carrying the preceding command consolidation into the new scion.
+- Retire the legacy desktop launcher, reload hooks and provider defaults. Manual lock and pre-suspend locking use tam-hide.
+- Clipboard history, emoji and image pickers, notifications and history, reminders, media transport keys, and the graphical authorization prompt await native replacements. The mirror, window gaps and one-window ratio actions are deferred.
+- Update tam-bud to 0.76.2 and tam-stem to 0.2.2, carrying the preceding command consolidation into the new scion.
 
 - Separate executable code out of `tamlinux` so this repository is strictly responsible for cultivar version pinning (`VERSION`, `CULTIVAR`, `CHANGELOG.md`, `components.lock`, `deliveries/`, and `notes/`).
 - Extract workstation commands, desktop session/theme/menu assets, and `tam-file-select` + `tam-journal` (from retired `tamlinux-tools`) into `tam-stem` 0.2.0 (`7bd6503`), with all Quickshell UI and QML plugins removed in favor of `tam-dock`.

@@ -1,0 +1,19 @@
+W61 PIN THE NATIVE DESKTOP
+
+Date: 2026-12-02
+AI harness: Codex CLI 0.173.0
+AI model: gpt-6.2-sol
+Commits: This record's commit.
+Transcript: Retained privately by the author.
+
+GUIDANCE
+
+  Fred: "Implement the plan."
+
+DONE
+
+  Pin tam-bud 0.76.2 and tam-stem 0.2.2 for the native desktop cutover.
+
+HANDOFF
+
+  Verify and record the exact source delivery.
