@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.7.15]
+
+- Update libtam to 0.24.1 and tam to 0.78.0 with retained HTML reader layout. Pin the 0.147.4 corpus and use libtam's pinned entity table during corpus validation.
+- Remove retired Hyprland commands, session files, hooks, and service from tam-stem. Move the stem test suite to LuaJIT and remove the test for the retired Hyprland logger.
+- Update tam-twig to 0.4.8 and tam-atom to 0.4.17. Show dock indicator icons and open panels on hover until pinned. Exercise hover and panel input in tam-pane's headless seat harness.
+- Update tam-clif to 0.5.1 with sidebar search, multi-select, compose templates, Drafts persistence, and editor handoff. Update tam-ring to 0.3.2 with PKCE and an authorization command.
+- Update tam-dump to 0.5.0 with binary diff and entropy analysis and tam-math to 0.1.2 with calculator layout refinements. Improve scrollback keys in tam-last, shell highlighting in tam-edit, and default aliases in tam-clam.
+
 ## [0.7.14]
 
 - Update `tam-stem` to 0.2.3 (`1046335`): own the graphical session via a named systemd user scope and target (`tamlinux-session.target`), replace the wlr capture portal with the native Tamlinux capture portal (compositor grant, Ta consent, screenshots, and PipeWire streams), route desktop clipboard actions through `tam-twig`, and clean up retired Quickshell tests.
