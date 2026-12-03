@@ -1,11 +1,9 @@
 # Botanical System Architecture: Host, Rootstock, Bud, Scion, Cultivar, and Fruit
 
-**Target architecture — not the current host.** Today's workstation runs
-Arch Linux with Tamlinux's Hyprland/Quickshell scion (`0.6` **KBN WB** cultivar; see
-[system-layers.md](system-layers.md) and [VERSION](../VERSION)). This document
-describes the intended layered design (Void rootstock, Limine/UKI,
-tam-pane scion). Do not treat its diagrams as a description of the machine you are
-editing now.
+Northern Torch currently runs on Arch Linux with tam-pane and tam-dock.
+This document describes the layered design, including the proposed Void
+rootstock and Limine/UKI boot path. See [system-layers.md](system-layers.md)
+and [VERSION](../VERSION) for source and delivery context.
 
 Tamlinux is an independent workstation environment designed to deliver an exceptional, responsive, and reliable computing experience across modern and older hardware. A foundational principle of Tamlinux is **transparency and empowerment**: users should enjoy a streamlined, productive daily driver out of the box, while retaining complete clarity into how their operating system is built, why each component was chosen, and how every layer can be inspected and understood.
 
@@ -19,7 +17,7 @@ To make the architecture intuitive, maintainable, and decoupled, Tamlinux uses a
                            │ borne by
 ┌──────────────────────────▼─────────────────────────────┐
 │                        SCION                           │
-│ Tamlinux Software: tam-pane + Quickshell + Plugins     │
+│ Tamlinux Software: tam-pane + tam-dock                  │
 │   Themes (Tamarack) + CLI (tam) + Self-Inspection      │
 │   Versioned by Cultivar (major + minor, e.g. 0.6)      │
 └──────────────────────────┬─────────────────────────────┘
@@ -136,21 +134,12 @@ Tamlinux targets a minimal **Void Linux** base utilizing **runit** for service s
 
 **Role:** The cultivated workstation environment that the user interacts with directly: window management, desktop shell, system plugins, theme tokens, productivity tools, and self-inspection facilities.
 
-#### Our Selected Choice: tam-pane + Quickshell + 8 Plugins + `tam` CLI
+#### Our Selected Choice: tam-pane + tam-dock + `tam` CLI
 
-- **Window Management:** **tam-pane**, Tamlinux's own Wayland compositor, with `seatd` (transitioning from Hyprland, D263): dynamic tiling, tags and built-in Lua in a lightweight, keyboard-centric design.
-- **Desktop Shell:** **Quickshell**—a modern, declarative QML shell without the heavy memory footprint or CPU churn of Electron or monolithic desktop environments.
-- **Fred's Plugin Suite:** Eight specialized, sandboxed, high-performance plugins:
-  - `fred.workspaces`: Fast, legible workspace management.
-  - `fred.clock`: Minimalist time and calendar.
-  - `fred.keyboard`: Active layout and key state.
-  - `fred.sysinfo`: Transparent CPU, memory, and hardware telemetry.
-  - `fred.tides`: Clean tidal tracking.
-  - `fred.weather`: Weather conditions without background polling loops.
-  - `fred.monitor`: Multi-display geometry, retraining, and layout management.
-  - `fred.agents`: Local AI session tracking and agent state visualization.
+- **Window Management:** **tam-pane**, Tamlinux's own Wayland compositor,: dynamic tiling, tags and built-in Lua in a lightweight, keyboard-centric design.
+- **Desktop Shell:** **tam-dock**, built from tam-twig with tam-atom, provides the bar, menu, and panels.
 - **Theme System:** Deterministic **Tamarack** palette and **Atkinson Hyperlegible** typography across terminal and graphical interfaces.
-- **Terminal tools:** Tamlinux 0.7.0 starts dogfooding tam-clam as the interactive command shell, tam-last in place of foot, and tam-edit in place of Micro. Quickshell provides the graphical desktop shell.
+- **Terminal tools:** Tamlinux 0.7.0 starts dogfooding tam-clam as the interactive command shell, tam-last in place of foot, and tam-edit in place of Micro.
 - **The `tam` CLI:** Unified command line tool for system orientation, installation, configuration, and offline knowledge.
 
 #### The Grafting Advantage
@@ -179,7 +168,7 @@ The integration of these four layers delivers a streamlined, fast, and resilient
 3. ROOTSTOCK ─────────────[runit supervises base services; mounts Btrfs subvolumes]
    │
    ▼
-4. SCION ─────────────────[tam-pane + Quickshell start; 8 plugins active; ready to work]
+4. SCION ─────────────────[tam-pane and tam-dock start]
 ```
 
 ### Key Experience Pillars
@@ -212,7 +201,7 @@ The `tam` command includes built-in inspection and explanation tools designed to
   - Explains the host base distribution, init supervisor (`runit` / `runsvdir`), package database status, and Btrfs subvolume layout.
   - Details snapshot schedules, disk utilization, and recovery points.
 - `tam explain scion`
-  - Explains the active compositor (tam-pane/Hyprland), Quickshell surfaces, loaded plugins, active theme tokens, and user configuration overrides.
+  - Explains the active tam-pane compositor and tam-dock surfaces, active theme tokens, and user configuration overrides.
 
 ### Semantic Offline Documentation
 

@@ -125,7 +125,7 @@ M11–M14 replacement workflows.
 ## Dependencies
 
 `tam-pane`, `tam-hide`, `tam-last`, `tam-clam`, `tam-edit`, `tam-view`,
-`tam-grid`, `tam-knox`, `libtam`, Quickshell, `xdg-desktop-portal-wlr`,
+`tam-grid`, `tam-knox`, `libtam`, tam-twig (tam-dock), the Tamlinux capture portal,
 UWSM.
 
 ## Risks

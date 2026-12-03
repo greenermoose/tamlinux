@@ -31,7 +31,7 @@ Wayland, River, Hyprland, Quickshell, and Omarchy.
   Status
   Developed in public and used daily. Gate A complete (0.4.8), Blue
   Sparkler released (0.5.12). KBN WB 0.6.42 is the Run baseline.
-  Northern Torch 0.7.5 is in development.
+  Northern Torch 0.7.x is in development.
 
 
 WHAT TAMLINUX IS
@@ -50,8 +50,7 @@ operating system.
 Tam can mean tamarack, total addressable market, the absolute max, or teaching
 and making. Like the tamarack's needles, Tamlinux sheds old packages to make
 room for new so the project can continually improve. Gate A is complete:
-Tamlinux no longer depends on Omarchy. The current scion installs on
-Arch/Hyprland; the longer aim is a scion grafted onto a minimal Void base
+Tamlinux no longer depends on Omarchy. Northern Torch installs on Arch with tam-pane and tam-dock; the longer aim is a scion grafted onto a minimal Void base
 ("rootstock"), with antiX Core as the fallback if Void has a showstopper. The
 aim is a sustainable, feature-complete workstation environment that runs well
 on a wide variety of hardware.
@@ -65,8 +64,8 @@ the life of components with finite cycle counts, such as battery cells and
 non-volatile memory chips.
 
 Arch's rolling updates, AntiX's non-systemd efficiency and hardware longevity,
-and Nix's atomic package rollbacks are core technical inspirations. Wayland
-and Quickshell power the desktop. The target is a tiling window system
+and Nix's atomic package rollbacks are core technical inspirations. The current
+Wayland desktop uses tam-pane and tam-dock. The target is a tiling window system
 inspired by the UI Omarchy provides, built on tam-pane and Void Linux.
 
 This repository is a public explainer, not an ISO, installer, or package
@@ -75,8 +74,8 @@ repository yet.
 
 CURRENT BASE AND NEXT STEPS
 
-The workstation runs Tamlinux's packaged Quickshell shell and nine 2.x plugins
-on Arch/Hyprland (console-first login; optional desktop). The current version
+Northern Torch runs tam-pane and tam-dock on Arch, with a text login and
+an optional graphical session. The current version
 and its changes are in <VERSION> and the changelog <CHANGELOG.md>. Gate A is
 done: released 0.4.8 (2026-10-22) removed Omarchy packages, and Blue Sparkler
 0.5.12 released on 2026-11-01. The <ROADMAP.md> tracks five phases:
@@ -99,8 +98,7 @@ The components under trial in Northern Torch include:
 - tam-edit, the text editor taking over from Micro for dogfooding
   <https://github.com/greenermoose/tam-edit>
 
-Hyprland remains available for recovery until the tam-pane desktop and
-fleet workflows pass their trials. See <plans/README-plans>.
+See <plans/README-plans> for the current fleet and installation milestones.
 
 
 TARGETS
