@@ -2,10 +2,10 @@ WHATNOW
 
 STATE
 
-  Northern Torch 0.7.14 source delivery is verified and recorded in
-  deliveries/tamlinux-0.7.14.json (cultivar commit baa128b, manifest
-  f530ad80e002f94d4b978f5d95cb1e94991514380b7c60e332f4fa76cdb56d78).
+  Northern Torch 0.7.15 is frozen at 6952ffc. Its source delivery is
+  recorded in deliveries/tamlinux-0.7.15.json.
 
 NEXT
 
-  1. Run live 0.7.14 source-install Test on slowhp.
+  1. Run the first 0.7.15 source-install Test when the exact target
+     plan and its rollback are approved.

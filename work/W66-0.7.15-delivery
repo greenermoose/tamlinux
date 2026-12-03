@@ -1,0 +1,30 @@
+W66 RECORD 0.7.15 SOURCE DELIVERY
+
+Date: 2026-12-03
+AI harness: Codex 0.173.0
+AI model: gpt-6.2-sol
+Transcript: Retained privately by the author.
+Commits: 6952ffc
+
+GUIDANCE
+
+  Fred: "Include all committed dev updates to the 0.7.14 components.
+  Check whether the tam-stem Lua migration has cleared the stale
+  Hyprland test, and finish the tam-twig headless smoke check." (excerpt)
+
+DONE
+
+  - Advanced 14 component pins from 0.7.14 and kept the tam-bud corpus
+    fix at 35e80e9 with its matching libtam and tam-alot revisions.
+  - Verified the committed stem suite and twig headless smoke, then
+    built the frozen source delivery.
+
+FAILED
+
+  - The Lua migration retained a test for the removed Hyprland patch.
+    The frozen stem revision includes the test correction.
+
+HANDOFF
+
+  - Use the recorded delivery and separately approved host plan for
+    the first 0.7.15 Test.
