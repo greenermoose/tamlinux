@@ -42,10 +42,10 @@ or a working package. Those remain separate acceptance work under the
 
 ## Reproduce safely
 
-The companion [reproduction script](2026-10-27-tam-monitor-reproduce.py) emits JSON
-observations for R1–R8. It is a diagnostic harness, not permanent regression
-coverage. Exit zero means the harness ran, not that the product passed. Compare
-the output with each finding's acceptance criteria.
+The historical [reproduction script](https://github.com/greenermoose/tamlinux/blob/5285074efbd6b0f79b11be9631f5bfd99d6f94e2/reviews/R1-tam-monitor/reproduce.py)
+is retained in Git. It emitted JSON observations for R1–R8 against the reviewed
+fixture API. Exit zero meant the harness ran. Compare its observations with
+each finding's acceptance criteria.
 
 1. Read the workspace instructions and acquire the necessary path claims. Use the
    existing checkout. Record its current revision and changes; do not reset
@@ -56,7 +56,7 @@ the output with each finding's acceptance criteria.
    build and extra fixture link. If using the development prefix, set
    `PKG_CONFIG_PATH` to its `lib/pkgconfig` directory. Do not change the active
    desktop or install packages merely to run these fixtures.
-3. From the `tamlinux` root, run:
+3. The original procedure ran these commands from the reviewed source tree:
 
    ```sh
    make -C commands/tam-monitor check

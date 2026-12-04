@@ -2,6 +2,9 @@ WHATNOW
 
 STATE
 
+  Retired the historical monitor review reproducer from the checkout.
+  The review links to the copy retained in Git.
+
   Northern Torch 0.7.15 is Run across the fleet (product 6952ffc,
   delivery 08e19c4).
 
