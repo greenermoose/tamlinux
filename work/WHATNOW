@@ -2,21 +2,21 @@ WHATNOW
 
 STATE
 
-  Retired the historical monitor review reproducer from the checkout.
-  The review links to the copy retained in Git.
-
   Northern Torch 0.7.15 is Run across the fleet (product 6952ffc,
   delivery 08e19c4).
 
-  Northern Torch 0.7.18 is frozen at 1e36435. Its source delivery is
-  recorded in deliveries/tamlinux-0.7.18.json (staged manifest
-  f15401a96ac018711dfb7653791cb3a972d414bfc2857f1248ba96f26d30eb75).
+  Northern Torch 0.7.18 was prepared at 1e36435 (untested) and
+  superseded by 0.7.19.
+
+  Northern Torch 0.7.19 is frozen at 996d992. Its source delivery is
+  recorded in deliveries/tamlinux-0.7.19.json (staged manifest
+  c040d964b38e77de52aa0ebf87de64349ba8daa402dc294ac3d6bc755e6de97d).
 
   Public rootstock compatibility and third-party dependencies are
-  tracked in rootstocks.json and dependencies.json.
+  tracked in rootstocks.json and dependencies.json, and tam-bud/grow
+  now reads them from the pinned cultivar repository.
 
 NEXT
 
-  1. Await Fred's word to Test Tamlinux 0.7.18.
-  2. Optionally wire tam-bud/grow to read rootstocks.json and
-     dependencies.json from tamlinux directly.
+  1. Complete Test activation and verification of Tamlinux 0.7.19 on
+     the primary workstation.

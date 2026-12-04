@@ -1,0 +1,40 @@
+W74 0.7.19 DELIVERY
+
+Date: 2026-12-04
+AI harness: agy 1.5.24
+AI model: gemini-4-neon-medium
+Transcript: Retained privately by the author.
+
+GUIDANCE
+
+  Fred: "Package up and test Tamlinux 0.7.19. We can test it on
+  [redacted: host] first."
+
+DONE
+
+  - Updated tam-bud/ROADMAP.md (dbb992c) for corpus 0.152.0 and aligned
+    tam-bud/source-build.json tam_alot_revision to f691936 (f6484fd).
+  - Pinned Tamlinux 0.7.19 at 996d992 (advancing 11 component pins from
+    0.7.18: libtam 4f860dd, tam-bud 0.79.3 f6484fd, tam-alot 0.152.0
+    f691936, tam-stem d42fa57, tam-edit 5011e61, tam-clam 1362d20,
+    tam-pane 098a9c6, tam-view 9bbca4e, tam-keys bf5f95f, tam-twig
+    0.4.12 90c70ff, tam-dump 1ce3a52; other 9 components unchanged from
+    0.7.18).
+  - Built all 19 build targets cleanly in 50s with zero warnings into
+    staged manifest
+    c040d964b38e77de52aa0ebf87de64349ba8daa402dc294ac3d6bc755e6de97d.
+  - Verified post-stage destination ownership preflight on the target
+    workstation.
+  - Recorded deliveries/tamlinux-0.7.19.json and
+    notes/tamlinux-0.7.19.txt.
+
+FAILED
+
+  Initial cold build rejected tam-bud dbb992c because
+  tam-bud/source-build.json still pinned tam_alot_revision to 0.148.13
+  (961860b); aligned to f691936 in tam-bud f6484fd and re-pinned.
+
+HANDOFF
+
+  Staged for Test on the primary workstation; awaiting Fred to run the
+  pre-install Snapper snapshot and activation scripts.
