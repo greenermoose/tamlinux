@@ -15,7 +15,7 @@ repository, developed in public on branch `dev`.
 | **PH01** | 0.4.8–0.5.12 | Standalone Tamlinux and the Blue Sparkler input and appearance baseline | [P32-early-releases.md](plans/P32-early-releases.md) | Done (2026-11-01) |
 | **PH02** | 0.6.42 | KBN WB dependable Arch/Hyprland baseline and locked source installs across the fleet | [P01-kbn-wb-baseline.md](plans/P01-kbn-wb-baseline.md) | Done (2026-11-27) |
 | **PH03** | 0.7.x | Northern Torch adoption of `tam-pane` and the C17 app suite, followed by Hyprland removal | [P33-northern-torch.md](plans/P33-northern-torch.md) | In progress |
-| **PH04** | 1.0.0 | Postus fresh-install proof and transition to four GitLab repositories | [P02-1.0.0-gitlab-and-source-install.md](plans/P02-1.0.0-gitlab-and-source-install.md) | Planned |
+| **PH04** | 1.0.0 | Craftsbury Flats fresh-install proof and transition to four GitLab repositories | [P02-1.0.0-gitlab-and-source-install.md](plans/P02-1.0.0-gitlab-and-source-install.md) | Planned |
 | **PH05** | 1.1–1.3 | Support another systemd distribution, pilot Void/runit, and prove a repeatable minimal base | [P03-base-operating-system.md](plans/P03-base-operating-system.md) | Planned |
 
 ## Phases and milestones
@@ -69,9 +69,9 @@ repository, developed in public on branch `dev`.
 
 | Version | Milestone | Status |
 | --- | --- | --- |
-| **1.1** | Bear Swamp verifies installation and operation on a second systemd distribution. | Planned |
-| **1.2** | Craftsbury Flats pilots Void with runit, seatd, Btrfs, native `xbps-src` packages, and tested recovery. Compare glibc and musl. | Planned |
-| **1.3** | Girard Dwarf proves repeatable live-media installation, one-command activation, and a terminal-only profile for constrained hardware. | Planned |
+| **1.1** | Postus verifies installation and operation on a second systemd distribution. | Planned |
+| **1.2** | Deborah Waxman pilots Void with runit, seatd, Btrfs, native `xbps-src` packages, and tested recovery. Compare glibc and musl. | Planned |
+| **1.3** | Stubby proves repeatable live-media installation, one-command activation, and a terminal-only profile for constrained hardware. | Planned |
 
 ## How a milestone is done
 
