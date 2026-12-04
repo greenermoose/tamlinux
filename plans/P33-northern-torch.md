@@ -1,12 +1,16 @@
 # P33: Northern Torch — tam-pane everywhere and complete Hyprland removal
 
 - **Phase:** PH03
-- **Status:** In progress. At `0.7.5` (Test accepted 2026-11-27; `0.6.42`
-  released as the KBN WB recovery anchor), Stage 1 bring-up (M1–M8) and
-  Stage 2 helper-replacement wiring and dogfood polish (`0.7.3–0.7.5`)
-  are done. Fleet-wide physical acceptance (M9 and M11–M14 hardware
-  proof), daily-use default switch (M10), and complete Hyprland removal
-  (M15–M17) remain open.
+- **Status:** In progress (closeout). At `0.7.15` Run across `bosgame`, `slowhp`,
+  and `toughbook` and `0.7.16` bare-Arch Test on `slowhp` (`0.6.42` released as
+  the KBN WB recovery anchor), Stage 1 (M1–M8), Stage 2 (M11–M14), daily-use
+  default switch (M10), and Stage 4 source removal (M15 on `dev`) are done.
+  Northern Torch targets Arch rootstock only (`0.7`–`0.9` Arch-only; Alpine and
+  Void installs moved to `0.10` Nash Pendula; `tam-hide` session locking moved
+  to `0.9` Newport Beauty). Remaining before Release: M9 short physical
+  checklist during `0.7.17` Test, M16 legacy package removal on `bosgame` and
+  `toughbook` (`tam-bud` and `slowhp` are already clean), and M17 final
+  verification and Release on Fred's word.
 - **Versions:** 0.7.0 to 0.7.x
 
 ## Goal
@@ -86,35 +90,41 @@ of these workflows runs in Stage 3 before Hyprland fallback is retired.
   split midpoint, and including optional Mesa GLES2 rounded corners and
   drop shadows (off by default).
 
-### Stage 3 — Physical and fleet acceptance and default switch (0.7.x, In progress)
+### Stage 3 — Physical and fleet acceptance and default switch (0.7.8–0.7.16, M10 Done; M9 checklist ready for 0.7.17)
 
-9. **Prove hardware, locking, recovery, and M11–M14 workflows on the fleet:**
-   Record physical checks for the tested candidate: VT switch,
-   multi-monitor drag, unplug/replug, blank/wake, `tam-hide` lock/unlock,
-   suspend/hibernate, GPU renderer-loss recovery, and physical verification
-   of the M11–M14 replacement workflows across the primary workstation and
-   fleet laptops, incorporating any daily-use bugfixes from `0.7.5` onward.
-10. **Accept daily use and make `tam-pane` the default (awaits Run):**
-    Complete sustained full-day use without Hyprland fallback, then switch
-    bare `tam-desktop` and `start` defaults to `tam-pane` on Fred's Run
-    instruction.
+9. **Prove hardware, recovery, and M12–M14 workflows on the fleet (Open — checklist ready for `0.7.17` Test):**
+   Record physical checks on `bosgame` and a fleet laptop (`slowhp` or
+   `toughbook`): VT switch, multi-monitor drag and unplug/replug (plus
+   Set/Mirror/Omarchy desktop modes and window previews), display blank/wake
+   and suspend/hibernate, nightlight and screenshot/color capture (M12),
+   laptop display scaling and lid/clamshell handling (M13), and live theme
+   reloads (M14). `tam-hide` session locking moved to `0.9` Newport Beauty.
+10. **Accept daily use and make `tam-pane` the default (Done — `0.7.8` default switch, `0.7.15` fleet Run):**
+    Bare `tam-desktop` and `start` defaulted to `tam-pane` in `0.7.8`, the
+    native `tam-dock` session and systemd user target landed in `0.7.11`–`0.7.14`,
+    and `0.7.15` completed Run across `bosgame`, `slowhp`, and `toughbook`.
 
-### Stage 4 — Complete Hyprland removal and Northern Torch closure (0.7.x, Planned)
+### Stage 4 — Complete Hyprland removal and Northern Torch closure (0.7.11–0.7.x, In progress)
 
-Start removal after the Stage 3 default switch and fleet acceptance of the
-M11–M14 replacement workflows.
-
-15. **Delete all Hyprland code, adapters, configs, commands, and hooks
-    from `tamlinux`:** `tam-desktop` launches `tam-pane` exclusively;
-    remove `hyprland.lua.tpl`, `hypr_gradient`, and `hyprlock.conf`.
+15. **Delete all Hyprland, Foot, Quickshell, and UWSM code, adapters, configs,
+    commands, and hooks from source (Done on `dev` for `0.7.17`):**
+    Retired Hyprland session/hooks/service removed in `0.7.15`; remaining dead
+    commands, `hyprland.lua.tpl`, `foot.ini.tpl`, `hyprlock.conf`, `uwsm-env`,
+    `TAMLINUX_HYPRLAND_VERSION`, and legacy `arch-hyprland` Grow contracts
+    removed and the 12 active `tam-pane` wrappers renamed on `dev` across
+    `tam-stem`, `tam-twig`, `tam-bud`, and `tam-keys` (Ta-only).
 16. **Remove Hyprland, Aquamarine, and superseded dependencies across
-    the fleet:** Strip `hypr*`, `aquamarine`, and test-only `sway` from
-    `arch-packages`, `preflight.py`, and fleet hosts (each package-removal
-    step with Fred's approval and a recorded rollback point).
+    the fleet (Done in `tam-bud` & `slowhp`; `bosgame`/`toughbook` open):**
+    `tam-bud` pruned `hypr*`, `aquamarine`, `quickshell`, `foot`, `uwsm`,
+    `efl`, `wl-clipboard`, `ffmpeg`, `xdg-terminal-exec`, `gum`, and `sway`;
+    `slowhp` bare-Arch `0.7.16` Test proved zero legacy packages. Remaining:
+    remove the legacy packages on `toughbook` and `bosgame` one step at a time
+    with Fred's approval and a recorded Snapper rollback point.
 17. **Verify clean builds, fleet-wide operation, and Northern Torch
-    closure:** `make`, `make preflight`, `make install`, `tests/check-all`,
-    and `tam-desktop-test` pass with zero Hyprland runtime or build
-    dependencies; release Northern Torch on Fred's word.
+    closure (Open — awaits M9, M16, and Release word):**
+    Confirm all component suites, `tam grow verify`, and `tam-desktop-test`
+    pass with zero legacy runtime or build dependencies across all three fleet
+    hosts, then release Northern Torch on Fred's word.
 
 ## Acceptance
 
@@ -124,19 +134,20 @@ M11–M14 replacement workflows.
 
 ## Dependencies
 
-`tam-pane`, `tam-hide`, `tam-last`, `tam-clam`, `tam-edit`, `tam-view`,
-`tam-grid`, `tam-knox`, `libtam`, tam-twig (tam-dock), the Tamlinux capture portal,
-UWSM.
+`tam-pane`, `tam-atom`, `tam-twig` (`tam-dock`, `tam-copy`, `tam-paste`),
+`tam-stem` (systemd user target and native Tamlinux capture portal),
+`tam-bud`, `tam-alot`, `tam-keys` (Ta-only), `tam-last`, `tam-clam`,
+`tam-edit`, `tam-view`, `tam-grid`, `tam-knox`, `tam-hide`, `tam-clif`,
+`tam-dump`, `tam-file`, `tam-ring`, `tam-math`, and `libtam` on Arch rootstock.
 
 ## Risks
 
 - Hardware display/resume regressions on physical GPUs; mitigated by
-  keeping Hyprland fallback through the fleet trials and Snapper rollback
-  points before login or package-removal steps.
+  Snapper rollback points before login or package-removal steps and the
+  `0.6.42` KBN WB recovery anchor.
 
 ## Open points
 
-- Fleet laptop proof of M11–M14 replacement workflows and remaining
-  Stage 3 hardware/recovery checks.
-- Exact candidate authorization for the M10 default switch and Stage 4
-  Hyprland package removal.
+- M9 6-item physical checklist during `0.7.17` Test on `bosgame` and a laptop.
+- M16 per-step legacy package removal on `toughbook` and `bosgame` with
+  Snapper rollback points, followed by M17 Release on Fred's word.
