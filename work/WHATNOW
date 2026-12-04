@@ -2,12 +2,16 @@ WHATNOW
 
 STATE
 
-  W67 records northern Torch desktop docs.
+  Northern Torch 0.7.15 is Run across the fleet (product 6952ffc,
+  delivery 08e19c4).
 
-  Northern Torch 0.7.15 is frozen at 6952ffc. Its source delivery is
-  recorded in deliveries/tamlinux-0.7.15.json.
+  W68 records the pre-freeze fixes and isolated rehearsal for 0.7.16
+  (tam-bud e58cc40, tam-stem 9856246, tam-twig e8b2720, tam-atom d241cd9,
+  tam-pane d9ed2ee, tam-view 18c534c, tam-keys dcadfa3).
 
 NEXT
 
-  1. Run the first 0.7.15 source-install Test when the exact target
-     plan and its rollback are approved.
+  1. On Fred's word, package and freeze Tamlinux 0.7.16 and run the
+     authorized bare-Arch Test on slowhp (verify menu fit/scrolling,
+     hover/dismissal, terminal launch without Foot, screenshot-to-
+     clipboard, and one physical monitor disconnect or resume check).

@@ -1,0 +1,44 @@
+W68 0.7.16 DEVELOPMENT
+
+Date: 2026-12-03
+AI harness: Codex CLI 0.173.0; agy 1.5.23
+AI model: gpt-6.2-sol; gemini-4-neon-medium
+Transcript: Retained privately by the author.
+
+GUIDANCE
+
+  Fred: "Consider what to include in tamlinux 0.7.16. We have made some
+  improvements to tam-dock. Are there any bugs to fix first? What else
+  should we include in this version of Tamlinux?"
+  Fred: "Implement the plan."
+  Fred: "codex ran out of tokens considering what to include in tamlinux
+  0.7.16. Read its session file to understand what it was doing, take over
+  its work claims, and then complete the task."
+
+DONE
+
+  - Landed pre-freeze fixes on dev:
+    - tam-bud e58cc40: stage tam-last.desktop, verify xdg-terminal-exec,
+      and drop Foot from mandatory source-install checks.
+    - tam-stem 9856246: select tam-last for fresh profiles, keep existing
+      terminal preferences, and hide Hyprland-backed Touchpad/Touchscreen
+      menu toggles.
+  - Verified the planned 0.7.16 pin set in an isolated source rehearsal
+    (all 19 components built and staged):
+    - tam-bud e58cc40, tam-stem 9856246, tam-twig e8b2720,
+      tam-atom d241cd9, tam-pane d9ed2ee, tam-view 18c534c,
+      tam-keys dcadfa3.
+  - Full tam-twig suite (including session rehearsal against staged
+    tam-stem 9856246) and tam-pane headless input suite (1247 checks,
+    0 failed) passed.
+
+FAILED
+
+  Nothing. Initial isolated tam-twig rehearsal missed the sibling
+  tam-stem checkout; linking tam-stem resolved it and the full suite
+  passed.
+
+HANDOFF
+
+  Ready for Fred's word to freeze/package Tamlinux 0.7.16 and run the
+  authorized bare-Arch Test on slowhp.
