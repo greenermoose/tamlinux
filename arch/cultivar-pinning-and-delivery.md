@@ -1,12 +1,10 @@
 # Deployment contract
 
-Deployment installs a recorded tam-bundle assembly. Test and Run install the
-same bundle bytes at the same locations, with the same commands and
-services; only their source selection and acceptance differ. Nix and Home
-Manager were the previous delivery and are being retired: `tam-deploy
-return-nix` keeps a saved Nix generation reachable until then.
+Deployment installs packages from the deliveries folder. Test and Run install the
+same files at the same locations, with the same commands and
+services; only their source selection and acceptance differ.
 
-Current product dev version is in [`VERSION`](../VERSION). Exact candidate
+Current version is in [`VERSION`](../VERSION). Exact candidate
 assemblies are recorded under [`deliveries/`](../deliveries/). Login is
 [console-first](console-startup.md): no display manager is packaged. Stage
 moves (Test, Run, Release) require Fred's exact word for that candidate.

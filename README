@@ -2,12 +2,13 @@ TAMLINUX
 
 Tamlinux is an ergonomic, well-appointed, super-efficient workstation
 environment for Linux, developed by Fred Horch for his personal and
-professional work. The goal is to provide the best possible user experience on
-any hardware. It is a continuing project, developed first on Fred's own
-machines, inspired by the rolling updates of Arch Linux, AntiX Linux's
-commitment to ensuring Linux runs on older hardware, the declarative
-reproducibility and atomic rollbacks of Nix, and modern desktop ideas from
-Wayland, River, Hyprland, Quickshell, and Omarchy.
+professional work. The goal is to provide the best possible performance on
+any hardware. It was inspired by the rolling updates of Arch Linux,
+AntiX Linux's commitment to ensuring Linux runs on older hardware, the
+declarative reproducibility and atomic rollbacks of Nix, and modern
+desktop ideas from Hyprland, Quickshell, and Omarchy.
+
+Note: This repository is an explainer, not an installer.
 
   Version
   See <VERSION>, the changelog <CHANGELOG.md> and Releases
@@ -29,9 +30,7 @@ Wayland, River, Hyprland, Quickshell, and Omarchy.
   Follows the tam-idol 1.5.1 standard.
 
   Status
-  Developed in public and used daily. Gate A complete (0.4.8), Blue
-  Sparkler released (0.5.12). KBN WB 0.6.42 is the Run baseline.
-  Northern Torch 0.7.x is in development.
+  Northern Torch 0.7.x is being used daily.
 
 
 WHAT TAMLINUX IS
@@ -39,53 +38,46 @@ WHAT TAMLINUX IS
 Tamlinux is a resource-efficient, high-performance, AI-ready user interface
 for computers running Linux. Its goal is a responsive, reliable, accessible
 daily experience that gets the most from desktop systems, mini PCs, and
-laptops that can be kept in delightful, productive use for decades.
+laptops so they can be kept in delightful, productive use for decades.
 
-On the current Arch-based installation, Arch Linux is the operating system,
-while Tamlinux is the installed workstation environment on top of it. Blue
-Sparkler names the released Tamlinux 0.5 cultivar and KBN WB names Tamlinux
-0.6: cultivar names identify minor versions of the environment, not a separate
-operating system.
+Arch Linux is the base operating system, while Tamlinux is the installed
+workstation environment on top of it. Cultivar names, such as Northern
+Torch, identify versions of Tamlinux.
 
 Tam can mean tamarack, total addressable market, the absolute max, or teaching
 and making. Like the tamarack's needles, Tamlinux sheds old packages to make
-room for new so the project can continually improve. Gate A is complete:
-Tamlinux no longer depends on Omarchy. Northern Torch installs on Arch with tam-pane and tam-dock; the longer aim is a scion grafted onto a minimal Void base
-("rootstock"), with antiX Core as the fallback if Void has a showstopper. The
-aim is a sustainable, feature-complete workstation environment that runs well
-on a wide variety of hardware.
+room for new so the project can continually improve.
+
+The Northern Torch cultivar of Tamlinux installs on Arch Linux; a future goal
+is a scion grafted onto a minimal Void base operating system, with antiX Core
+as the fallback if Void has a showstopper. The aim is a sustainable,
+feature-complete workstation environment that runs well on a wide variety of
+older hardware.
 
 Simplifying and minimizing resource use not merely accommodates older
 computers: it is a virtue. Removing bloat, resident daemons, and polling loops
-allows Linux to run faster and use less power on modern hardware, too.  On
-older hardware, it keeps machines in service; on modern hardware, it unlocks
-blistering speed, cooler operation, and lower resource consumption to extend
-the life of components with finite cycle counts, such as battery cells and
-non-volatile memory chips.
+allows Linux to work on older hardware, keeping machines in service; on modern
+hardware, it unlocks blistering speed, cooler operation, and lower resource
+consumption to extend the life of limited-cycle components such as battery cells
+and non-volatile memory chips.
 
 Arch's rolling updates, AntiX's non-systemd efficiency and hardware longevity,
 and Nix's atomic package rollbacks are core technical inspirations. The current
-Wayland desktop uses tam-pane and tam-dock. The target is a tiling window system
-inspired by the UI Omarchy provides, built on tam-pane and Void Linux.
-
-This repository is a public explainer, not an ISO, installer, or package
-repository yet.
+Wayland desktop uses tam-pane and tam-dock to provide a tiling window system
+inspired by the Omarchy user experience.
 
 
-CURRENT BASE AND NEXT STEPS
+CURRENT BASE AND HISTORY
 
-Northern Torch runs tam-pane and tam-dock on Arch, with a text login and
-an optional graphical session. The current version
-and its changes are in <VERSION> and the changelog <CHANGELOG.md>. Gate A is
-done: released 0.4.8 (2026-10-22) removed Omarchy packages, and Blue Sparkler
-0.5.12 released on 2026-11-01. The <ROADMAP.md> tracks five phases:
+Northern Torch runs tam-pane and tam-dock on Arch Linux, with a text login
+and an optional graphical session. The current version is in <VERSION> and
+the changelog is in <CHANGELOG.md>.
 
-1. PH01: Standalone Arch workstation and Blue Sparkler.
+The <ROADMAP.md> lists project phases:
+
+1. PH01: Standalone Arch workstation (Blue Sparkler).
 2. PH02: Dependable Arch/Hyprland baseline and locked source installs.
-3. PH03: Northern Torch trials, default switch, and Hyprland retirement.
-4. PH04: Fresh installation from the four GitLab repositories.
-5. PH05: A second distribution, the Void pilot, and a repeatable
-   terminal-only installation.
+3. PH03: Hyprland retirement (Northern Torch).
 
 The components under trial in Northern Torch include:
 
@@ -93,30 +85,27 @@ The components under trial in Northern Torch include:
   <https://github.com/greenermoose/tam-pane>
 - tam-clam, the interactive command shell
   <https://github.com/greenermoose/tam-clam>
-- tam-last, the terminal emulator taking over from foot for dogfooding
+- tam-last, the terminal emulator
   <https://github.com/greenermoose/tam-last>
-- tam-edit, the text editor taking over from Micro for dogfooding
+- tam-edit, the text editor
   <https://github.com/greenermoose/tam-edit>
 
 See <plans/README-plans> for the current fleet and installation milestones.
 
 
-TARGETS
+PROJECT GOALS
 
-Engineering targets set on 2026-10-03; project identity and hardware scope
-updated on 2026-10-06:
-
-- Best possible experience on any hardware. Broad hardware support is the
-  goal; actual supported architectures, drivers, and workloads require
-  testing. Circa-2006 machines remain useful validation examples. Select a
+- Best possible experience on any hardware. Broad hardware support is
+  aspirational; actual supported architectures, drivers, and workloads require
+  testing. Circa-2006 machines are useful validation examples. Select a
   graphical or terminal profile by capability rather than excluding a machine
   by age alone.
 - Void Linux first; antiX Core fallback. Try Void as the base distribution. If
   it has a showstopper, try antiX Core. Btrfs is the preferred pilot
   filesystem.
 - tam-pane plus seatd. Provide a keyboard-driven tiling Wayland desktop
-  inspired by the UI Omarchy provides, in Tamlinux's own compositor. Test its rendering paths on
-  representative older graphics hardware.
+  inspired by the UI Omarchy provides, in Tamlinux's own compositor. Test its
+  rendering paths on representative older graphics hardware.
 - runit for init and service supervision. The target workstation uses runit
   for PID 1 and native services, without systemd.
 - One workstation package, two deliveries. On existing distributions, a
@@ -153,7 +142,7 @@ systemd overhead.
 
 A single desktop across a personal fleet — same keybindings, same package
 habits, same shell — removes the maintenance tax of fragmented, end-of-life
-operating systems. System efficiency is a design brief, not a review
+operating systems. System efficiency is a design brief, not an
 afterthought: no polling loops, no resident daemons, no chores that need
 babysitting.
 
@@ -191,28 +180,28 @@ See components.lock for the exact revisions.
 Earlier Quickshell plugin releases are preserved in Tamlinux history and
 the frozen greenermoose/*-fred-tamlinux repositories.
 
+
 WHERE THINGS ARE
 
-  VERSION           current cultivar version on this branch
-  CULTIVAR          current cultivar name (e.g. Northern Torch)
-  components.lock   pinned 40-hex commits for every bespoke component
-  CHANGELOG.md      release and candidate version notes
-  deliveries/       committed source-install delivery records
-  notes/            archived candidate version notes
   arch/             architecture and cultivar delivery documents
-  keys/             keybinding pointer (tam-idol/keys/keybindings.md)
   bugs/             defect records (B1, B2, ...)
+  deliveries/       committed source-install delivery records
   ideas/            ideas from other projects
+  keys/             keybinding pointer (tam-idol/keys/keybindings.md)
+  notes/            archived candidate version notes
   plans/            product development plans (P01, P02, ...)
   reviews/          implementation reviews (R1, ...)
   work/             WHATNOW, W<n> session records, ai-blame-standard.md,
+  AI-BLAME.md       how AI work is recorded here
+  CHANGELOG.md      release and candidate version notes
                     and history/
-  upstream/         upstream survey notes
+  COPYRIGHT         copyright and license notices
+  CULTIVAR          current cultivar name (e.g. Northern Torch)
+  LICENSE           GNU General Public License, version 3
   ROADMAP.md        version milestones
   UPSTREAM.md       upstream notes (no third-party code is carried here)
-  AI-BLAME.md       how AI work is recorded here
-  COPYRIGHT         copyright and license notices
-  LICENSE           GNU General Public License, version 3
+  VERSION           current cultivar version on this branch
+  components.lock   pinned 40-hex commits for every bespoke component
 
 
 LICENSE
@@ -220,11 +209,5 @@ LICENSE
 Tamlinux and its plugins are developed under the GNU General Public License
 version 3 or later. See <LICENSE>.
 
-
-AI BLAME
-
-Session prompts, tool versions, and architectural notes are in
-<AI-BLAME.md> and <work/WHATNOW>.
-
-Software defect tracker <bugs/README-bugs>: report reproducible defects
-beside their source.
+The portions of Tamlinux written by a human are Copyright (C) 2026 by
+Fred Horch
