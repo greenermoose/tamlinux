@@ -3,7 +3,7 @@
 `tamlinux` is the Tamlinux workstation environment and desktop product
 repository, developed in public on branch `dev`.
 
-- **Current version:** `0.7.5` on `dev` and `test` (Test accepted) · Run baseline `0.6.42` · latest release `0.6.42`
+- **Current version:** `0.7.16` on `dev` and `test` (in Test) · Run baseline `0.7.15` · latest release `0.6.42`
 - **Progress:** 2 of 5 phases done. KBN WB (`0.6.42`) is released and Northern Torch is in progress.
 - **Versioning:** Cultivars name minor workstation releases. Phase IDs
   follow milestone order and plan IDs are independent. See [VERSIONING.md](VERSIONING.md).
@@ -38,12 +38,25 @@ repository, developed in public on branch `dev`.
 
 | Version | Milestone | Status |
 | --- | --- | --- |
-| **0.7.0–0.7.2** | Bring up the reproducible `tam-pane` session, Quickshell adapter, all nine `fred.*` plugins, C17 app suite, and headless test battery with Hyprland recovery intact (M1–M8). | Done (2026-11-26) |
-| **0.7.3** | Wire Hyprland-helper replacements onto `tam-pane 0.3.0` and `tam-hide 0.3.1`: lock/idle polling, native gamma/freeze/pixel capture, fleet laptop/window IPC commands, and live-reloaded theme borders (M11–M14 wiring). | Done (2026-11-27) |
+| **0.7.0** | Begin Northern Torch: stage the `tam-pane` 0.2.10 source build, Wayland/UWSM session entry, guarded `tam-desktop pane`/`hyprland` launches, the `TamPaneAdapter` shell facade, all nine `fred.*` plugins, and the headless `tam-pane` battery, with Hyprland kept as recovery (M1–M8). | Done (2026-11-26) |
+| **0.7.1** | Add the console compositor choice and `tam-session-bench`, pointer focus and green border, saved-macro startup, and native per-display tags in `fred.workspaces`. | Superseded by 0.7.2 (never shipped) |
+| **0.7.2** | Retire the dead `tam-bundle` backend and carry forward all 0.7.1 desktop and `tam-pane` changes (M1–M8). | Done (2026-11-26) |
+| **0.7.3** | Wire M11–M14 helper replacements onto `tam-pane` 0.3.0 and `tam-hide` 0.3.1: lock/idle polling, native gamma/freeze/pixel capture, ten laptop/display/input/window commands, live-reloaded theme borders, and Right Alt synthetic modifiers in `tam-last`. | Done (2026-11-27) |
 | **0.7.4** | Fix Northern Torch cultivar metadata and console banner with a build-time `VERSION`/`CULTIVAR` consistency guard. | Done (2026-11-27) |
-| **0.7.5** | Package `tam-pane 0.4.1` with pointer focus, release-bound macro-key repeat fix, centered Dwindle placement, and optional Mesa GLES2 rounded corners and drop shadows. | Done (2026-11-27) |
-| **0.7.x** | Physical and fleet acceptance: prove hardware, locking, recovery, and M11–M14 replacement workflows across the workstation and fleet laptops; accept daily use and switch the default desktop to `tam-pane` (M9–M10). | In progress |
-| **0.7.x** | Remove all Hyprland code, configs, `hypr*`/`aquamarine` packages, and superseded dependencies; verify clean builds and fleet-wide daily use on `tam-pane` alone, then release Northern Torch (M15–M17). | Planned |
+| **0.7.5** | Package `tam-pane` 0.4.1: pointer focus, release-bound macro-key repeat fix, centered Dwindle placement, and optional Mesa GLES2 rounded corners and drop shadows. | Done (2026-11-27, Test accepted) |
+| **0.7.6** | Package `tam-keys` 0.1.9 (EFL keybinding and macro explorer) on `Meta+K`, `tam-pane` 0.4.3 (keyboard-shortcuts-inhibit, optional Dual-Kawase blur, exclusive OVERLAY focus), and `tam-knox` 1.1.5. | Done (2026-11-28) |
+| **0.7.7** | Upgrade `tam-pane` 0.4.5 (frame-clock animations, drag-to-split, `tp.focused_window()`), `tam-clam` system-clipboard paste, `tam-knox` 1.1.6 diff word-wrap, and `tam` corpus 0.141.0. | Done (2026-11-28) |
+| **0.7.8** | Default bare `tam-desktop`/`start` to `tam-pane` with Hyprland kept for recovery (M10), plus `libtam` 0.15.2 wrapped tables, `tam-knox` 1.1.7, `tam-last` 0.3.2 header bar, `tam-clam` 0.4.1, and `tam` corpus 0.141.1. | Done (2026-11-28) |
+| **0.7.9** | Build and ship `tam-atom` 0.4.10, `tam-clif` 0.1.4, `tam-dock` 0.2.5, `tam-dump` 0.4.0, `tam-file` 0.1.1, and `tam-ring` 0.2.1 from locked sources; update `libtam` 0.20.7 and `tam` 0.72.3. | Done (2026-11-30) |
+| **0.7.10** | Ship `tam-math` 0.1.0 (calculator) on `Meta+M`, `libtam` 0.20.8, `tam` 0.73.0, and refresh the C17 component pins. | Done (2026-12-01) |
+| **0.7.11** | Start the native `tam-dock` session by default, drop Hyprland/hyprbars/hypridle from prerequisites, make `tamlinux` cultivar-pinning only, and split commands and session assets into `tam-stem` 0.2.0 and the grow engine into `tam-bud` 0.75.0 (begins M15). | Failed Test (2026-12-02); fixed in 0.7.12 |
+| **0.7.12** | Add native D-Bus via `libtam` 0.21.0, port `tam-dock` 0.4.4 tray/Bluetooth/network/power to D-Bus, and install the Guide corpus under `/usr/share/doc/tamlinux/knowledge` (`tam-bud` 0.76.3). | Done (2026-12-02) |
+| **0.7.13** | Fix `tam-dock` 0.4.5 bar-row overflow on hover and declare and verify `wl-clipboard` in `tam-bud` 0.76.4 so screenshot paste works out of the box. | Done (2026-12-02) |
+| **0.7.14** | Own the graphical session via `tamlinux-session.target` and the native Tamlinux capture portal in `tam-stem` 0.2.3, add `tam-twig` 0.4.6 clipboard commands (replacing `tam-dock`), and stage them in `tam-bud` 0.76.4. | Done (2026-12-02) |
+| **0.7.15** | Update `libtam` 0.24.1 and `tam` 0.78.0, retire Hyprland commands, session files, hooks, and service from `tam-stem` (LuaJIT tests), and refresh `tam-twig` 0.4.8, `tam-atom` 0.4.17, `tam-clif` 0.5.1, `tam-ring` 0.3.2, `tam-dump` 0.5.0, `tam-math` 0.1.2, and more. | Done (2026-12-03, Run baseline) |
+| **0.7.16** | Update `tam-twig`, `tam-atom`, and `tam-pane` (Go on the bar and empty desktop, elastic Start and Quick Launch, steady tooltips, dock panel lifetime fixes), finish the Foot cutover in `tam-bud` 0.79.1 and `tam-stem`, and add `tam chop` for bare-Arch rootstock stump cuts. | In Test (2026-12-03) |
+| **0.7.x** | Physical and fleet acceptance (M9) and daily-use sign-off (M10): prove hardware, locking, recovery, and the M11–M14 replacement workflows across the workstation and fleet laptops, then accept daily use on `tam-pane` (the default since 0.7.8). | In progress |
+| **0.7.x** | Complete Hyprland removal (M15–M17): remove all Hyprland code, configs, `hypr*`/`aquamarine` packages, and superseded dependencies; verify clean builds and fleet-wide daily use on `tam-pane` alone, then release Northern Torch. | Planned |
 
 ### Phase PH04: Fresh install and GitLab (1.0.0) — [P02-1.0.0-gitlab-and-source-install.md](plans/P02-1.0.0-gitlab-and-source-install.md)
 
