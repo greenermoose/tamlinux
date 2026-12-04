@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.7.19]
+
+- Add native clipboard history watcher and selector panel in `tam-twig` (`0.4.12`, `90c70ff`) and route `tam-shell` clipboard commands with `Meta+Ctrl+v` binding in `tam-stem` (`d42fa57`).
+- Add public `rootstocks.json` and `dependencies.json` for cultivar growth in `tamlinux` (`5285074`) and wire `tam-bud` (`0.79.3`, `dbb992c`) to read them from the pinned cultivar repository, aligned with Guide corpus `0.152.0` (`tam-alot` `f691936`).
+- Port build generators, console welcome, and test/benchmark harnesses to LuaJIT across `tam-stem` (`1950640`), `libtam` (`4f860dd`), `tam-keys` (`bf5f95f`), `tam-dump` (`1ce3a52`), `tam-clam` (`1362d20`), `tam-edit` (`5011e61`), `tam-pane` (`098a9c6`), and `tam-view` (`9bbca4e`), carrying forward the untested `0.7.18` `tam-ring-polkit` PolicyKit agent (`tam-ring` `33af80c`, `tam-atom` `92491bb`).
+
 ## [0.7.18]
 
 - Add native `tam-ring-polkit` PolicyKit authentication agent for `tam-pane` in `tam-ring` (`33af80c`), backed by `tam_dbus_export_async` and `tam_dbus_send` in `libtam` (`844e678`) and masked, wiped password input (`atom_entry_secret_set`) in `tam-atom` (`92491bb`).
