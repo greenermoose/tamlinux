@@ -8,7 +8,7 @@ as defined in [`VERSIONING.md`](VERSIONING.md).
 
 ## [0.7.18]
 
-- Add native `tam-ring-polkit` PolicyKit authentication agent for `tam-pane` in `tam-ring` (`7ea52da`), backed by `tam_dbus_export_async` and `tam_dbus_send` in `libtam` (`844e678`) and masked, wiped password input (`atom_entry_secret_set`) in `tam-atom` (`92491bb`).
+- Add native `tam-ring-polkit` PolicyKit authentication agent for `tam-pane` in `tam-ring` (`33af80c`), backed by `tam_dbus_export_async` and `tam_dbus_send` in `libtam` (`844e678`) and masked, wiped password input (`atom_entry_secret_set`) in `tam-atom` (`92491bb`).
 - Update `tam-bud` (`0.79.3`, `8794257`) to pass `ATOM_PREFIX` and `atom_key` when building `tam-ring`, reject truncated wipe device paths, and align with Guide corpus `0.148.13` (`tam-alot` `961860b`).
 - Update `tam-twig` (`0.4.11`, `b9e52d7`) so tide chart scroll events reach the containing panel, and `tam-clam` (`eed6437`) to keep shell help within portable C string limits.
 
