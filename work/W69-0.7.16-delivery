@@ -1,0 +1,31 @@
+W69 0.7.16 DELIVERY
+
+Date: 2026-12-03
+AI harness: agy 1.5.23
+AI model: gemini-4-neon-medium
+Transcript: Retained privately by the author.
+
+GUIDANCE
+
+  Fred: "Package up Tamlinux 0.7.16. Then on slowhp, stump cut (using
+  tam chop) and test Tamlinux 0.7.16."
+
+DONE
+
+  - Pinned Tamlinux 0.7.16 at 76a4279 (libtam 170fe12, tam-bud 0.79.1
+    d3d2991, tam-alot 7148ae1, tam-stem 9856246, tam-pane d9ed2ee,
+    tam-view 18c534c, tam-keys dcadfa3, tam-atom 1846256, tam-twig
+    e8b2720, tam-file 8112df4).
+  - Built all 19 components cleanly into staged manifest
+    9e0c4e86ee1beeb332caff563c0890b676fd8ca5738da4bfc77398988dffd2a0.
+  - Recorded deliveries/tamlinux-0.7.16.json and
+    notes/tamlinux-0.7.16.txt.
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  Stump-cut slowhp with tam chop and run the bare-Arch 0.7.16 Test
+  from the bosgame LAN mirror.
