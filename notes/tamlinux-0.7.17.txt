@@ -1,0 +1,13 @@
+Tamlinux 0.7.17 version notes
+
+- Prune efl, wl-clipboard, ffmpeg, xdg-terminal-exec, and gum from Grow's
+  Arch package prerequisites and remove legacy arch-hyprland contracts and
+  helper scripts in tam-bud (0.79.2), alongside live-root transaction and
+  -B bytecode fixes and Guide corpus 0.148.12 (tam-alot b16e743).
+- Update tam-stem (0.2.5) to replace ffmpeg, xdg-terminal-exec, and gum
+  with native helpers and remove remaining legacy Hyprland, Foot,
+  Quickshell, and UWSM code.
+- Update tam-keys to remove the legacy EFL backend and build Ta-only.
+- Update tam-twig (0.4.10) with desktop modes and window previews in the
+  bar and drop TAMLINUX_HYPRLAND_VERSION, and update tam-pane to
+  coordinate desktop tag selection across displays.

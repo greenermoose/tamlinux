@@ -1,0 +1,31 @@
+W70 0.7.17 DELIVERY
+
+Date: 2026-12-04
+AI harness: agy 1.5.24
+AI model: gemini-4-neon-medium
+Transcript: Retained privately by the author.
+
+GUIDANCE
+
+  Fred: "Package up Tamlinux 0.7.17. Then stump cut slowhp and on that
+  host grow and test Tamlinux 0.7.17."
+
+DONE
+
+  - Aligned tam-bud/source-build.json with tam-alot b16e743 (9da82eb).
+  - Pinned Tamlinux 0.7.17 at 911372b (tam-bud 0.79.2 9da82eb, tam-alot
+    b16e743, tam-stem 0.2.5 11c0f0c, tam-pane d77b473, tam-keys 0ff00e9,
+    tam-twig 0.4.10 f8c7952; other 14 components unchanged from 0.7.16).
+  - Built all 19 components cleanly into staged manifest
+    150b8896b19d8fc6f31fb95133f76e77ab3f4efb0b73cae754e72c2eebbde2ad.
+  - Recorded deliveries/tamlinux-0.7.17.json and
+    notes/tamlinux-0.7.17.txt.
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  Stump-cut slowhp with tam chop and run the bare-Arch 0.7.17 Test from
+  the local LAN mirror.
