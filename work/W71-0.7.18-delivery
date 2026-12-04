@@ -1,0 +1,34 @@
+W71 0.7.18 DELIVERY
+
+Date: 2026-12-04
+AI harness: agy 1.5.24
+AI model: gemini-4-neon-medium
+Transcript: Retained privately by the author.
+
+GUIDANCE
+
+  Fred: "Package up Tamlinux 0.7.18."
+
+DONE
+
+  - Fixed tam-ring/Makefile (33af80c) to use ATOM_PREFIX directly when
+    staged headers and libatom.a exist instead of resolving the host's
+    installed prefix via tam-atom.pc; all tam-ring tests passed.
+  - Pinned Tamlinux 0.7.18 at 1e36435 (libtam 844e678, tam-bud 0.79.3
+    8794257, tam-alot 0.148.13 961860b, tam-clam eed6437, tam-atom
+    92491bb, tam-twig 0.4.11 b9e52d7, tam-ring 33af80c; other 13
+    components unchanged from 0.7.17).
+  - Built all 20 components cleanly into staged manifest
+    f15401a96ac018711dfb7653791cb3a972d414bfc2857f1248ba96f26d30eb75.
+  - Recorded deliveries/tamlinux-0.7.18.json and
+    notes/tamlinux-0.7.18.txt.
+
+FAILED
+
+  Initial staged build failed compiling tam-ring/src/polkit_ui.c because
+  tam-ring/Makefile read the host prefix from staged tam-atom.pc; fixed
+  on dev in tam-ring 33af80c with Fred's approval.
+
+HANDOFF
+
+  Awaiting Fred's word to Test Tamlinux 0.7.18.

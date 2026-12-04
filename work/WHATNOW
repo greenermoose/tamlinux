@@ -5,11 +5,10 @@ STATE
   Northern Torch 0.7.15 is Run across the fleet (product 6952ffc,
   delivery 08e19c4).
 
-  Northern Torch 0.7.17 is frozen at 911372b. Its source delivery is
-  recorded in deliveries/tamlinux-0.7.17.json (staged manifest
-  150b8896b19d8fc6f31fb95133f76e77ab3f4efb0b73cae754e72c2eebbde2ad).
+  Northern Torch 0.7.18 is frozen at 1e36435. Its source delivery is
+  recorded in deliveries/tamlinux-0.7.18.json (staged manifest
+  f15401a96ac018711dfb7653791cb3a972d414bfc2857f1248ba96f26d30eb75).
 
 NEXT
 
-  1. Stump-cut slowhp with tam chop and run the bare-Arch 0.7.17 Test
-     from the local LAN mirror.
+  1. Await Fred's word to Test Tamlinux 0.7.18.
