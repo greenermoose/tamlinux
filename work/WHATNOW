@@ -9,6 +9,11 @@ STATE
   recorded in deliveries/tamlinux-0.7.18.json (staged manifest
   f15401a96ac018711dfb7653791cb3a972d414bfc2857f1248ba96f26d30eb75).
 
+  Public rootstock compatibility and third-party dependencies are
+  tracked in rootstocks.json and dependencies.json.
+
 NEXT
 
   1. Await Fred's word to Test Tamlinux 0.7.18.
+  2. Optionally wire tam-bud/grow to read rootstocks.json and
+     dependencies.json from tamlinux directly.

@@ -1,0 +1,38 @@
+W72 ROOTSTOCKS AND DEPENDENCIES
+
+Date: 2026-12-04
+AI harness: agy 1.5.24
+AI model: gemini-4-neon-medium
+Transcript: Retained privately by the author.
+
+GUIDANCE
+
+  Fred: "Here's something I want: in the tamlinux repo, keep a
+  rootstocks.json and a dependencies.json file that tracks which
+  rootstocks we can grow each Tamlinux cultivar on, and which
+  third-party dependencies they have. I assume tam-bud is keeping a list
+  of the packages it needs to install? We CANNOT be relying on anything
+  in the private [redacted: repo] repo to grow Tamlinux on any
+  rootstock. Tamlinux must grow with only info it can gather from our
+  public repos."
+
+DONE
+
+  - Added rootstocks.json declaring supported and planned rootstocks
+    (arch-systemd with core seeds, plus planned void-runit and
+    alpine-openrc) and mapping cultivars to their rootstocks.
+  - Added dependencies.json declaring the third-party ecosystem
+    packages for Northern Torch on arch-systemd, verified exact match
+    against tam-bud/grow/arch-packages (43 packages) and
+    tam-bud/grow/arch-rootstock (42 core seeds).
+  - Verified tam-bud/grow has zero references to any private repo.
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  Optionally wire tam-bud/grow to read rootstocks.json and
+  dependencies.json from the pinned tamlinux repo as the single source
+  of truth.

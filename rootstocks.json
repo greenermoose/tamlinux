@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "description": "Public registry of Linux rootstocks and which Tamlinux cultivars can grow on each.",
+  "rootstocks": {
+    "arch-systemd": {
+      "name": "Arch Linux (systemd)",
+      "os_release_id": "arch",
+      "init": "systemd",
+      "package_manager": "pacman",
+      "architectures": [
+        "x86_64"
+      ],
+      "status": "supported",
+      "core_seeds": {
+        "os_and_boot": [
+          "base",
+          "linux",
+          "linux-lts",
+          "linux-zen",
+          "linux-firmware",
+          "linux-firmware-amdgpu",
+          "linux-firmware-atheros",
+          "linux-firmware-broadcom",
+          "linux-firmware-intel",
+          "linux-firmware-mediatek",
+          "linux-firmware-other",
+          "linux-firmware-radeon",
+          "linux-firmware-realtek",
+          "linux-firmware-whence",
+          "amd-ucode",
+          "intel-ucode",
+          "mkinitcpio",
+          "dracut",
+          "efibootmgr",
+          "grub",
+          "limine"
+        ],
+        "filesystems_and_snapshots": [
+          "btrfs-progs",
+          "cryptsetup",
+          "dosfstools",
+          "e2fsprogs",
+          "snapper"
+        ],
+        "networking_and_discovery": [
+          "networkmanager",
+          "iwd",
+          "dhcpcd",
+          "wpa_supplicant",
+          "openssh",
+          "avahi",
+          "nss-mdns",
+          "nftables"
+        ],
+        "privilege_and_bootstrap": [
+          "sudo",
+          "polkit",
+          "git",
+          "python",
+          "curl",
+          "nano",
+          "vi",
+          "vim"
+        ]
+      }
+    },
+    "void-runit": {
+      "name": "Void Linux (runit)",
+      "os_release_id": "void",
+      "init": "runit",
+      "package_manager": "xbps",
+      "architectures": [
+        "x86_64"
+      ],
+      "status": "planned"
+    },
+    "alpine-openrc": {
+      "name": "Alpine Linux (OpenRC)",
+      "os_release_id": "alpine",
+      "init": "openrc",
+      "package_manager": "apk",
+      "architectures": [
+        "x86_64"
+      ],
+      "status": "planned"
+    }
+  },
+  "cultivars": {
+    "Northern Torch": {
+      "series": "0.7",
+      "status": "current",
+      "rootstocks": [
+        "arch-systemd"
+      ]
+    },
+    "KBN WB": {
+      "series": "0.6",
+      "status": "released",
+      "rootstocks": [
+        "arch-systemd"
+      ]
+    },
+    "Blue Sparkler": {
+      "series": "0.5",
+      "status": "retired",
+      "rootstocks": [
+        "arch-systemd"
+      ]
+    }
+  }
+}

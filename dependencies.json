@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "description": "Public third-party ecosystem dependencies required to build and run each Tamlinux cultivar on each supported rootstock.",
+  "cultivars": {
+    "Northern Torch": {
+      "series": "0.7",
+      "rootstocks": {
+        "arch-systemd": {
+          "package_manager": "pacman",
+          "groups": {
+            "build_tools": [
+              "binutils",
+              "gcc",
+              "file",
+              "git",
+              "luajit",
+              "make",
+              "pkgconf",
+              "python"
+            ],
+            "build_libraries": [
+              "dbus",
+              "libdrm",
+              "systemd-libs",
+              "libcpuid",
+              "libarchive",
+              "ncurses",
+              "zlib",
+              "wayland",
+              "wayland-protocols",
+              "wlroots0.20",
+              "libxkbcommon",
+              "cairo",
+              "pango",
+              "argon2",
+              "pam",
+              "json-c",
+              "glib2",
+              "libpipewire",
+              "libpng"
+            ],
+            "runtime": [
+              "bash",
+              "coreutils",
+              "glibc",
+              "systemd",
+              "nftables",
+              "jq",
+              "man-db",
+              "pipewire",
+              "wireplumber",
+              "xdg-desktop-portal",
+              "xdg-desktop-portal-gtk",
+              "grim",
+              "slurp"
+            ],
+            "desktop_defaults": [
+              "adwaita-cursors",
+              "ttf-jetbrains-mono-nerd",
+              "chromium"
+            ]
+          },
+          "component_notes": {
+            "tam-hide": [
+              "cairo",
+              "pango",
+              "argon2",
+              "pam"
+            ],
+            "tam-pane": [
+              "wayland",
+              "wayland-protocols",
+              "wlroots0.20",
+              "libxkbcommon",
+              "libdrm"
+            ],
+            "tam-twig": [
+              "json-c",
+              "glib2"
+            ],
+            "tam-stem": [
+              "libpipewire",
+              "libpng",
+              "grim",
+              "slurp",
+              "xdg-desktop-portal",
+              "xdg-desktop-portal-gtk"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
