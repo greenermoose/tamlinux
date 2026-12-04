@@ -11,26 +11,26 @@ To make the architecture intuitive, maintainable, and decoupled, Tamlinux uses a
 
 ```text
 ┌────────────────────────────────────────────────────────┐
-│                        FRUIT                           │
-│   Applications for you and your family                 │
+│                        HOST                            │
+│   Physical Hardware: CPU, RAM, Storage, Display, Power │
 └──────────────────────────┬─────────────────────────────┘
-                           │ borne by
-┌──────────────────────────▼─────────────────────────────┐
-│                        SCION                           │
-│ Tamlinux Software: tam-pane + tam-dock                  │
-│   Themes (Tamarack) + CLI (tam) + Self-Inspection      │
-│   Versioned by Cultivar (major + minor, e.g. 0.6)      │
-└──────────────────────────┬─────────────────────────────┘
-                           │ grown from Bud & grafted onto
+                           │ runs
 ┌──────────────────────────▼─────────────────────────────┐
 │                      ROOTSTOCK                         │
 │   Base OS: Arch Linux, Void Linux, Windows, macOS, …   │
 │   (Target: minimal Void + runit + XBPS + Btrfs)        │
 └──────────────────────────┬─────────────────────────────┘
-                           │ installed on
+                           │ grows
 ┌──────────────────────────▼─────────────────────────────┐
-│                        HOST                            │
-│   Physical Hardware: CPU, RAM, Storage, Display, Power │
+│                        SCION                           │
+│ Tamlinux Software: tam-pane + tam-dock                 │
+│   Themes (Tamarack) + CLI (tam) + Self-Inspection      │
+│   Versioned by Cultivar (major + minor, e.g. 0.6)      │
+└──────────────────────────┬─────────────────────────────┘
+                           │ bears
+┌──────────────────────────▼─────────────────────────────┐
+│                        FRUIT                           │
+│   Applications for you and your family                 │
 └────────────────────────────────────────────────────────┘
 ```
 
@@ -42,7 +42,7 @@ In horticulture, growing a prized tree rarely involves scattering wild seeds int
 
 1. **The Host (Physical Hardware):** The physical computer (CPU, RAM, storage, displays, and power) on which the base operating system is installed.
 2. **The Rootstock (Base Operating System):** The base operating system installed on the host—such as Arch Linux, Void Linux, Windows, or macOS. In horticulture, the rootstock is the hardy root system and lower stem that handles mineral uptake and physical stability.
-3. **The Bud (Initial Minimal Tamlinux Package):** The compact, initial Tamlinux package installed on the rootstock (currently `tam-nut`, scheduled to become `tam-bud` in 1.0.0). Like a bud inserted in bud grafting, it is used to install ("grow") the rest of the Tamlinux scion.
+3. **The Bud (Initial Minimal Tamlinux Package):** The compact, initial Tamlinux package installed on the rootstock (currently `tam-bud`). Like a bud inserted in bud grafting, it is used to install ("grow") the rest of the Tamlinux scion.
 4. **The Scion (Tamlinux Software):** The Tamlinux software that installs on a rootstock—its window manager, shell, commands, themes, and offline `tam` guide.
 5. **The Cultivar (Major + Minor Version):** Each major + minor version of Tamlinux (such as `0.6` **KBN WB** or `0.7`), named from tamarack tree varieties.
 6. **The Fruit (Applications):** The everyday applications borne by the scion that allow your computer to do useful things for you and your family.
@@ -145,7 +145,7 @@ Tamlinux targets a minimal **Void Linux** base utilizing **runit** for service s
 #### The Grafting Advantage
 
 Because the Scion is cleanly decoupled from the Rootstock:
-1. **Host Portability:** Recorded tam-bundle assemblies target supported existing distributions, starting with Arch. The Void pilot plans native `xbps-src` packages.
+1. **Host Portability:** Source installs (`make` / `make install` of bespoke packages plus rootstock `pacman`/`xbps` ecosystem packages) target supported existing distributions, starting with Arch. The Void pilot plans native `xbps-src` packages.
 2. **Independent Evolution:** The user interface can be refined, updated, or re-themed without risking base OS stability.
 3. **Purity of State:** User configuration remains strictly declarative, separating machine state from package defaults.
 
