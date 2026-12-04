@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.7.17]
+
+- Prune `efl`, `wl-clipboard`, `ffmpeg`, `xdg-terminal-exec`, and `gum` from Grow's Arch package prerequisites and remove legacy `arch-hyprland` contracts and helper scripts in `tam-bud` (`0.79.2`, `9da82eb`), alongside live-root transaction and `-B` bytecode fixes and Guide corpus `0.148.12` (`tam-alot` `b16e743`).
+- Update `tam-stem` (`0.2.5`, `11c0f0c`) to replace `ffmpeg`, `xdg-terminal-exec`, and `gum` with native helpers and remove remaining legacy Hyprland, Foot, Quickshell, and UWSM code.
+- Update `tam-keys` (`0ff00e9`) to remove the legacy EFL backend and build Ta-only.
+- Update `tam-twig` (`0.4.10`, `f8c7952`) with desktop modes and window previews in the bar and drop `TAMLINUX_HYPRLAND_VERSION`, and update `tam-pane` (`d77b473`) to coordinate desktop tag selection across displays.
+
 ## [0.7.16]
 
 - Update tam-twig, tam-atom, and tam-pane: add Go to the bar and empty desktop, let Go, Start, and Quick Launch grow to fit the display, improve version notes, keep steady tooltips on unchanged text, allow passive tooltips on disabled widgets, and include dock panel lifetime fixes.
