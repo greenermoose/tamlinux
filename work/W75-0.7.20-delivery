@@ -1,0 +1,31 @@
+W75 0.7.20 DELIVERY
+
+Date: 2026-12-05
+AI harness: agy 1.5.25
+AI model: gemini-4-neon-medium
+Transcript: Retained privately by the author.
+
+GUIDANCE
+
+  Fred: "Include tam-ring 0.3.3 and tam 0.79.4 in Tamlinux 0.7.20."
+  Fred: "On this host ([redacted: host]), package up and test Tamlinux 0.7.20"
+
+DONE
+
+  - Pinned Tamlinux 0.7.20 at d4eda9b (advancing tam-ring to 0.3.3
+    ca586c0 and tam-bud to 0.79.4 2361f13; other 18 components unchanged
+    from 0.7.19).
+  - Built all 19 build targets cleanly into staged manifest
+    933a86245a6360bfbf58ecdb0c62ab8969e45c4484291d45a42400873b802e31.
+  - Verified tam-ring-polkit.service is staged in /usr/lib/systemd/user
+    with ExecStart=/usr/lib/tamlinux/current/bin/tam-ring-polkit and
+    referenced by tam-pane-session.target.d/50-tamlinux-services.conf.
+  - Verified post-stage destination ownership preflight on the target
+    workstation.
+  - Recorded deliveries/tamlinux-0.7.20.json and
+    notes/tamlinux-0.7.20.txt.
+
+HANDOFF
+
+  Staged for Test on the primary workstation; awaiting Fred to run the
+  pre-install Snapper snapshot and activation scripts.

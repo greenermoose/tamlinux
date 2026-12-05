@@ -8,9 +8,12 @@ STATE
   Northern Torch 0.7.18 was prepared at 1e36435 (untested) and
   superseded by 0.7.19.
 
-  Northern Torch 0.7.19 is frozen at 996d992. Its source delivery is
-  recorded in deliveries/tamlinux-0.7.19.json (staged manifest
-  c040d964b38e77de52aa0ebf87de64349ba8daa402dc294ac3d6bc755e6de97d).
+  Northern Torch 0.7.19 is live in Test on the primary workstation
+  (product 996d992, delivery 28e1248).
+
+  Northern Torch 0.7.20 is frozen at d4eda9b. Its source delivery is
+  recorded in deliveries/tamlinux-0.7.20.json (staged manifest
+  933a86245a6360bfbf58ecdb0c62ab8969e45c4484291d45a42400873b802e31).
 
   Public rootstock compatibility and third-party dependencies are
   tracked in rootstocks.json and dependencies.json, and tam-bud/grow
@@ -18,5 +21,5 @@ STATE
 
 NEXT
 
-  1. Complete Test activation and verification of Tamlinux 0.7.19 on
+  1. Complete Test activation and verification of Tamlinux 0.7.20 on
      the primary workstation.
