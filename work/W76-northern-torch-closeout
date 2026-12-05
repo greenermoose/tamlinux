@@ -1,0 +1,21 @@
+W76 NORTHERN TORCH CLOSEOUT
+
+Date: 2026-12-05
+AI harness: codex 0.174.0
+AI model: gpt-6.2-sol
+Authorship: AI-assisted
+Transcript: Retained privately by the author.
+
+GUIDANCE
+
+  Fred: "Implement the plan."
+
+DONE
+
+  Updated the native desktop battery and Northern Torch milestones.
+  Added Chromium and Cursor drag behavior to physical acceptance.
+  Captured the scope of legacy package cleanup on Arch.
+
+HANDOFF
+
+  Freeze and test the next candidate with the reviewed component fixes.
