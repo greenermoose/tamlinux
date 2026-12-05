@@ -10,7 +10,7 @@ as defined in [`VERSIONING.md`](VERSIONING.md).
 
 - Update `tam-pane` (`0.4.14`, `9307a5d`) to support Wayland pointer data drags.
 - Update `tam-stem` (`0.2.6`, `8385adf`) with the native desktop acceptance battery.
-- Update `tam-bud` (`0.79.5`, `9b2451d`) so Grow verification respects systemd conditions for missing optional programs.
+- Update `tam-bud` (`0.79.5`, `e02e04d`) so Grow verification respects systemd conditions for missing optional programs.
 - Update the Guide (`0.152.1`, `b04575c`) to reflect the native Northern Torch desktop.
 
 ## [0.7.20]
