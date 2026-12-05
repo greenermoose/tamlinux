@@ -1,0 +1,32 @@
+W77 0.7.21 PACKAGING ATTEMPT
+
+Date: 2026-12-05
+AI harness: codex 0.174.0
+AI model: gpt-6.2-sol
+Commits: 1aca884, afa3d18
+Continues: W76
+
+GUIDANCE
+
+  Fred: "Package up and test Tamlinux 0.7.21"
+
+DONE
+
+  - Selected tam-pane 0.4.14, tam-stem 0.2.6, tam-bud 0.79.5,
+    and Guide 0.152.1 from the Northern Torch closeout.
+  - Aligned tam-bud's source-build Guide metadata at e02e04d.
+  - Passed the tam-pane suite, focused desktop battery checks,
+    and the tam-bud and Guide checks.
+
+FAILED
+
+  - Source Grow rejected the relative product data path in
+    tam-desktop-test during layout validation.
+  - Seven groups in the full tam-stem suite still failed after
+    rerunning with local socket access.
+
+HANDOFF
+
+  Correct the launcher layout integration and resolve the outstanding
+  suite failures in Develop. The frozen sources produced no delivery,
+  and the host remains on 0.7.20 Test.

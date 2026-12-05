@@ -1,28 +1,29 @@
 WHATNOW
 
+Updated: 2026-12-05, with W77
+
 STATE
 
-  W76 records updated Northern Torch release gates. The next candidate
-  needs the native desktop battery, pointer drag and Grow unit fixes.
+  Northern Torch 0.7.21 source selection is at afa3d18. Grow rejected
+  the new tam-desktop-test launcher's relative product data path.
+  The full tam-stem suite also has seven failing groups. No 0.7.21
+  source delivery was produced.
 
-  Northern Torch 0.7.15 is Run across the fleet (product 6952ffc,
-  delivery 08e19c4).
-
-  Northern Torch 0.7.18 was prepared at 1e36435 (untested) and
-  superseded by 0.7.19.
-
-  Northern Torch 0.7.19 is live in Test on the primary workstation
-  (product 996d992, delivery 28e1248).
-
-  Northern Torch 0.7.20 is frozen at d4eda9b. Its source delivery is
-  recorded in deliveries/tamlinux-0.7.20.json (staged manifest
-  933a86245a6360bfbf58ecdb0c62ab8969e45c4484291d45a42400873b802e31).
-
-  Public rootstock compatibility and third-party dependencies are
-  tracked in rootstocks.json and dependencies.json, and tam-bud/grow
-  now reads them from the pinned cultivar repository.
+  Northern Torch 0.7.20 is live in Test on the primary workstation
+  (product d4eda9b, delivery 6918748). Northern Torch 0.7.15 remains
+  the recorded fleet Run (product 6952ffc, delivery 08e19c4).
 
 NEXT
 
-  1. Complete Test activation and verification of Tamlinux 0.7.20 on
-     the primary workstation.
+  1. Resolve the native desktop battery launcher layout and failing
+     tam-stem checks. Verify a pinned Grow build produces a manifest.
+  2. Repeat fleet Test and the physical native desktop battery on
+     an exact candidate authorized for Test.
+
+WAITING FOR FRED
+
+  A new Package and Test request after code and test fixes.
+
+WATCH OUT
+
+  Grow requires the Guide lock to match tam-bud's source-build.json.
