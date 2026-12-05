@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.7.21]
+
+- Update `tam-pane` (`0.4.14`, `9307a5d`) to support Wayland pointer data drags.
+- Update `tam-stem` (`0.2.6`, `8385adf`) with the native desktop acceptance battery.
+- Update `tam-bud` (`0.79.5`, `9b2451d`) so Grow verification respects systemd conditions for missing optional programs.
+- Update the Guide (`0.152.1`, `b04575c`) to reflect the native Northern Torch desktop.
+
 ## [0.7.20]
 
 - Update `tam-ring` (`0.3.3`, `ca586c0`) so `tam-ring-polkit.service` starts `tam-ring-polkit` from the installed `BINDIR`.
