@@ -1,0 +1,41 @@
+W78 0.7.22 DELIVERY
+
+Date: 2026-12-05
+AI harness: agy 1.5.25
+AI model: gemini-4-neon-medium
+Commits: 5a9aa8a
+Continues: W77
+Transcript: Retained privately by the author.
+
+GUIDANCE
+
+  Fred: "Package up Tamlinux 0.7.22"
+  Fred: "Codex ran out of tokens packaging up Tamlinux 0.7.22. Read its
+  session to get up to speed, then take over its work claims and finish
+  the job. Let me know when 0.7.22 is packaged."
+
+DONE
+
+  - Pinned Tamlinux 0.7.22 at 5a9aa8a, advancing tam-bud to 0.79.6
+    (d5b347e, LuaJIT Grow and desktop battery launcher staging fix) and
+    carrying forward the 0.7.21 pins (tam-pane 0.4.14 9307a5d, tam-stem
+    0.2.6 8385adf, Guide 0.152.1 b04575c).
+  - Built all 19 build targets cleanly with LuaJIT Grow into staged
+    manifest
+    fefe4a396437f2dacab6894523ef237f70cd3789ba5ebc2b97162703fb50239b
+    (3706 cultivar files, 56 integration files).
+  - Verified build/runtime prerequisites and destination ownership checks
+    passed for the staged manifest, including tam-desktop-test and
+    version-notes.txt.
+  - Recorded deliveries/tamlinux-0.7.22.json and
+    notes/tamlinux-0.7.22.txt.
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  Tamlinux 0.7.22 is packaged and staged for packaging-only completion.
+  No host installation or stage move was performed; awaiting Fred's word
+  for Test.

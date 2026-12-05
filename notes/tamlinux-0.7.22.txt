@@ -1,0 +1,9 @@
+Tamlinux 0.7.22 version notes
+
+- Update `tam-bud` (`0.79.6`, `d5b347e`) to port `tam grow` and `tam
+  chop` to LuaJIT and resolve the installed product data path in
+  `tam-desktop-test` (resolving the 0.7.21 packaging blocker).
+- Carry forward the unreleased 0.7.21 updates: `tam-pane` (`0.4.14`,
+  `9307a5d`) Wayland pointer data drags, `tam-stem` (`0.2.6`, `8385adf`)
+  native desktop acceptance battery, and Guide (`0.152.1`, `b04575c`)
+  for the native Northern Torch desktop.

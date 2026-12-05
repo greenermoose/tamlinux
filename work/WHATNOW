@@ -1,28 +1,29 @@
 WHATNOW
 
-Updated: 2026-12-05, with W77
+Updated: 2026-12-05, with W78
 
 STATE
 
-  Northern Torch 0.7.21 source selection is at afa3d18. Grow rejected
-  the new tam-desktop-test launcher's relative product data path.
-  The full tam-stem suite also has seven failing groups. No 0.7.21
-  source delivery was produced.
+  Northern Torch 0.7.22 is packaged on dev (product 5a9aa8a, staged
+  manifest fefe4a396437f2dacab6894523ef237f70cd3789ba5ebc2b97162703fb50239b,
+  tam-bud 0.79.6 d5b347e with LuaJIT Grow and desktop battery staging
+  fix, carrying forward tam-pane 0.4.14, tam-stem 0.2.6, and Guide
+  0.152.1). Packaging only; not installed.
 
-  Northern Torch 0.7.20 is live in Test on the primary workstation
+  Northern Torch 0.7.20 remains live in Test on the primary workstation
   (product d4eda9b, delivery 6918748). Northern Torch 0.7.15 remains
   the recorded fleet Run (product 6952ffc, delivery 08e19c4).
 
 NEXT
 
-  1. Resolve the native desktop battery launcher layout and failing
-     tam-stem checks. Verify a pinned Grow build produces a manifest.
-  2. Repeat fleet Test and the physical native desktop battery on
-     an exact candidate authorized for Test.
+  1. Wait for Fred's Test word on Tamlinux 0.7.22 before promoting to
+     test or installing on a host.
+  2. Resolve the remaining seven tam-stem suite failures reported in
+     W77 in Develop when scheduled.
 
 WAITING FOR FRED
 
-  A new Package and Test request after code and test fixes.
+  Test word for Tamlinux 0.7.22.
 
 WATCH OUT
 
