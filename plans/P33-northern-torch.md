@@ -1,10 +1,9 @@
 # P33: Northern Torch — tam-pane everywhere and complete Hyprland removal
 
 - **Phase:** PH03
-- **Status:** Closeout in Develop. 0.7.15 completed fleet Run; 0.7.17
-  proved a bare-Arch Grow on a fleet laptop. M9 physical acceptance, M16
-  package cleanup, and M17 final verification and Release are open. The
-  installed acceptance battery still uses legacy commands in 0.7.20.
+- **Status:** Closeout in Develop. 0.7.22 completed fleet Run; 0.7.17
+  proved a bare-Arch Grow on a fleet laptop. Full dock parity, M9 physical
+  acceptance, M16 cleanup, and M17 final verification and Release are open.
 - **Versions:** 0.7.0 to 0.7.x
 
 ## Goal
@@ -101,6 +100,16 @@ of these workflows runs in Stage 3 before Hyprland fallback is retired.
 
 ### Stage 4 — Complete Hyprland removal and Northern Torch closure (0.7.11–0.7.x, In progress)
 
+Full native dock parity is required for closure. `tam-twig` owns dock
+widgets, layout and dock-only helpers; shared commands stay with their
+owning components. Preserve widget IDs, settings, saved profiles and command
+interfaces. Monitors retains the `fred.monitor` contract; Display retains
+the independent `tamlinux.display` quick controls. Prove workspaces,
+indicators, version, clock, weather, tides, keyboard, agents, sysinfo,
+Monitors and Display in development and on the final installed delivery.
+Extra tray and power work follows the dock roadmap. Arch is the release
+rootstock; Alpine and Void move to 0.10 and session locking to 0.9.
+
 15. **Delete Hyprland, Foot, Quickshell, and UWSM desktop dependencies
     (Final battery cleanup in Develop):**
     Retired Hyprland session/hooks/service removed in `0.7.15`; remaining dead
@@ -108,7 +117,8 @@ of these workflows runs in Stage 3 before Hyprland fallback is retired.
     `TAMLINUX_HYPRLAND_VERSION`, and legacy `arch-hyprland` Grow contracts
     removed and the 12 active `tam-pane` wrappers renamed on `dev` across
     `tam-stem`, `tam-twig`, `tam-bud`, and `tam-keys` (Ta-only). Replace the
-    remaining legacy commands in the 0.7.20 desktop battery before the final Test.
+    native battery is staged in 0.7.22; prove it and the pinned suites on
+    the final candidate. Complete dock parity and installed helper ownership.
 16. **Remove Hyprland, Aquamarine, and superseded dependencies across
     the fleet (Done in `tam-bud` & `slowhp`; `bosgame`/`toughbook` open):**
     `tam-bud` pruned `hypr*`, `aquamarine`, `quickshell`, `foot`, `uwsm`,
@@ -127,6 +137,8 @@ of these workflows runs in Stage 3 before Hyprland fallback is retired.
 ## Acceptance
 
 - Headless and physical desktop suites pass on `tam-pane` alone.
+- The native dock preserves the listed widget contracts and their existing
+  settings, profile data and commands, with installed and physical proof.
 - Zero `hypr*` or `aquamarine` packages remain on the fleet.
 - Fred accepts daily use on `tam-pane` and separately authorizes Release.
 

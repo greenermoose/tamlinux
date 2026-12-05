@@ -3,7 +3,7 @@
 `tamlinux` is the Tamlinux workstation environment and desktop product
 repository, developed in public on branch `dev`.
 
-- **Current version:** `0.7.16` on `dev` and `test` (in Test) · Run baseline `0.7.15` · latest release `0.6.42`
+- **Current version:** Run baseline `0.7.22` · latest release `0.6.42`
 - **Progress:** 2 of 5 phases done. KBN WB (`0.6.42`) is released and Northern Torch is in progress.
 - **Versioning:** Cultivars name minor workstation releases. Phase IDs
   follow milestone order and plan IDs are independent. See [VERSIONING.md](VERSIONING.md).
@@ -55,7 +55,7 @@ repository, developed in public on branch `dev`.
 | **0.7.14** | Own the graphical session via `tamlinux-session.target` and the native Tamlinux capture portal in `tam-stem` 0.2.3, add `tam-twig` 0.4.6 clipboard commands (replacing `tam-dock`), and stage them in `tam-bud` 0.76.4. | Done (2026-12-02) |
 | **0.7.15** | Update `libtam` 0.24.1 and `tam` 0.78.0, retire Hyprland commands, session files, hooks, and service from `tam-stem` (LuaJIT tests), and refresh `tam-twig` 0.4.8, `tam-atom` 0.4.17, `tam-clif` 0.5.1, `tam-ring` 0.3.2, `tam-dump` 0.5.0, `tam-math` 0.1.2, and more. | Done (2026-12-03, Run baseline) |
 | **0.7.16** | Update `tam-twig`, `tam-atom`, and `tam-pane` (Go on the bar and empty desktop, elastic Start and Quick Launch, steady tooltips, dock panel lifetime fixes), finish the Foot cutover in `tam-bud` 0.79.1 and `tam-stem`, and add `tam chop` for bare-Arch rootstock stump cuts. | In Test (2026-12-03) |
-| **0.7.x** | Close Northern Torch on Arch. Finish the native desktop battery (M15), prove hardware and application drag behavior on the final Test candidate (M9), remove retired packages with rollback points (M16), and verify fleet operation before Release (M17). | In progress |
+| **0.7.x** | Close Northern Torch on Arch. Complete native dock parity and installed acceptance (M15), prove hardware and application drag behavior on the final Test candidate (M9), remove retired packages with rollback points (M16), and verify fleet operation before Release (M17). | In progress |
 
 ### Phase PH04: Fresh install and GitLab (1.0.0) — [P02-1.0.0-gitlab-and-source-install.md](plans/P02-1.0.0-gitlab-and-source-install.md)
 

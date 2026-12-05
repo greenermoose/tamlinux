@@ -1,30 +1,26 @@
 WHATNOW
 
-Updated: 2026-12-05, with W78
+Updated: 2026-12-05, with W79
 
 STATE
 
-  Northern Torch 0.7.22 is packaged on dev (product 5a9aa8a, staged
-  manifest fefe4a396437f2dacab6894523ef237f70cd3789ba5ebc2b97162703fb50239b,
-  tam-bud 0.79.6 d5b347e with LuaJIT Grow and desktop battery staging
-  fix, carrying forward tam-pane 0.4.14, tam-stem 0.2.6, and Guide
-  0.152.1). Packaging only; not installed.
-
-  Northern Torch 0.7.20 remains live in Test on the primary workstation
-  (product d4eda9b, delivery 6918748). Northern Torch 0.7.15 remains
-  the recorded fleet Run (product 6952ffc, delivery 08e19c4).
+  Northern Torch 0.7.22 is the recorded fleet Run; delivery f4896a7
+  records product 5a9aa8a. P33 now includes full native dock parity.
+  Fred reviewed and approved the P33 draft.
 
 NEXT
 
-  1. Wait for Fred's Test word on Tamlinux 0.7.22 before promoting to
-     test or installing on a host.
-  2. Resolve the remaining seven tam-stem suite failures reported in
-     W77 in Develop when scheduled.
+  1. Complete the dock parity matrix and identify the exact legacy
+     contracts and remaining checks for each widget.
+  2. Follow P33 for dock implementation and the final Arch proof,
+     physical acceptance, package cleanup and release preparation.
+  3. Resolve the seven outstanding tam-stem suite failure groups.
 
 WAITING FOR FRED
 
-  Test word for Tamlinux 0.7.22.
+  Exact Test, Run and Release words remain separate stage decisions.
 
 WATCH OUT
 
+  A version number is not permission to promote or install a candidate.
   Grow requires the Guide lock to match tam-bud's source-build.json.
