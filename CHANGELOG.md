@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.7.20]
+
+- Update `tam-ring` (`0.3.3`, `ca586c0`) so `tam-ring-polkit.service` starts `tam-ring-polkit` from the installed `BINDIR`.
+- Update `tam-bud` (`0.79.4`, `2361f13`) so `tam grow` moves component user units into `/usr/lib/systemd/user` with `WantedBy` drop-ins and `tam grow verify` checks unit placement and `Exec` paths.
+
 ## [0.7.19]
 
 - Add native clipboard history watcher and selector panel in `tam-twig` (`0.4.12`, `90c70ff`) and route `tam-shell` clipboard commands with `Meta+Ctrl+v` binding in `tam-stem` (`d42fa57`).
