@@ -3,7 +3,7 @@
 Start here. This document distills the survey in `tamlinux/ideas/keybindings/`
 into a modifier comparison matrix, the five recurring failure modes in
 existing systems, concrete takeaways (`adopt` / `consider` / `reject`),
-and the open design tensions to resolve in [`../../arch/keybindings.md`](../../arch/keybindings.md).
+and the open design tensions to resolve in [`../../arch/keybindings.md`](https://github.com/greenermoose/tamlinux/blob/b8628ed14fc07a6e8299406d2adc88d1282bfdae/arch/keybindings.md).
 
 ## 1. Cross-system modifier semantics matrix
 

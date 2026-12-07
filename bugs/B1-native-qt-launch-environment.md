@@ -28,7 +28,7 @@ workaround once the packaged isolation is verified on differing providers.
 ## Fix and verification
 
 Host launch isolation lives in `desktop/shell/modules/Tam/Commons/Util.qml`.
-[Environment regression tests](../desktop/tests/test_launch_environment.py)
+[Environment regression tests](https://github.com/greenermoose/tamlinux/blob/00d7492be6fc97129413afa601d88c5d4f8cebff/desktop/tests/test_launch_environment.py)
 execute the host argument/environment behavior and detached child contract.
 These pass on 2026-11-11. Source regression success is not physical native-app
 acceptance under differing library versions.

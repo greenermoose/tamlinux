@@ -59,5 +59,5 @@ and Hyprland.*
 - i3 / Sway default config (`/etc/sway/config`).
 - Regolith Desktop documentation (`regolith-desktop.com`) and Remontoire.
 - Niri default config (`github.com/YaLTeR/niri`, `resources/default-config.kdl`).
-- Tamlinux [`plans/P14-keybinding-usability.md`](../../plans/P14-keybinding-usability.md)
-  and [`plans/P29-text-macros-and-meta.md`](../../plans/P29-text-macros-and-meta.md).
+- Tamlinux [`plans/P14-keybinding-usability.md`](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P14-keybinding-usability.md)
+  and [`plans/P29-text-macros-and-meta.md`](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P29-text-macros-and-meta.md).
