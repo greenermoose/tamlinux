@@ -15,7 +15,7 @@ repository, developed in public on branch `dev`.
 | **PH01** | 0.4.8–0.5.12 | Standalone Tamlinux and the Blue Sparkler input and appearance baseline | [P32-early-releases.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P32-early-releases.md) | Done (2026-11-01) |
 | **PH02** | 0.6.42 | KBN WB dependable Arch/Hyprland baseline and locked source installs across the fleet | [P01-kbn-wb-baseline.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P01-kbn-wb-baseline.md) | Done (2026-11-27) |
 | **PH03** | 0.7.x | Northern Torch adoption of `tam-pane` and the C17 app suite, followed by Hyprland removal | [P33-northern-torch.md](plans/P33-northern-torch.md) | In progress |
-| **PH04** | 1.0.0 | Craftsbury Flats fresh-install proof and transition to four GitLab repositories | [P02-1.0.0-gitlab-and-source-install.md](plans/P02-1.0.0-gitlab-and-source-install.md) | Planned |
+| **PH04** | 1.0.0 | Craftsbury Flats fresh-install proof and the move from GitHub to GitLab | [P02-1.0.0-gitlab-and-source-install.md](plans/P02-1.0.0-gitlab-and-source-install.md) | Planned |
 | **PH05** | 1.1–1.3 | Support another systemd distribution, pilot Void/runit, and prove a repeatable minimal base | [P03-base-operating-system.md](plans/P03-base-operating-system.md) | Planned |
 
 ## Phases and milestones
@@ -70,7 +70,7 @@ repository, developed in public on branch `dev`.
 
 | Version | Milestone | Status |
 | --- | --- | --- |
-| **1.0.0** | Prepare four lean GitLab source trees and measure clone size and checkout time. | Planned |
+| **1.0.0** | Review each repository and recreate it on GitLab one for one, with a fresh history and `dev`, `beta` and `main` branches. Measure clone size and checkout time. | Planned |
 | **1.0.0** | Prove fresh Arch bootstrap with `tam-bud` and Make in graphical and console-only profiles. Publish the repository map and tested install instructions at cutover. | Planned |
 
 ### Phase PH05: Other distributions and minimal base (1.1–1.3) — [P03-base-operating-system.md](plans/P03-base-operating-system.md)
