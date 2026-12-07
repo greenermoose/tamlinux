@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.7.24]
+
+- Update `tam-pane` (`6b4c77c`) to apply night light 1D LUTs directly on output state sized to `wlr_output_get_gamma_size()` for GLES2/DRM with clean headless fallback.
+- Update `tam-twig` (`4de281f`) to close the menu before deferred action launch (fixing Capture menu screenshot/picker races) and add native `themes` and `backgrounds` menu providers.
+- Update `tam-stem` (`3c34d94`) to strip stale `monospace` `<match>` rules from `~/.config/fontconfig/fonts.conf` in `tam-font-set` and restore `style.theme` and `style.background` in `menu/default.jsonc`.
+
 ## [0.7.23]
 
 - Update `tam-pane` (`0.4.15`, `fd01dcf`) to log slow main-loop passes, slow frames, late presents, and failed commits, and add the Wayland output management client.
