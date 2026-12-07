@@ -70,7 +70,7 @@ repository, developed in public on branch `dev`.
 
 | Version | Milestone | Status |
 | --- | --- | --- |
-| **1.0.0** | Review each repository and recreate it on GitLab one for one, with a fresh history and `dev`, `beta` and `main` branches. Measure clone size and checkout time. | Planned |
+| **1.0.0** | Review each repository and recreate it on GitLab one for one, with a fresh history and `dev`, `test` and `main` branches. Measure clone size and checkout time. | Planned |
 | **1.0.0** | Prove fresh Arch bootstrap with `tam-bud` and Make in graphical and console-only profiles. Publish the repository map and tested install instructions at cutover. | Planned |
 
 ### Phase PH05: Other distributions and minimal base (1.1–1.3) — [P03-base-operating-system.md](plans/P03-base-operating-system.md)
