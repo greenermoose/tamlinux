@@ -56,7 +56,8 @@
             ],
             "desktop_defaults": [
               "adwaita-cursors",
-              "ttf-jetbrains-mono-nerd",
+              "ttf-jetbrains-mono",
+              "ttf-nerd-fonts-symbols-mono",
               "chromium"
             ]
           },

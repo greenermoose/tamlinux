@@ -1,0 +1,26 @@
+W82 — Plain JetBrains Mono and Nerd Font symbols
+
+Date: 2026-12-07
+Harness: Claude Code 2.1.337
+Model: claude-opus-5-5
+
+Prompt:
+  "Yes, plan the switch to plain JetBrains Mono plus the separate symbols
+  font."
+  "plan approved proceed"
+
+Summary:
+  dependencies.json (Northern Torch, arch-systemd, desktop_defaults)
+  declares ttf-jetbrains-mono and ttf-nerd-fonts-symbols-mono in place of
+  ttf-jetbrains-mono-nerd, matching tam-bud grow/arch-packages (command
+  0.79.8). ACKNOWLEDGEMENTS.md describes JetBrains Mono as the installed
+  monospace typeface and Nerd Fonts as the icon collection installed as
+  Symbols Nerd Font Mono.
+
+  The companion changes are tam-atom 0.5.0, tam-last 0.3.13 and tam-stem
+  0.2.9. The cultivar version is unchanged; a candidate that contains these
+  changes is recorded only on Fred's word.
+
+Verification:
+  jq reads the edited file and lists the four desktop defaults. tam-bud's
+  Grow tests pass against its own fixtures.
