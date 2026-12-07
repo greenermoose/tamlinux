@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.7.23]
+
+- Update `tam-pane` (`0.4.15`, `fd01dcf`) to log slow main-loop passes, slow frames, late presents, and failed commits, and add the Wayland output management client.
+- Update `tam-last` (`0.3.12`, `9a0da0e`) to log long waits for frame done and free buffers, preserve selection on modifier keys, and clear selection highlight on terminal clear.
+- Update `tam-stem` (`0.2.7`, `0710e68`) to send `tam-pane` messages to the journal, add monitor preview and desktop-mode support, rewrite compositor helpers and `dock_start` in LuaJIT, and resolve the seven suite failures.
+- Update `tam-twig` (`0.4.12`, `b93c2c1`) for native dock widget parity across clock, weather, tides, keyboard, agents, sysinfo, monitor/display, version notes, and bar widgets.
+
 ## [0.7.22]
 
 - Update `tam-bud` (`0.79.6`, `d5b347e`) to port `tam grow` and `tam chop` to LuaJIT and resolve the installed product data path in `tam-desktop-test` (resolving the 0.7.21 packaging blocker).
