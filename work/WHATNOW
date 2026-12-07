@@ -7,8 +7,9 @@ STATE
   Northern Torch 0.7.22 is the latest accepted fleet Run. 0.7.24 (product
   pin 1062e06, manifest
   06f5e1248b33a75308d1d1357660020fe9b85901702da2d388530842cc28a32e) fixes
-  the four physical M9 defects found in 0.7.23 Test. bosgame has had it
-  installed since 2026-12-07 07:13; no 0.7.24 Test report is recorded yet.
+  the four physical M9 defects found in 0.7.23 Test. It is in Test:
+  bosgame has had it installed since 2026-12-07 07:13. No 0.7.24 Test
+  report is written yet.
 
   0.7.25 has one recorded inclusion: the switch to plain JetBrains Mono
   plus Symbols Nerd Font Mono (W82; private plan 69).
@@ -19,7 +20,7 @@ STATE
 
 NEXT
 
-  1. Record the 0.7.24 Test across the fleet and re-verify the four M9
+  1. Write the 0.7.24 Test record across the fleet and re-verify the four M9
      fixes (night light, Capture menu screenshot, Style Font, and Style
      Theme/Background).
   2. Package 0.7.25 on Fred's word.

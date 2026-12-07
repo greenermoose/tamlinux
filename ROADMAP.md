@@ -62,7 +62,7 @@ repository, developed in public on branch `dev`.
 | **0.7.21** | Wayland pointer data drags in `tam-pane` and the native desktop acceptance battery in `tam-stem`. | Blocked before Test; carried into 0.7.22 |
 | **0.7.22** | Port `tam grow` and `tam chop` to LuaJIT and fix the installed data path in `tam-desktop-test`, carrying forward 0.7.21. | Done (2026-12-05, Run baseline) |
 | **0.7.23** | Slow-frame and present diagnostics in `tam-pane` and `tam-last`, native dock widget parity in `tam-twig` 0.4.12, and LuaJIT compositor helpers in `tam-stem` 0.2.7. | Tested (2026-12-06); four M9 defects found |
-| **0.7.24** | Fix the four M9 defects from 0.7.23: night light, the Capture menu screenshot, Style Font and Style Theme/Background. | Packaged (2026-12-07); awaiting Test |
+| **0.7.24** | Fix the four M9 defects from 0.7.23: night light, the Capture menu screenshot, Style Font and Style Theme/Background. | In Test (2026-12-07) |
 | **0.7.25** | Switch to plain JetBrains Mono plus the separate Symbols Nerd Font Mono (private plan 69). | Inclusion recorded |
 | **0.7.x** | Close Northern Torch on Arch. Complete native dock parity and installed acceptance (M15), prove hardware and application drag behavior on the final Test candidate (M9), remove retired packages with rollback points (M16), and verify fleet operation before Release (M17). | In progress |
 
