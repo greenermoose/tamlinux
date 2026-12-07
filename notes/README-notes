@@ -1,0 +1,9 @@
+NOTES
+
+This folder holds the version notes for each candidate: one plain-text
+file, tamlinux-<version>.txt, written when the candidate is pinned. The
+installed copy is what the desktop's version notes show.
+
+A candidate's notes are frozen with it. Notes for versions before 0.7.11
+are removed from the working tree; Git keeps them, and CHANGELOG.md
+summarizes every version.

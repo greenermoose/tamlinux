@@ -37,7 +37,7 @@ passing and Hyprland kept as an independent recovery session.
    target, systemd/D-Bus env export, Quickshell, `xdg-desktop-portal-wlr`,
    polkit, file chooser, and PipeWire screen sharing.
 5. **Connect the shell to `tam-pane` (W36, Done):** Built `TamPaneAdapter`
-   and `ProtocolState` ([protocol layer](P06-compositor-protocol-layer.md))
+   and `ProtocolState` ([protocol layer](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P06-compositor-protocol-layer.md))
    supporting multi-tag per-output views and automatic reconnect.
 6. **Port daily-use controls and ergonomics (W37, Done):** Translated
    monitor geometry/scale, focus-follows-mouse, focus border, window

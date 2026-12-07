@@ -2,7 +2,7 @@
 
 Northern Torch currently runs on Arch Linux with tam-pane and tam-dock.
 This document describes the layered design, including the proposed Void
-rootstock and Limine/UKI boot path. See [system-layers.md](system-layers.md)
+rootstock and Limine/UKI boot path. See [system-layers.md](https://github.com/greenermoose/tamlinux/blob/c345ddfbe2c1df31a7ae57ccd215683cd6520d2e/arch/system-layers.md)
 and [VERSION](../VERSION) for source and delivery context.
 
 Tamlinux is an independent workstation environment designed to deliver an exceptional, responsive, and reliable computing experience across modern and older hardware. A foundational principle of Tamlinux is **transparency and empowerment**: users should enjoy a streamlined, productive daily driver out of the box, while retaining complete clarity into how their operating system is built, why each component was chosen, and how every layer can be inspected and understood.
@@ -139,7 +139,7 @@ Tamlinux targets a minimal **Void Linux** base utilizing **runit** for service s
 - **Window Management:** **tam-pane**, Tamlinux's own Wayland compositor,: dynamic tiling, tags and built-in Lua in a lightweight, keyboard-centric design.
 - **Desktop Shell:** **tam-dock**, built from tam-twig with tam-atom, provides the bar, menu, and panels.
 - **Theme System:** Deterministic **Tamarack** palette and **Atkinson Hyperlegible** typography across terminal and graphical interfaces.
-- **Terminal tools:** Tamlinux 0.7.0 starts dogfooding tam-clam as the interactive command shell, tam-last in place of foot, and tam-edit in place of Micro.
+- **Terminal tools:** tam-last is the terminal emulator and runs tam-clam as the interactive command shell; tam-edit is the text editor. Foot and Micro are retired.
 - **The `tam` CLI:** Unified command line tool for system orientation, installation, configuration, and offline knowledge.
 
 #### The Grafting Advantage

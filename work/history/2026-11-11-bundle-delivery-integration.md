@@ -4,7 +4,7 @@ The source checkpoint implements Home Manager link conversion, an exact
 bundle preparation/console activation draft and return to the saved Nix
 generation. It is uninstalled and not workstation acceptance. The concrete
 protocol and remaining gates are in the
-[implementation checkpoint](../../docs/plans/bundle-delivery-integration.md).
+[implementation checkpoint](https://github.com/greenermoose/tamlinux/blob/00d7492be6fc97129413afa601d88c5d4f8cebff/docs/plans/bundle-delivery-integration.md).
 
 - **Date**: 2026-11-11
 - **CLI Tool**: Codex CLI (`codex`) `0.167.1`

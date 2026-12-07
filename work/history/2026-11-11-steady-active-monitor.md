@@ -38,7 +38,7 @@ asynchronous worker failures retain output/CRTC/commit/errno. File records are
 bounded and promptly flushed. Existing native verbose controls remain separate.
 
 Native source and retirement conditions are in the
-[provider contract](../../desktop/native/providers/display/README).
+[provider contract](https://github.com/greenermoose/tamlinux/tree/00d7492be6fc97129413afa601d88c5d4f8cebff/desktop/native/providers/display/README).
 Hyprland fork head is `3b1b3f15`; Aquamarine fork head is `25f5e5d`.
 Both are development feature branches, with the existing safety patches intact.
 

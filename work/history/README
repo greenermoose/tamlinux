@@ -252,13 +252,13 @@ SESSION RECORDS
   Topic: Incipiens 0.4.8 product metadata for current tam
   Primary Tool: Codex CLI 0.163.0
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-21-prepare-0.4.8.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-21-prepare-0.4.8.md>
 
   Date: 2026-10-21
   Topic: Incipiens 0.4.7 candidate preparation
   Primary Tool: Codex CLI 0.163.0
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-21-prepare-0.4.7.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-21-prepare-0.4.7.md>
 
   Date: 2026-10-21
   Topic: Preserving HEY integration retirement
@@ -270,630 +270,630 @@ SESSION RECORDS
   Topic: Incipiens 0.4.6 preparation and accepted HEY retirement plan
   Primary Tool: Codex CLI 0.163.0
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-21-0.4.6-preparation.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-21-0.4.6-preparation.md>
 
   Date: 2026-10-20
   Topic: Retain the stock boot/unlock screen for 0.4
   Primary Tool: Codex CLI 0.163.0
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-20-stock-unlock-screen.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-20-stock-unlock-screen.md>
 
   Date: 2026-10-20
   Topic: Retained application and editor dependencies
   Primary Tool: Codex CLI 0.163.0
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-20-live-call-replacements.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-20-live-call-replacements.md>
 
   Date: 2026-10-20
   Topic: Incipiens 0.4.5 candidate preparation
   Primary Tool: Codex CLI 0.163.0
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-20-0.4.5-preparation.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-20-0.4.5-preparation.md>
 
   Date: 2026-10-20
   Topic: Scoped milestone label in the bar
   Primary Tool: Codex CLI 0.163.0
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-20-tamversion-milestone-label.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-20-tamversion-milestone-label.md>
 
   Date: 2026-10-20
   Topic: Single-owner input-method startup
   Primary Tool: Codex CLI 0.163.0
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-20-native-input-startup.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-20-native-input-startup.md>
 
   Date: 2026-10-18
   Topic: 0.4.4h Develop and package preparation
   Primary Tool: Codex CLI 0.163.0
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-18-0.4.4h-develop.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-18-0.4.4h-develop.md>
 
   Date: 2026-10-18
   Topic: Approved 0.4.4h candidate work plan
   Primary Tool: Codex CLI 0.163.0
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-18-0.4.4h-plan.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-18-0.4.4h-plan.md>
 
   Date: 2026-10-17
   Topic: Generator-aware hibernate zram restoration
   Primary Tool: Codex CLI 0.163.0
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-17-hibernate-zram-restoration.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-17-hibernate-zram-restoration.md>
 
   Date: 2026-10-17
   Topic: SDDM PAM keyring cleanup transaction
   Primary Tool: Codex CLI 0.163.0
   Model: gpt-6-luna
-  Session Document: Session <2026-10-17-sddm-pam-cleanup.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-17-sddm-pam-cleanup.md>
 
   Date: 2026-10-17
   Topic: Approved H1 plan and 0.4.4f hibernate hook
   Primary Tool: Codex CLI 0.163.0
   Model: gpt-6.1-sol (initial investigation: gpt-6-luna)
-  Session Document: Session <2026-10-17-hibernate-h1.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-17-hibernate-h1.md>
 
   Date: 2026-10-16
   Topic: 0.4.4e boot handoff preparation
   Primary Tool: Codex CLI 0.163.0
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-16-boot-preparation.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-16-boot-preparation.md>
 
   Date: 2026-10-16
   Topic: Complete Antigravity quota groups and distinct Argon allowance
   Primary Tool: Codex CLI 0.163.0
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-16-antigravity-complete-quotas.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-16-antigravity-complete-quotas.md>
 
   Date: 2026-10-16
   Topic: Retire delegation; preserve historical provenance
   Primary Tool: Codex CLI 0.163.0
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-16-retire-delegation.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-16-retire-delegation.md>
 
   Date: 2026-10-16
   Topic: 0.4.4-c native login preparation
   Primary Tool: Codex CLI 0.163.0
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-16-native-login-c.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-16-native-login-c.md>
 
   Date: 2026-10-16
   Topic: Plugin scaffold and offscreen widget check
   Primary Tool: Claude Code 2.1.301
   Model: claude-opus-5-5
-  Session Document: Session <2026-10-16-plugin-scaffold-and-widget-proof.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-16-plugin-scaffold-and-widget-proof.md>
 
   Date: 2026-10-16
   Topic: Plugin set derived from the plugin directories
   Primary Tool: Claude Code 2.1.301
   Model: claude-opus-5-5
-  Session Document: Session <2026-10-16-derived-plugin-set.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-16-derived-plugin-set.md>
 
   Date: 2026-10-16
   Topic: Running Tamlinux version in the bar
   Primary Tool: Codex CLI 0.163.0
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-16-tamversion.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-16-tamversion.md>
 
   Date: 2026-10-15
   Topic: Login candidate retains d sleep hooks
   Primary Tool: Codex CLI 0.163.0
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-15-login-slice-sleep-hook.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-15-login-slice-sleep-hook.md>
 
   Date: 2026-10-15
   Topic: Native SDDM greeter preparation
   Primary Tool: Codex CLI 0.163.0
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-15-sddm-native-greeter.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-15-sddm-native-greeter.md>
 
   Date: 2026-10-15
   Topic: 0.4.4-a cutover development
   Primary Tool: Codex CLI 0.163.0
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-15-0.4.4a-cutover.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-15-0.4.4a-cutover.md>
 
   Date: 2026-10-15
   Topic: Drain zram swap before hibernating
   Primary Tool: Claude Code 2.1.300
   Model: claude-opus-5-5
-  Session Document: Session <2026-10-15-hibernate-swap.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-15-hibernate-swap.md>
 
   Date: 2026-10-15
   Topic: Native conversion and c preparation
   Primary Tool: Codex CLI 0.162.1
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-15-desktop-test-c.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-15-desktop-test-c.md>
 
   Date: 2026-10-14
   Topic: Owned Chromium extensions and native messaging
   Primary Tool: Codex CLI 0.162.1
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-14-browser-endpoints.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-14-browser-endpoints.md>
 
   Date: 2026-10-13–14
   Topic: Settings recovery, live source preservation and typed recording
   clicks
   Primary Tool: Codex CLI 0.162.1
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-13-0.4.3-recovery-continuation.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-13-0.4.3-recovery-continuation.md>
 
   Date: 2026-10-13
   Topic: Independent providers, fresh-session defaults and clean VM
   preparation
   Primary Tool: Codex CLI 0.162.1
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-13-0.4.3-provider-session-closure.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-13-0.4.3-provider-session-closure.md>
 
   Date: 2026-10-13
   Topic: 0.4.3 testing readiness review and prerequisite selection
   Primary Tool: Codex CLI 0.162.1
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-13-0.4.3-testing-readiness.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-13-0.4.3-testing-readiness.md>
 
   Date: 2026-10-13
   Topic: 0.4.3 owned themes, fonts, assets and branding
   Primary Tool: Codex CLI 0.162.1
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-13-0.4.3-theme-closure.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-13-0.4.3-theme-closure.md>
 
   Date: 2026-10-13
   Topic: 0.4.3 packaged capture chain and tool/decoder verification
   Primary Tool: Codex CLI 0.162.1
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-13-0.4.3-capture-closure.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-13-0.4.3-capture-closure.md>
 
   Date: 2026-10-12
   Topic: 0.4.3 independence gate and compiled/QML evidence
   Primary Tool: Codex CLI 0.162.1
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-12-0.4.3-independence-gate.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-12-0.4.3-independence-gate.md>
 
   Date: 2026-10-12
   Topic: 0.4.3 display and power helper closure
   Primary Tool: Codex CLI 0.162.1
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-12-0.4.3-display-power-closure.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-12-0.4.3-display-power-closure.md>
 
   Date: 2026-10-12
   Topic: Network/power controls and paired setters
   Primary Tool: Codex CLI 0.162.1
   Model: gpt-6.1-sol
-  Session Document: <2026-10-12-0.4.3-control-closure.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-12-0.4.3-control-closure.md>
 
   Date: 2026-10-12
   Topic: 0.4.3 retained audio source and recovery
   Primary Tool: Codex CLI 0.162.1
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-12-0.4.3-audio-output-closure.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-12-0.4.3-audio-output-closure.md>
 
   Date: 2026-10-12
   Topic: 0.4.3 retired integrations, agent defaults and microphone controls
   Primary Tool: Codex CLI 0.162.1
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-12-openclaw-retirement.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-12-openclaw-retirement.md>
 
   Date: 2026-10-10
   Topic: 0.4.3 menu disposition and browser launch closure
   Primary Tool: Codex CLI 0.162.1
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-10-0.4.3-menu-launch-closure.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-10-0.4.3-menu-launch-closure.md>
 
   Date: 2026-10-10
   Topic: Independent acceleration review, caller overlap and focused input
   timing
   Primary Tool: Codex CLI 0.162.1
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-10-acceleration-review.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-10-acceleration-review.md>
 
   Date: 2026-10-10
   Topic: 0.4.3 terminal/editor package closure and prioritized implementation
   Primary Tool: Codex CLI 0.162.1
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-10-terminal-editor-closure.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-10-terminal-editor-closure.md>
 
   Date: 2026-10-10
   Topic: 0.4.3 clean-host gate, migration rules and measured output gaps
   Primary Tool: Codex CLI 0.162.1
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-10-0.4.3-clean-host-contract.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-10-0.4.3-clean-host-contract.md>
 
   Date: 2026-10-09–10
   Topic: 0.4.3 owned desktop helpers, notification protocol and offline plugin
   catalog
   Primary Tool: Codex CLI 0.162.1
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-09-start-0.4.3.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-09-start-0.4.3.md>
 
   Date: 2026-10-10
   Topic: 0.4.2-d review fixes and distinct Test candidate preparation
   Primary Tool: Codex CLI 0.162.1
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-10-0.4.2d-review-fixes.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-10-0.4.2d-review-fixes.md>
 
   Date: 2026-10-09
   Topic: 0.4.2-c plugin storage repair and package integration checks
   Primary Tool: Codex CLI 0.162.1
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-09-0.4.2c-repair.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-09-0.4.2c-repair.md>
 
   Date: 2026-10-09
   Topic: Shared plugin hover and panel version footers; historical record
   Primary Tool: agy 1.3.2
   Model: gemini-3.8-flash-high
-  Session Document: Session <2026-10-09-plugin-hover-footers.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-09-plugin-hover-footers.md>
 
   Date: 2026-10-09
   Topic: 0.4.2-b plugin and hover repairs
   Primary Tool: Codex CLI 0.162.1
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-09-0.4.2b-repair.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-09-0.4.2b-repair.md>
 
   Date: 2026-10-09
   Topic: 0.4.2-a menu candidate after packaged release transition
   Primary Tool: Codex CLI 0.162.1
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-09-0.4.2-assembly.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-09-0.4.2-assembly.md>
 
   Date: 2026-10-09
   Topic: The Tamlinux 0.4.1 package
   Primary Tool: Claude Code 2.1.295
   Model: claude-opus-5-5
-  Session Document: Session <2026-10-09-0.4.1-package.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-09-0.4.1-package.md>
 
   Date: 2026-10-09
   Topic: tam-deploy and tam-plugin 3.0.0 deploy packaged assemblies
   Primary Tool: Claude Code 2.1.295
   Model: claude-opus-5-5
-  Session Document: Session <2026-10-09-tam-deploy.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-09-tam-deploy.md>
 
   Date: 2026-10-09
   Topic: Lifecycle tools move into Tamlinux
   Primary Tool: Claude Code 2.1.295
   Model: claude-opus-5-5
-  Session Document: Session <2026-10-09-lifecycle-tools-move.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-09-lifecycle-tools-move.md>
 
   Date: 2026-10-09
   Topic: tam-work moves into Tamlinux
   Primary Tool: Claude Code 2.1.295 / agy 1.3.2
   Model: claude-opus-5-5 / gemini-3.8-flash-high
-  Session Document: Session <2026-10-09-tam-work.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-09-tam-work.md>
 
   Date: 2026-10-09
   Topic: 0.4.2 menu ownership and bounded reloads
   Primary Tool: Codex CLI 0.162.0
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-09-0.4.2-menu.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-09-0.4.2-menu.md>
 
   Date: 2026-10-09
   Topic: Deployment state and current plan review
   Primary Tool: Codex CLI 0.162.0
   Model: gpt-6.1-sol
-  Session Document: Session <2026-10-09-status-review.md>
+  Session Document: Session <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-09-status-review.md>
 
   Date: 2026-10-09
   Topic: Plugin suite consolidation into Tamlinux
   Primary Tool: OpenCode 1.18.35 / agy 1.2.16
   Model: big-pickle / gemini-3.8-flash-high
-  Session Document: <2026-10-09-plugins-consolidation.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-09-plugins-consolidation.md>
 
   Date: 2026-10-09
   Topic: Public package-delivery ownership
   Primary Tool: Codex CLI 0.162.0
   Model: gpt-6.1-sol
-  Session Document: <2026-10-09-package-ownership.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-09-package-ownership.md>
 
   Date: 2026-10-09
   Topic: Daily compositor protocol shadow monitoring
   Primary Tool: Codex CLI 0.162.0
   Model: gpt-6.1-sol
-  Session Document: <2026-10-09-protocol-shadow.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-09-protocol-shadow.md>
 
   Date: 2026-10-08
   Topic: 0.4.0 login, normal Run and tested acceptance
   Primary Tool: Codex CLI 0.162.0
   Model: gpt-6.1-sol
-  Session Document: <2026-10-08-0.4.0-acceptance.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-08-0.4.0-acceptance.md>
 
   Date: 2026-10-08
   Topic: Shared compositor protocol layer, milestone A
   Primary Tool: Codex CLI 0.161.0
   Model: gpt-6.1-sol
-  Session Document: <2026-10-08-protocol-layer-development.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-08-protocol-layer-development.md>
 
   Date: 2026-10-08
   Topic: Compositor protocol layer and base-plan additions
   Primary Tool: Claude Code 2.1.294
   Model: claude-opus-5-5
-  Session Document: <2026-10-08-compositor-protocol-layer.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-08-compositor-protocol-layer.md>
 
   Date: 2026-10-07
   Topic: Independence-first replanning
   Primary Tool: Codex CLI 0.161.0
   Model: gpt-6.1-sol
-  Session Document: <2026-10-07-independence-first-replanning.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-07-independence-first-replanning.md>
 
   Date: 2026-10-06
   Topic: Monitor power re-read
   Primary Tool: Claude Code 2.1.292
   Model: claude-opus-5-5
-  Session Document: <2026-10-06-dpms-reread.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-06-dpms-reread.md>
 
   Date: 2026-10-06
   Topic: 0.3.3 cutover: the daily bar
   Primary Tool: Claude Code 2.1.292
   Model: claude-opus-5-5
-  Session Document: <2026-10-06-0.3.3-cutover.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-06-0.3.3-cutover.md>
 
   Date: 2026-10-06
   Topic: Complete 0.3.2 readiness
   Primary Tool: Codex CLI 0.160.1
   Model: gpt-6.1-sol
-  Session Document: <2026-10-06-0.3.2-completion.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-06-0.3.2-completion.md>
 
   Date: 2026-10-06
   Topic: Independent, continuing Tamlinux identity
   Primary Tool: Codex CLI 0.160.1
   Model: gpt-6.1-sol
-  Session Document: <2026-10-06-independent-continuing-project.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-06-independent-continuing-project.md>
 
   Date: 2026-10-06
   Topic: The proof launcher addresses its own instance
   Primary Tool: Claude Code 2.1.291
   Model: claude-opus-5-5
-  Session Document: <2026-10-06-proof-ipc-by-pid.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-06-proof-ipc-by-pid.md>
 
   Date: 2026-10-05
   Topic: Bar widget ports merged; provenance for delegated work
   Primary Tool: Claude Code 2.1.290
   Model: claude-opus-5-5
-  Session Document: <2026-10-05-delegation-provenance.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-05-delegation-provenance.md>
 
   Date: 2026-10-05
   Topic: Shared theme and typography integration (Develop)
   Primary Tool: Codex CLI 0.160.1
   Model: gpt-6.1-sol
-  Session Document: <2026-10-05-style-theme-integration.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-05-style-theme-integration.md>
 
   Date: 2026-10-05
   Topic: Omarchy's packages frozen (0.2.0)
   Primary Tool: Claude Code 2.1.289
   Model: claude-opus-5-5
-  Session Document: <2026-10-05-freeze-omarchy-packages.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-05-freeze-omarchy-packages.md>
 
   Date: 2026-10-05
   Topic: Every accepted step is a version
   Primary Tool: Claude Code 2.1.289
   Model: claude-opus-5-5
-  Session Document: <2026-10-05-version-keyed-plan.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-05-version-keyed-plan.md>
 
   Date: 2026-10-04
   Topic: Notifications service in the host
   Primary Tool: Claude Code 2.1.289
   Model: claude-opus-5-5
-  Session Document: <2026-10-04-notifications-service.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-04-notifications-service.md>
 
   Date: 2026-10-04
   Topic: OSD service in the host
   Primary Tool: Claude Code 2.1.289
   Model: claude-opus-5-5
-  Session Document: <2026-10-04-osd-service.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-04-osd-service.md>
 
   Date: 2026-10-04
   Topic: Clipboard service in the host
   Primary Tool: Claude Code 2.1.289
   Model: claude-opus-5-5
-  Session Document: <2026-10-04-clipboard-service.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-04-clipboard-service.md>
 
   Date: 2026-10-04
   Topic: Reminders in the host
   Primary Tool: Claude Code 2.1.289
   Model: claude-opus-5-5
-  Session Document: <2026-10-04-reminders.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-04-reminders.md>
 
   Date: 2026-10-04
   Topic: Milestones before 0.1
   Primary Tool: Claude Code 2.1.289
   Model: claude-opus-5-5
-  Session Document: <2026-10-04-milestones-before-0.1.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-04-milestones-before-0.1.md>
 
   Date: 2026-10-04
   Topic: Battery warning in the host
   Primary Tool: Claude Code 2.1.289
   Model: claude-opus-5-5
-  Session Document: <2026-10-04-battery.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-04-battery.md>
 
   Date: 2026-10-04
   Topic: Stay Awake in the host
   Primary Tool: Claude Code 2.1.289
   Model: claude-opus-5-5
-  Session Document: <2026-10-04-idle.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-04-idle.md>
 
   Date: 2026-10-04
   Topic: Media keys in the host
   Primary Tool: Claude Code 2.1.289
   Model: claude-opus-5-5
-  Session Document: <2026-10-04-media.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-04-media.md>
 
   Date: 2026-10-04
   Topic: Polkit agent in the host
   Primary Tool: Claude Code 2.1.289
   Model: claude-opus-5-5
-  Session Document: <2026-10-04-polkit.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-04-polkit.md>
 
   Date: 2026-10-04
   Topic: Desktop background in the host
   Primary Tool: Claude Code 2.1.289
   Model: claude-opus-5-5
-  Session Document: <2026-10-04-background.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-04-background.md>
 
   Date: 2026-10-04
   Topic: Command menu in the host
   Primary Tool: Claude Code 2.1.289
   Model: claude-opus-5-5
-  Session Document: <2026-10-04-menu.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-04-menu.md>
 
   Date: 2026-10-04
   Topic: Image picker in the host
   Primary Tool: Claude Code 2.1.289
   Model: claude-opus-5-5
-  Session Document: <2026-10-04-image-picker.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-04-image-picker.md>
 
   Date: 2026-10-04
   Topic: Emoji picker in the host
   Primary Tool: Claude Code 2.1.289
   Model: claude-opus-5-5
-  Session Document: <2026-10-04-emoji-picker.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-04-emoji-picker.md>
 
   Date: 2026-10-04
   Topic: Omarchy removed before Hyprland (0.3)
   Primary Tool: Claude Code 2.1.289
   Model: claude-opus-5-5
-  Session Document: <2026-10-04-omarchy-before-hyprland.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-04-omarchy-before-hyprland.md>
 
   Date: 2026-10-04
   Topic: Sway adapter, first slice
   Primary Tool: Cursor 3.23.12
   Model: composer
-  Session Document: <2026-10-04-sway-adapter.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-04-sway-adapter.md>
 
   Date: 2026-10-03
   Topic: Helper Hyprland commands use the named backend
   Primary Tool: Cursor 3.23.12
   Model: composer
-  Session Document: <2026-10-03-hyprland-command-ownership.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/d5eb840bd4d150e62dfb901278b30f1aa410f82b/src/desktop/plugins/fred.monitor/work/history/2026-10-03-hyprland-command-ownership.md>
 
   Date: 2026-10-03
   Topic: Plugin QML reads the compositor facade
   Primary Tool: Cursor 3.23.12
   Model: composer
-  Session Document: <2026-10-03-compositor-facade.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/d5eb840bd4d150e62dfb901278b30f1aa410f82b/src/desktop/plugins/fred.keyboard/work/history/2026-10-03-compositor-facade.md>
 
   Date: 2026-10-03
   Topic: Shell-independent 2.0.0
   Primary Tool: Cursor 3.23.12
   Model: composer
-  Session Document: <2026-10-03-shell-independent-2.0.0.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/d5eb840bd4d150e62dfb901278b30f1aa410f82b/src/desktop/plugins/fred.agents/work/history/2026-10-03-shell-independent-2.0.0.md>
 
   Date: 2026-10-03
   Topic: Shared UI closure and typed actions
   Primary Tool: Cursor 3.23.12
   Model: composer
-  Session Document: <2026-10-03-shared-ui-closure.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-03-shared-ui-closure.md>
 
   Date: 2026-10-03
   Topic: Workstation package route and version series
   Primary Tool: Claude Code 2.1.288
   Model: claude-opus-5-5
-  Session Document: <2026-10-03-workstation-package-route-and-versions.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-03-workstation-package-route-and-versions.md>
 
   Date: 2026-10-03
   Topic: Compositor contract and Hyprland adapter
   Primary Tool: Cursor 3.23.12
   Model: composer
-  Session Document: <2026-10-03-compositor-contract.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-03-compositor-contract.md>
 
   Date: 2026-10-03
   Topic: Void-first target base and repository alignment
   Primary Tool: Codex CLI 0.160.0
   Model: gpt-6.1-sol
-  Session Document: <2026-10-03-void-first-target-base.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-03-void-first-target-base.md>
 
   Date: 2026-10-03
   Topic: runit for system initialization and service management
   Primary Tool: Antigravity CLI (agy) 1.2.16
   Model: gemini-3.8-flash-high
   Session Document:
-  <2026-10-03-runit-system-initialization-and-service-management.md>
+  <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-03-runit-system-initialization-and-service-management.md>
 
   Date: 2026-10-03
   Topic: Shell host contract for the other plugins
   Primary Tool: Cursor 3.21.18
   Model: composer
-  Session Document: <2026-10-03-shell-host-contract.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-03-shell-host-contract.md>
 
   Date: 2026-10-03
   Topic: Independent clock shell proof
   Primary Tool: Cursor 3.21.18
   Model: composer
-  Session Document: <2026-10-03-independent-clock-shell.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-03-independent-clock-shell.md>
 
   Date: 2026-10-03
   Topic: Hardware floor, open compositor, and workstation requirements
   Primary Tool: Claude Code 2.1.288
   Model: claude-opus-5-5
   Session Document:
-  <2026-10-03-hardware-floor-and-workstation-requirements.md>
+  <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-03-hardware-floor-and-workstation-requirements.md>
 
   Date: 2026-10-03
   Topic: Desktop dependency inventory and agy handoff
   Primary Tool: Codex CLI 0.160.0
   Model: gpt-6.1-sol
-  Session Document: <2026-10-03-desktop-dependency-inventory-and-handoff.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-03-desktop-dependency-inventory-and-handoff.md>
 
   Date: 2026-09-22
   Topic: Public explainer and suite branding
   Primary Tool: Cursor 3.21.16
   Model: composer
-  Session Document: <2026-09-22-public-explainer.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-09-22-public-explainer.md>
 
   Date: 2026-09-22
   Topic: Product version 0.0.1
   Primary Tool: Cursor 3.21.16
   Model: composer
-  Session Document: <2026-09-22-version-0.0.1.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-09-22-version-0.0.1.md>
 
   Date: 2026-09-23
   Topic: Installation and tamlinux command plans
   Primary Tool: Codex CLI 0.156.1
   Model: gpt-6-sol
-  Session Document: <2026-09-23-installation-and-command-plans.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-09-23-installation-and-command-plans.md>
 
   Date: 2026-09-28
   Topic: AntiX base layer, Arch rolling updates, and product vision
   Primary Tool: Antigravity CLI (agy) 1.2.12
   Model: Gemini 3.8 Flash (High)
-  Session Document: <2026-09-28-antix-base-and-product-vision.md>
+  Session Document: <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-09-28-antix-base-and-product-vision.md>
 
 
 RELATED
 
-- <../../AI_PROVENANCE.md> — toolchain and milestone table.
+- <https://github.com/greenermoose/tamlinux/blob/00d7492be6fc97129413afa601d88c5d4f8cebff/AI_PROVENANCE.md> — toolchain and milestone table.
 
 
 2026-09-23 UPSTREAM SURVEY FOUNDATION
 
-- Codex session record <2026-09-23-upstream-survey-foundation.md>.
+- Codex session record <https://github.com/greenermoose/tamlinux/blob/d5eb840bd4d150e62dfb901278b30f1aa410f82b/src/desktop/plugins/fred.agents/work/history/2026-09-23-upstream-survey-foundation.md>.
 
 
 2026-09-28 PRIVATE SESSION IDS
 
-- Claude Code session record <2026-09-28-private-session-ids.md>.
+- Claude Code session record <https://github.com/greenermoose/tamlinux/blob/d5eb840bd4d150e62dfb901278b30f1aa410f82b/src/desktop/plugins/fred.agents/work/history/2026-09-28-private-session-ids.md>.
 
 
 2026-09-28 PROVENANCE AUDIT AND PUBLISH
 
-- Claude Code session record <2026-09-28-provenance-audit-and-publish.md>.
+- Claude Code session record <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-09-28-provenance-audit-and-publish.md>.
 
 - 2026-10-14 — Monitor geometry during workspace reconciliation
-  <2026-10-14-monitor-persistence.md>
+  <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-14-monitor-persistence.md>
 
 - 2026-10-14 — Desktop recovery preparation
-  <2026-10-14-desktop-recovery-kit.md>
+  <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-14-desktop-recovery-kit.md>
 
-- 2026-10-14 — Desktop Test b preparation <2026-10-14-desktop-test-b.md>
+- 2026-10-14 — Desktop Test b preparation <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-14-desktop-test-b.md>
 
 - 2026-10-15 — Protocol-state crash fix and native system defaults
-  <2026-10-15-protocol-crash-native-defaults.md>
+  <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-15-protocol-crash-native-defaults.md>
 
 | 2026-10-15 | 0.4.3-d graphics environment isolation | Codex CLI 0.162.1 |
-gpt-6.1-sol | Record <2026-10-15-0.4.3d-graphics-isolation.md> |
+gpt-6.1-sol | Record <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-15-0.4.3d-graphics-isolation.md> |
 
 - 2026-10-16 — 0.4.4d login and panel readiness
-  <2026-10-16-0.4.4d-readiness.md>
+  <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-16-0.4.4d-readiness.md>
 - 2026-10-20 — plain patch versions replace candidate letters
-  <2026-10-20-plain-patch-versions.md>
+  <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-20-plain-patch-versions.md>
 
-- 2026-10-20 — Discord icon independence <2026-10-20-discord-icon.md>
+- 2026-10-20 — Discord icon independence <https://github.com/greenermoose/tamlinux/blob/139b060a717573fb2740c0f5e3b5deb599a6aeff/docs/ai/2026-10-20-discord-icon.md>
 
 - 2026-10-28 — Keybinding explorer capture verification
   <2026-10-28-explorer-capture-verification.md>

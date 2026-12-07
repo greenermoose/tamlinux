@@ -30,6 +30,6 @@ KEEPING IT TRUE
 IN THIS REPOSITORY
 
   botanical-system-architecture.md   rootstock, scion, and cultivar model
-  system-layers.md                   separation of base OS, Tamlinux, and
-                                     personal configuration
+  cultivar-pinning-and-delivery.md   how a version is pinned, built with
+                                     Grow, installed and rolled back
   development.md                     local development and testing notes

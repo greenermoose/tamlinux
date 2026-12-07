@@ -17,7 +17,7 @@
 
 ## Work and verification
 
-The [report](../../docs/reviews/2026-10-27-tam-monitor.md) records exact revisions, eight
+The [report](https://github.com/greenermoose/tamlinux/blob/00d7492be6fc97129413afa601d88c5d4f8cebff/docs/reviews/2026-10-27-tam-monitor.md) records exact revisions, eight
 findings, limitations, recommendations and regression acceptance criteria. Its
 diagnostic harness uses existing link-time hardware fixtures and temporary
 extensions. Linux kernel/man-page and GCC documentation support platform claims;

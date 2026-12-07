@@ -12,22 +12,22 @@ repository, developed in public on branch `dev`.
 
 | Phase | Versions | Goal | Plan | Status |
 | --- | --- | --- | --- | --- |
-| **PH01** | 0.4.8–0.5.12 | Standalone Tamlinux and the Blue Sparkler input and appearance baseline | [P32-early-releases.md](plans/P32-early-releases.md) | Done (2026-11-01) |
-| **PH02** | 0.6.42 | KBN WB dependable Arch/Hyprland baseline and locked source installs across the fleet | [P01-kbn-wb-baseline.md](plans/P01-kbn-wb-baseline.md) | Done (2026-11-27) |
+| **PH01** | 0.4.8–0.5.12 | Standalone Tamlinux and the Blue Sparkler input and appearance baseline | [P32-early-releases.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P32-early-releases.md) | Done (2026-11-01) |
+| **PH02** | 0.6.42 | KBN WB dependable Arch/Hyprland baseline and locked source installs across the fleet | [P01-kbn-wb-baseline.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P01-kbn-wb-baseline.md) | Done (2026-11-27) |
 | **PH03** | 0.7.x | Northern Torch adoption of `tam-pane` and the C17 app suite, followed by Hyprland removal | [P33-northern-torch.md](plans/P33-northern-torch.md) | In progress |
 | **PH04** | 1.0.0 | Craftsbury Flats fresh-install proof and transition to four GitLab repositories | [P02-1.0.0-gitlab-and-source-install.md](plans/P02-1.0.0-gitlab-and-source-install.md) | Planned |
 | **PH05** | 1.1–1.3 | Support another systemd distribution, pilot Void/runit, and prove a repeatable minimal base | [P03-base-operating-system.md](plans/P03-base-operating-system.md) | Planned |
 
 ## Phases and milestones
 
-### Phase PH01: Gate A and Blue Sparkler (0.4.8–0.5.12) — [P32-early-releases.md](plans/P32-early-releases.md)
+### Phase PH01: Gate A and Blue Sparkler (0.4.8–0.5.12) — [P32-early-releases.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P32-early-releases.md)
 
 | Version | Milestone | Status |
 | --- | --- | --- |
 | **0.4.8** | Gate A removes Omarchy packages and paths. Tamlinux stands alone on Arch, Hyprland, and Quickshell. | Done (2026-10-22) |
 | **0.5.12** | Blue Sparkler delivers console-first startup, improved input, start menu, monitor control, and Tokyo Night defaults. | Done (2026-11-01) |
 
-### Phase PH02: KBN WB dependable baseline (0.6.42) — [P01-kbn-wb-baseline.md](plans/P01-kbn-wb-baseline.md)
+### Phase PH02: KBN WB dependable baseline (0.6.42) — [P01-kbn-wb-baseline.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P01-kbn-wb-baseline.md)
 
 | Version | Milestone | Status |
 | --- | --- | --- |
@@ -53,8 +53,17 @@ repository, developed in public on branch `dev`.
 | **0.7.12** | Add native D-Bus via `libtam` 0.21.0, port `tam-dock` 0.4.4 tray/Bluetooth/network/power to D-Bus, and install the Guide corpus under `/usr/share/doc/tamlinux/knowledge` (`tam-bud` 0.76.3). | Done (2026-12-02) |
 | **0.7.13** | Fix `tam-dock` 0.4.5 bar-row overflow on hover and declare and verify `wl-clipboard` in `tam-bud` 0.76.4 so screenshot paste works out of the box. | Done (2026-12-02) |
 | **0.7.14** | Own the graphical session via `tamlinux-session.target` and the native Tamlinux capture portal in `tam-stem` 0.2.3, add `tam-twig` 0.4.6 clipboard commands (replacing `tam-dock`), and stage them in `tam-bud` 0.76.4. | Done (2026-12-02) |
-| **0.7.15** | Update `libtam` 0.24.1 and `tam` 0.78.0, retire Hyprland commands, session files, hooks, and service from `tam-stem` (LuaJIT tests), and refresh `tam-twig` 0.4.8, `tam-atom` 0.4.17, `tam-clif` 0.5.1, `tam-ring` 0.3.2, `tam-dump` 0.5.0, `tam-math` 0.1.2, and more. | Done (2026-12-03, Run baseline) |
-| **0.7.16** | Update `tam-twig`, `tam-atom`, and `tam-pane` (Go on the bar and empty desktop, elastic Start and Quick Launch, steady tooltips, dock panel lifetime fixes), finish the Foot cutover in `tam-bud` 0.79.1 and `tam-stem`, and add `tam chop` for bare-Arch rootstock stump cuts. | In Test (2026-12-03) |
+| **0.7.15** | Update `libtam` 0.24.1 and `tam` 0.78.0, retire Hyprland commands, session files, hooks, and service from `tam-stem` (LuaJIT tests), and refresh `tam-twig` 0.4.8, `tam-atom` 0.4.17, `tam-clif` 0.5.1, `tam-ring` 0.3.2, `tam-dump` 0.5.0, `tam-math` 0.1.2, and more. | Done (2026-12-03; Run until 0.7.22) |
+| **0.7.16** | Update `tam-twig`, `tam-atom`, and `tam-pane` (Go on the bar and empty desktop, elastic Start and Quick Launch, steady tooltips, dock panel lifetime fixes), finish the Foot cutover in `tam-bud` 0.79.1 and `tam-stem`, and add `tam chop` for bare-Arch rootstock stump cuts. | Tested (2026-12-03); superseded |
+| **0.7.17** | Prune `efl`, `ffmpeg`, `xdg-terminal-exec` and `gum` from Grow's prerequisites, remove the last Hyprland, Foot, Quickshell and UWSM code from `tam-stem`, and build `tam-keys` Ta-only. | Tested (2026-12-04); superseded |
+| **0.7.18** | Add the native `tam-ring-polkit` authentication agent with secret input in `tam-atom` and D-Bus export in `libtam`. | Superseded by 0.7.19 |
+| **0.7.19** | Add native clipboard history in `tam-twig`, publish `rootstocks.json` and `dependencies.json` for Grow, and port build and test harnesses to LuaJIT. | Tested (2026-12-04); superseded |
+| **0.7.20** | Start `tam-ring-polkit` from the installed path and place component user units under `/usr/lib/systemd/user`. | Tested (2026-12-05); superseded |
+| **0.7.21** | Wayland pointer data drags in `tam-pane` and the native desktop acceptance battery in `tam-stem`. | Blocked before Test; carried into 0.7.22 |
+| **0.7.22** | Port `tam grow` and `tam chop` to LuaJIT and fix the installed data path in `tam-desktop-test`, carrying forward 0.7.21. | Done (2026-12-05, Run baseline) |
+| **0.7.23** | Slow-frame and present diagnostics in `tam-pane` and `tam-last`, native dock widget parity in `tam-twig` 0.4.12, and LuaJIT compositor helpers in `tam-stem` 0.2.7. | Tested (2026-12-06); four M9 defects found |
+| **0.7.24** | Fix the four M9 defects from 0.7.23: night light, the Capture menu screenshot, Style Font and Style Theme/Background. | Packaged (2026-12-07); awaiting Test |
+| **0.7.25** | Switch to plain JetBrains Mono plus the separate Symbols Nerd Font Mono (private plan 69). | Inclusion recorded |
 | **0.7.x** | Close Northern Torch on Arch. Complete native dock parity and installed acceptance (M15), prove hardware and application drag behavior on the final Test candidate (M9), remove retired packages with rollback points (M16), and verify fleet operation before Release (M17). | In progress |
 
 ### Phase PH04: Fresh install and GitLab (1.0.0) — [P02-1.0.0-gitlab-and-source-install.md](plans/P02-1.0.0-gitlab-and-source-install.md)

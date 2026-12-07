@@ -35,4 +35,4 @@ Verification:
 
 This slice does not establish native journal/file timestamps, physical
 continuity or shared latest intent. See the
-[development handoff](../../docs/plans/steady-active-monitor.md#development-handoff).
+[development handoff](https://github.com/greenermoose/tamlinux/blob/00d7492be6fc97129413afa601d88c5d4f8cebff/docs/plans/steady-active-monitor.md#development-handoff).

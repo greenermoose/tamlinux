@@ -39,24 +39,19 @@ use sibling checkouts).
 
 ## Try one component
 
-Use `tam-dev` from a checkout before it is delivered.
-
-```sh
-tam-dev try command:tam-hardware
-tam-dev try app:keybindings
-tam-dev try plugin:fred.keyboard
-tam-dev try shell
-tam-dev try shell --live
-tam-dev status
-tam-dev stop shell
-```
+Install a development build to `~/.local` (`make install
+PREFIX=$HOME/.local`). `~/.local/bin` comes before `/usr/bin` in `PATH`, so
+the development build runs in place of the installed one until you remove
+it. Never install development builds to `/usr` or `/usr/local`.
 
 ## Run the test suite
 
 ```sh
-desktop/check-all
+cd tam-stem
+tests/check-all            # committed tests in a clean checkout
+tests/check-all --proofs   # also start real programs under headless compositors
 ```
 
-Runs every test in `desktop/tests`, `make check` in every command, and
-the headless `check-panels` and `check-theme`. A candidate must pass this
-at its frozen revision before Test.
+`check-all` tests the committed revision, not the working copy, so commit
+before running it. A candidate must pass at its frozen revision before Test.
+Proofs bind Wayland sockets and must run outside an agent sandbox.

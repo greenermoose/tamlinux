@@ -1,0 +1,11 @@
+DELIVERIES
+
+This folder holds one delivery record per candidate:
+tamlinux-<version>.json. A record is the format-1 source-install
+delivery Grow builds: the cultivar version, the rootstock, and the exact
+40-hex revision of every component. arch/cultivar-pinning-and-delivery.md
+explains how a record is made, built and installed.
+
+A recorded delivery is frozen. A change makes a new candidate with the
+next unused version number. Versions that were never packaged (0.7.21)
+have no record.

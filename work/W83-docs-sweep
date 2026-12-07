@@ -1,0 +1,32 @@
+W83 — Docs sweep: prune history, correct current docs
+
+Date: 2026-12-07
+Harness: Claude Code 2.1.337
+Model: claude-opus-5-5
+
+Prompt:
+  "Do a sweep through the docs in tamlinux and tamlinux-private. Fix
+  errors and bring it up to date so other agents can rely on what they
+  find when they read the docs in those repos. Consider how to prune or
+  move things into sub-folders. I like to remove cruft from checkouts and
+  use git for history if we need it."
+
+Summary:
+  Removed the finished and retired-stack plans (P01, P04-P09, P11-P20,
+  P22-P32), the 0.6 version notes and the R1 tam-monitor review. P02,
+  P03, P10, P21 and P33 remain. Every link to a removed file, and the
+  older links into work/history that had never resolved, now points at
+  the file's last commit on GitHub.
+
+  Rewrote arch/cultivar-pinning-and-delivery.md and VERSIONING.md for
+  the current delivery (components.lock, deliveries/, Grow, manifests
+  under /usr/lib/tamlinux/versions) in place of tam-bundle,
+  tamlinux-packages, Nix and Home Manager. arch/development.md drops the
+  retired tam-dev and points at tam-stem's tests/check-all. Brought the
+  README, ROADMAP (0.7.16-0.7.25), UPSTREAM, plans/README-plans and
+  WHATNOW up to date, and added README-notes and README-deliveries.
+
+Verification:
+  tamlinux-private's tools/check-links reports no broken links outside
+  scratch/ (the 564 in scratch/source-install come from a disposable
+  checkout that is not tracked).

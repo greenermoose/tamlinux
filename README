@@ -90,7 +90,7 @@ The components under trial in Northern Torch include:
 - tam-edit, the text editor
   <https://github.com/greenermoose/tam-edit>
 
-See <plans/README-plans> for the current fleet and installation milestones.
+See <plans/README-plans> for the plans behind each phase.
 
 
 PROJECT GOALS
@@ -119,7 +119,7 @@ PROJECT GOALS
 - Terminal-only machines. Three kinds of machine get a terminal-only system
   without Chrome or VS Code: 32-bit machines, very old machines without the
   graphics drivers Wayland needs, and machines with too little memory to
-  compile code or run Chrome and Nix comfortably.
+  compile code or run Chrome comfortably.
 - Terminal first. Most things can be done from a terminal with a keyboard,
   starting with the console on a fresh minimal Void install. Graphical menus
   and bar widgets call the same commands.
@@ -166,8 +166,8 @@ VALUES
 - User experience. Responsive, reliable, accessible tools and a coherent daily
   workflow on each supported hardware profile.
 - Fleet standardization. One desktop on every machine Fred runs.
-- Community publishing. The fred.* plugins and this description are public so
-  others can learn from the work.
+- Community publishing. Tamlinux, its components and this description are
+  public so others can learn from the work.
 
 
 DESKTOP SHELL
@@ -177,24 +177,24 @@ as its native bar, menu, and panels. tam-stem supplies session integration
 and the retained clock, keyboard and monitor helpers used by tam-dock.
 See components.lock for the exact revisions.
 
-Earlier Quickshell plugin releases are preserved in Tamlinux history and
-the frozen greenermoose/*-fred-tamlinux repositories.
-
 
 WHERE THINGS ARE
 
   arch/             architecture and cultivar delivery documents
   bugs/             defect records (B1, B2, ...)
-  deliveries/       committed source-install delivery records
+  deliveries/       one source-install delivery record per 0.7 candidate
   ideas/            ideas from other projects
   keys/             keybinding pointer (tam-idol/keys/keybindings.md)
-  notes/            archived candidate version notes
-  plans/            product development plans (P01, P02, ...)
+  notes/            version notes for each 0.7 candidate, shown on the
+                    desktop
+  plans/            product development plans (P02, P03, ...)
   reviews/          implementation reviews (R1, ...)
-  work/             WHATNOW, W<n> session records, ai-blame-standard.md,
+  work/             WHATNOW, W<n> session records, ai-blame-standard.md
+                    and history/
   AI-BLAME.md       how AI work is recorded here
   CHANGELOG.md      release and candidate version notes
-                    and history/
+  dependencies.json rootstock packages each cultivar needs
+  rootstocks.json   supported rootstocks
   COPYRIGHT         copyright and license notices
   CULTIVAR          current cultivar name (e.g. Northern Torch)
   LICENSE           GNU General Public License, version 3

@@ -1,26 +1,35 @@
 WHATNOW
 
-Updated: 2026-12-07, with W81
+Updated: 2026-12-07, with W83
 
 STATE
 
-  Northern Torch 0.7.24 is packaged and staged at manifest
-  06f5e1248b33a75308d1d1357660020fe9b85901702da2d388530842cc28a32e
-  (product pin 1062e06), advancing tam-pane (6b4c77c), tam-twig (4de281f),
-  and tam-stem (3c34d94) to fix the four physical M9 defects from 0.7.23.
-  0.7.22 remains the latest accepted fleet Run.
+  Northern Torch 0.7.22 is the latest accepted fleet Run. 0.7.24 (product
+  pin 1062e06, manifest
+  06f5e1248b33a75308d1d1357660020fe9b85901702da2d388530842cc28a32e) fixes
+  the four physical M9 defects found in 0.7.23 Test. bosgame has had it
+  installed since 2026-12-07 07:13; no 0.7.24 Test report is recorded yet.
+
+  0.7.25 has one recorded inclusion: the switch to plain JetBrains Mono
+  plus Symbols Nerd Font Mono (W82; private plan 69).
+
+  The docs were swept on 2026-12-07 (W83): finished plans, 0.6 notes and
+  the R1 review are removed from the working tree, and links to them
+  point at their last commit on GitHub.
 
 NEXT
 
-  1. Install and verify 0.7.24 in Test across the fleet and re-verify
-     the four M9 fixes (night light, Capture menu screenshot, Style Font,
-     and Style Theme/Background).
-  2. Follow P33 for Run promotion, retired fleet package cleanup (M16),
+  1. Record the 0.7.24 Test across the fleet and re-verify the four M9
+     fixes (night light, Capture menu screenshot, Style Font, and Style
+     Theme/Background).
+  2. Package 0.7.25 on Fred's word.
+  3. Follow P33 for Run promotion, retired fleet package cleanup (M16),
      and 0.7 Release (M17) on Fred's separate stage words.
 
 WAITING FOR FRED
 
-  Exact Run and Release words remain separate stage decisions.
+  Exact Test, Run and Release words remain separate stage decisions.
+  Each host's font switch (plan 69, F6) waits for Fred's word.
 
 WATCH OUT
 

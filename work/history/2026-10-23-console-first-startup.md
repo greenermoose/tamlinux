@@ -18,7 +18,7 @@ Approval, excerpt:
 
 ## Implementation and boundary
 
-The reviewed [plan](../../docs/plans/console-first-startup.md) preserves the selected
+The reviewed [plan](https://github.com/greenermoose/tamlinux/blob/00d7492be6fc97129413afa601d88c5d4f8cebff/docs/plans/console-first-startup.md) preserves the selected
 minimal root-stock and bootstrap helper. Work begins after choosing Tamlinux
 to boot; it does not redesign firmware or upstream media. Physical proof on
 the first workstation precedes trying the second.
