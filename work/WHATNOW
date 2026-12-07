@@ -1,20 +1,20 @@
 WHATNOW
 
-Updated: 2026-12-05, with W79
+Updated: 2026-12-06, with W80
 
 STATE
 
-  Northern Torch 0.7.22 is the recorded fleet Run; delivery f4896a7
-  records product 5a9aa8a. P33 now includes full native dock parity.
-  Fred reviewed and approved the P33 draft.
+  Northern Torch 0.7.23 is packaged and staged at manifest
+  60a62d555727c189b0d273c728f39678a4eaf05115f6902a5d05457a0c84213f
+  (product pin e296004), advancing tam-pane (0.4.15, fd01dcf), tam-last
+  (0.3.12, 9a0da0e), tam-stem (0.2.7, 0710e68), and tam-twig (0.4.12,
+  b93c2c1). 0.7.22 remains the latest accepted fleet Run.
 
 NEXT
 
-  1. Complete the dock parity matrix and identify the exact legacy
-     contracts and remaining checks for each widget.
-  2. Follow P33 for dock implementation and the final Arch proof,
-     physical acceptance, package cleanup and release preparation.
-  3. Resolve the seven outstanding tam-stem suite failure groups.
+  1. Complete 0.7.23 Test installation and verification on the fleet.
+  2. Follow P33 for the final clean Arch proof, physical acceptance,
+     package cleanup and release preparation.
 
 WAITING FOR FRED
 

@@ -1,0 +1,37 @@
+W80 0.7.23 DELIVERY
+
+Date: 2026-12-06
+AI harness: agy 1.5.25
+AI model: gemini-4-neon-medium
+Commits: e296004
+Continues: W79
+Transcript: Retained privately by the author.
+
+GUIDANCE
+
+  Fred: "Package up and test Tamlinux 0.7.23"
+
+DONE
+
+  - Pinned Tamlinux 0.7.23 at e296004, advancing tam-pane to 0.4.15
+    (fd01dcf), tam-last to 0.3.12 (9a0da0e), tam-stem to 0.2.7
+    (0710e68), and tam-twig to 0.4.12 (b93c2c1), while keeping tam-bud
+    (d5b347e) and tam-alot (b04575c) at their 0.7.22 pins.
+  - Built all 19 build targets cleanly with LuaJIT Grow into staged
+    manifest
+    60a62d555727c189b0d273c728f39678a4eaf05115f6902a5d05457a0c84213f
+    (3709 cultivar files, 56 integration files).
+  - Verified build/runtime prerequisites and destination ownership checks
+    passed for the staged manifest, including version-notes.txt.
+  - Recorded deliveries/tamlinux-0.7.23.json and
+    notes/tamlinux-0.7.23.txt.
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  Tamlinux 0.7.23 is packaged and staged for Test. Live installation
+  and acceptance remain subject to host rollback capture and Fred's
+  per-step privileged approvals.

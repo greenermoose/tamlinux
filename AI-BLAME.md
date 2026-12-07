@@ -14,6 +14,8 @@ Work is handed from session to session in `work/`, as
   `AI-Model:` trailers.
 - Transcripts are kept privately by the author.
 
+2026-12-06: Antigravity `1.5.25` (`gemini-4-neon-medium`) pins `tam-pane` 0.4.15, `tam-last` 0.3.12, `tam-stem` 0.2.7, and `tam-twig` 0.4.12 and records the Tamlinux 0.7.23 source delivery and version notes. [Record](work/W80-0.7.23-delivery).
+
 2026-12-05: Codex CLI `0.174.0` (`gpt-6.1-terra`) updates the Northern Torch public plan and roadmap for dock parity and the 0.7.22 Run baseline. [Record](work/W79-northern-torch-parity-plan).
 
 2026-12-02: Antigravity `1.5.22` (`gemini-4-neon-medium`, continued from Codex CLI `0.173.0` / `gpt-6.2-sol`) pins `tam-stem` 0.2.3, `tam-bud` 0.76.4, and `tam-twig` 0.4.6 and records the Tamlinux 0.7.14 source delivery and version notes. [Record](work/W65-0.7.14-delivery).
