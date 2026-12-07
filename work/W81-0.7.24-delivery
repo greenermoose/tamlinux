@@ -1,0 +1,27 @@
+W81 — Tamlinux 0.7.24 source delivery
+
+Date: 2026-12-07
+Harness: Antigravity (agy)
+Model: gemini-4-neon-medium
+
+Prompt:
+  "Package up and test Tamlinux 0.7.24"
+
+Summary:
+  Froze Tamlinux 0.7.24 Northern Torch (cultivar pin 1062e06) advancing three
+  components from 0.7.23 to fix the four physical M9 defects:
+  - tam-pane 6b4c77c: apply night light 1D LUTs directly on output state sized
+    to wlr_output_get_gamma_size() for GLES2/DRM with headless fallback.
+  - tam-twig 4de281f: close menu before deferred action launch (150ms timer)
+    and add native themes and backgrounds menu providers.
+  - tam-stem 3c34d94: strip stale monospace <match> rules in fonts.conf during
+    font_set, restore style.theme and style.background in menu/default.jsonc,
+    and update test_theme_ownership.lua.
+
+Verification:
+  - tam-pane 6b4c77c: make test check-output-client passed.
+  - tam-twig 4de281f: make test passed.
+  - tam-stem 3c34d94: 253/253 units passed (252/253 + 48/48 test_theme_ownership).
+  - LuaJIT Grow build & preflight on bosgame: all 19 build targets built into
+    staged manifest 06f5e1248b33a75308d1d1357660020fe9b85901702da2d388530842cc28a32e;
+    delivery SHA-256 1101f6d68def36d777b4878aab8e6a544ea0cf7a042620f801eb1b2c8b0c1965.

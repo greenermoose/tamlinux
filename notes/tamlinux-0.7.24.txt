@@ -1,0 +1,11 @@
+Tamlinux 0.7.24 version notes
+
+- Update `tam-pane` (`6b4c77c`) to apply night light 1D LUTs directly on
+  output state sized to `wlr_output_get_gamma_size()` for GLES2/DRM,
+  with full-output damage invalidation and clean headless fallback.
+- Update `tam-twig` (`4de281f`) to close the menu before deferred action
+  launch (fixing Capture menu screenshot/picker races) and add native
+  `themes` and `backgrounds` menu providers.
+- Update `tam-stem` (`3c34d94`) to strip stale `monospace` `<match>`
+  rules from `~/.config/fontconfig/fonts.conf` in `tam-font-set` and
+  restore `style.theme` and `style.background` in `menu/default.jsonc`.
