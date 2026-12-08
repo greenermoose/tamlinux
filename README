@@ -23,8 +23,8 @@ Note: This repository is an explainer, not an installer.
 
   Role
   Cultivar version pinning and delivery records only (zero executable
-  code). Workstation commands and desktop stem live in tam-stem; scion
-  growth and installation live in tam-bud.
+  code). Workstation commands live in tam-stem, the graphical session in
+  tam-twig (D303); scion growth and installation live in tam-bud.
 
   Standard
   Follows the tam-idol 1.5.1 standard.
@@ -173,8 +173,10 @@ VALUES
 DESKTOP SHELL
 
 Northern Torch develops tam-pane as its Wayland compositor and tam-dock
-as its native bar, menu, and panels. tam-stem supplies session integration
-and the retained clock, keyboard and monitor helpers used by tam-dock.
+as its native bar, menu, and panels. tam-twig supplies tam-dock and the
+whole graphical session around it: the session launcher and user units,
+menus, the capture portal, and the clock, keyboard and monitor helpers
+(D303). tam-stem supplies the workstation commands and the console entry.
 See components.lock for the exact revisions.
 
 

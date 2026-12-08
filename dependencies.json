@@ -77,9 +77,7 @@
             ],
             "tam-twig": [
               "json-c",
-              "glib2"
-            ],
-            "tam-stem": [
+              "glib2",
               "libpipewire",
               "libpng",
               "grim",

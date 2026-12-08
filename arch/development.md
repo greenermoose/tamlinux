@@ -5,9 +5,11 @@
 Tamlinux is assembled from separate component repositories. There is no
 single top-level `make` in this repository.
 
-- `tam-stem/` builds the workstation commands, desktop stem, themes,
-  assets, menus, and user units.
-- `tam-twig/` builds the dock (`tam-dock`) against `libtam` and `tam-atom`.
+- `tam-stem/` builds the workstation commands, themes, assets, user
+  defaults and the console entry.
+- `tam-twig/` builds the graphical session (D303): `tam-dock` against
+  `libtam` and `tam-atom`, the session launcher, menus, capture portal,
+  session user units and session commands.
 
 Build `libtam` and `tam-atom` first when developing locally.
 
