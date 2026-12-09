@@ -1,0 +1,41 @@
+W84 NORTHERN TORCH DOCUMENTATION
+
+Date: 2026-12-09
+AI harness: GitHub Copilot CLI 1.0.123
+AI model: Auto mode; concrete model not exposed
+Commits: none
+Transcript: Retained privately by the author.
+
+GUIDANCE
+
+  (excerpt)
+  Fred: "What is left to do before we can release Northern Torch and
+  finish up the last of the 0.7.x series? Review everything in both repos
+  for accuracy and timeliness. Prune what is no longer useful. Correct
+  errors. Add documentation where it will help AI agents move the
+  Tamlinux project forward. We should be close to releasing Northern
+  Torch. We will want to run the last versio of the 0.7.x series on
+  [redacted: personal details] so we can get some field reports of it in
+  daily use. Then we want to start on Bear Swamp, our 0.8.x series for
+  Tamlinux. I have three old Mac laptops that I want to try installing
+  Bear Swamp on."
+
+DONE
+
+  - Corrected public product status and future milestone ordering.
+  - Added the Bear Swamp Mac laptop assessment to the roadmap.
+  - Updated GitLab and rootstock plans to match the current phase order;
+    checked links and references in the changed product documentation.
+  - The exhaustive all-file audit is not complete; no release stage was
+    moved and no hardware was changed.
+
+FAILED
+
+  - Read-only full-repository audit agents could not start because their
+    requested model was unsupported.
+
+HANDOFF
+
+  - Continue auditing every tracked file; reconcile the 0.7.24 evidence
+    and prune only after checking current references and retained evidence.
+  - Keep all Test, Run, Release, and privileged actions gated on Fred.

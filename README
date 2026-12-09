@@ -30,7 +30,8 @@ Note: This repository is an explainer, not an installer.
   Follows the tam-idol 1.5.1 standard.
 
   Status
-  Northern Torch 0.7.x is being used daily.
+  Latest release: 0.6.42 KBN WB. Northern Torch 0.7.22 is the fleet Run
+  baseline; 0.7.24 is in Test. The 0.7.x release gates remain open.
 
 
 WHAT TAMLINUX IS
@@ -48,11 +49,11 @@ Tam can mean tamarack, total addressable market, the absolute max, or teaching
 and making. Like the tamarack's needles, Tamlinux sheds old packages to make
 room for new so the project can continually improve.
 
-The Northern Torch cultivar of Tamlinux installs on Arch Linux; a future goal
-is a scion grafted onto a minimal Void base operating system, with antiX Core
-as the fallback if Void has a showstopper. The aim is a sustainable,
-feature-complete workstation environment that runs well on a wide variety of
-older hardware.
+Northern Torch 0.7 targets Arch Linux. Bear Swamp 0.8 will prove installation
+breadth on a variety of computers, including Mac laptops. The roadmap then
+sequences session locking and voice, additional rootstocks, GitLab migration,
+and distribution; see <ROADMAP.md> for the current order. Void is a later
+rootstock pilot, not the current base.
 
 Simplifying and minimizing resource use not merely accommodates older
 computers: it is a virtue. Removing bloat, resident daemons, and polling loops
@@ -78,6 +79,8 @@ The <ROADMAP.md> lists project phases:
 1. PH01: Standalone Arch workstation (Blue Sparkler).
 2. PH02: Dependable Arch/Hyprland baseline and locked source installs.
 3. PH03: Hyprland retirement (Northern Torch).
+4. PH04–PH06: Bear Swamp install breadth, Newport Beauty, and Nash Pendula.
+5. PH07–PH08: public distribution and other-rootstock proofs.
 
 The components under trial in Northern Torch include:
 
@@ -100,19 +103,20 @@ PROJECT GOALS
   testing. Circa-2006 machines are useful validation examples. Select a
   graphical or terminal profile by capability rather than excluding a machine
   by age alone.
-- Void Linux first; antiX Core fallback. Try Void as the base distribution. If
-  it has a showstopper, try antiX Core. Btrfs is the preferred pilot
-  filesystem.
+- Arch Linux first. Northern Torch and Bear Swamp target Arch. Later roadmap
+  milestones assess other rootstocks, including a Void/runit pilot; Btrfs is
+  the preferred pilot filesystem.
 - tam-pane plus seatd. Provide a keyboard-driven tiling Wayland desktop
   inspired by the UI Omarchy provides, in Tamlinux's own compositor. Test its
   rendering paths on representative older graphics hardware.
-- runit for init and service supervision. The target workstation uses runit
-  for PID 1 and native services, without systemd.
+- Rootstock-specific service management. Northern Torch and Bear Swamp use
+  Arch's systemd session; the later Void pilot evaluates runit and native
+  services without systemd.
 - One workstation package, two deliveries. On existing distributions, a
   locked Make-based source installation with native dependencies. On Void,
   pilot native xbps-src packages built from the same sources.
-- Tracked packages and complete recovery. Btrfs checkpoints of the system and
-  package database, paired with the boot artifacts, on the Void base.
+- Tracked packages and complete recovery. Evaluate Btrfs checkpoints of the
+  system and package database, paired with boot artifacts, in the Void pilot.
 - musl versus glibc. Compare full workloads and compatibility requirements;
   lower disk/memory use and better security are hypotheses to test.
 - Chrome and VS Code run. Both ship only 64-bit x86 (and ARM) Linux builds.
@@ -121,7 +125,7 @@ PROJECT GOALS
   graphics drivers Wayland needs, and machines with too little memory to
   compile code or run Chrome comfortably.
 - Terminal first. Most things can be done from a terminal with a keyboard,
-  starting with the console on a fresh minimal Void install. Graphical menus
+  starting with the console on a fresh supported rootstock. Graphical menus
   and bar widgets call the same commands.
 
 

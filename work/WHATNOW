@@ -1,36 +1,37 @@
 WHATNOW
 
-Updated: 2026-12-07, with W83
+Updated: 2026-12-09, with W84
 
 STATE
 
-  Northern Torch 0.7.22 is the latest accepted fleet Run. 0.7.24 (product
-  pin 1062e06, manifest
-  06f5e1248b33a75308d1d1357660020fe9b85901702da2d388530842cc28a32e) fixes
-  the four physical M9 defects found in 0.7.23 Test. It is in Test:
-  bosgame has had it installed since 2026-12-07 07:13. No 0.7.24 Test
-  report is written yet.
+  Latest Release is 0.6.42 KBN WB. Northern Torch 0.7.22 remains the
+  fleet Run baseline. 0.7.24 (product 1062e06, assembly 49a0647) is in
+  Test and fixes the four M9 defects found in 0.7.23. It is recorded as
+  installed on one fleet host; no 0.7.24 Test report is written yet.
 
-  0.7.25 has one recorded inclusion: the switch to plain JetBrains Mono
-  plus Symbols Nerd Font Mono (W82; private plan 69).
+  0.7.25 has one recorded inclusion: plain JetBrains Mono plus Symbols
+  Nerd Font Mono (W82). It is not yet packaged.
 
-  The docs were swept on 2026-12-07 (W83): finished plans, 0.6 notes and
-  the R1 review are removed from the working tree, and links to them
-  point at their last commit on GitHub.
+  The product README and roadmap now match the current cultivar sequence.
+  The 0.7.24 Test record and all-file audit remain outstanding.
 
 NEXT
 
-  1. Write the 0.7.24 Test record across the fleet and re-verify the four M9
-     fixes (night light, Capture menu screenshot, Style Font, and Style
-     Theme/Background).
-  2. Package 0.7.25 on Fred's word.
-  3. Follow P33 for Run promotion, retired fleet package cleanup (M16),
-     and 0.7 Release (M17) on Fred's separate stage words.
+  1. Verify and record exact 0.7.24 Test evidence, including the four M9
+     fixes and physical workflows on the workstation and a laptop.
+  2. Package the recorded 0.7.25 inclusion only on Fred's word. Test the
+     exact final candidate across all three fleet hosts and gather daily-use
+     reports before Run and Release decisions.
+  3. Complete Northern Torch's remaining dock, package-cleanup, fleet, and
+     Release gates in P33. Test, Run, and Release each need Fred's word.
+  4. After 0.7 Release, begin Bear Swamp by assessing the three Mac laptops;
+     do not choose install targets until their hardware is inventoried.
 
 WAITING FOR FRED
 
-  Exact Test, Run and Release words remain separate stage decisions.
-  Each host's font switch (plan 69, F6) waits for Fred's word.
+  Exact Package, Test, Run, and Release/Ship words remain separate stage
+  decisions. Host package removals and any disk or firmware actions need
+  separate approvals and rollback points.
 
 WATCH OUT
 

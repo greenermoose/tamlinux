@@ -39,8 +39,11 @@ KEEPING PLANS CURRENT
 IN THIS REPOSITORY
 
   PH03  0.7.x         P33-northern-torch.md
-  PH04  1.0.0         P02-1.0.0-gitlab-and-source-install.md
-  PH05  1.1–1.3       P03-base-operating-system.md
+  PH04  0.8           ROADMAP.md (install breadth)
+  PH05  0.9           ROADMAP.md (locking and voice)
+  PH06  0.10          P02-0.10-gitlab-cutover.md
+  PH07  1.0.0         ROADMAP.md (distribution)
+  PH08  1.1–1.3       P03-base-operating-system.md
 
   Supporting plans:
 

@@ -1,8 +1,8 @@
 # P03 · Target base operating system
 
-- **Phase:** PH05
+- **Phase:** PH08
 - **Versions:** 1.1–1.3
-- **Status:** Planned, after the 1.0 source-install proof.
+- **Status:** Planned, after the 1.0.0 distribution phase.
 
 **Project scope (2026-10-06):** Tamlinux is an independent, continuing Linux
 workstation environment aimed at the best possible user experience on any
@@ -16,30 +16,30 @@ not a universal age cutoff.
 
 ## Target and fallback
 
-We will try **Void Linux** as the base distribution, using **runit** for init
-and service supervision and **Btrfs** as the preferred pilot filesystem.
-If Void presents a showstopper, we will try **antiX Linux Core with runit**.
-The Arch workstation remains the working development system. Build on
-the [Postus fresh-install path](P02-1.0.0-gitlab-and-source-install.md).
-The second systemd distribution comes first, followed by the Void pilot
-on secondary hardware. Hardware selection can begin earlier.
+The Arch workstation remains the working development system. Nash Pendula
+(0.10) separately proves Alpine and Void rootstock installs. This phase then
+tests a second systemd rootstock before the native **Void Linux** pilot, which
+uses **runit** for init and service supervision and **Btrfs** as the preferred
+filesystem. If Void presents a showstopper, **antiX Linux Core with runit**
+remains the later fallback. Build on the
+[Postus fresh-install path](P02-0.10-gitlab-cutover.md).
 
 ## Milestones
 
-1. **1.1 · Bear Swamp.** Install and run the source-delivered workstation
+1. **1.1 · Postus.** Install and run the source-delivered workstation
    on a second systemd distribution. Verify native dependency ownership,
    the console and graphical profiles, and upgrade and rollback.
-2. **1.2 · Craftsbury Flats.** Pilot Void with runit, seatd, Btrfs, and
+2. **1.2 · Deborah Waxman.** Pilot Void with runit, seatd, Btrfs, and
    native `xbps-src` packages. Compare glibc and musl, prove update and
    recovery, and return to plain Void with user documents intact.
-3. **1.3 · Girard Dwarf.** Repeat live-media base installation and prove
+3. **1.3 · Stubby.** Repeat live-media base installation and prove
    one-command Tamlinux activation. Validate a terminal-only profile on
-   constrained hardware, including the planned older and 32-bit targets.
+   constrained hardware, including older and 32-bit targets.
 
 
-## Why try Void first
+## Why pilot Void
 
-Void is the first implementation target, not a demonstrated hardware winner.
+Void is the native runit pilot at 1.2, not a demonstrated hardware winner.
 A showstopper means an essential hardware, application, installation, update,
 or recovery requirement cannot be met at acceptable maintenance cost. Investigate
 configuration and supported kernel/firmware choices before attributing a failure
@@ -79,7 +79,7 @@ agents do not post in Void spaces. Count the ongoing maintenance of these
 templates in the packaging evaluation.
 
 tam-pane, Tamlinux's own compositor, is the selected compositor (D263), with
-seatd and an independent Quickshell host. On Void, the workstation package is
+seatd. On Void, the workstation package is
 built as native `xbps-src` packages; on existing distributions, the same
 sources use the locked Make-based installation with native dependencies. No base migration is implied for the current
 workstation, which stays on Arch.

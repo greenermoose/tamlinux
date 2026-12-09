@@ -3,7 +3,7 @@
 **Status.** PH02 proved locked source delivery on Arch, including
 fresh-file and bare-rootstock installation, preserving upgrades, and a
 source rollback round-trip. See [PH02's plan](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P01-kbn-wb-baseline.md)
-for baseline closeout. [PH04](P02-1.0.0-gitlab-and-source-install.md)
+for baseline closeout. [PH06](P02-0.10-gitlab-cutover.md)
 covers the later move to GitLab and bootstrap from fresh GitLab clones.
 
 **Development checkpoint before fleet rollout.** The locked-source build staged 3,280 files in a test

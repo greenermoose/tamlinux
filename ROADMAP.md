@@ -4,7 +4,8 @@
 repository, developed in public on branch `dev`.
 
 - **Current version:** Run baseline `0.7.22` · latest release `0.6.42`
-- **Progress:** 2 of 5 phases done. KBN WB (`0.6.42`) is released and Northern Torch is in progress.
+- **Progress:** KBN WB (`0.6.42`) is released. Northern Torch is in closeout;
+  Bear Swamp install breadth is next.
 - **Versioning:** Cultivars name minor workstation releases. Phase IDs
   follow milestone order and plan IDs are independent. See [VERSIONING.md](VERSIONING.md).
 
@@ -14,9 +15,12 @@ repository, developed in public on branch `dev`.
 | --- | --- | --- | --- | --- |
 | **PH01** | 0.4.8–0.5.12 | Standalone Tamlinux and the Blue Sparkler input and appearance baseline | [P32-early-releases.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P32-early-releases.md) | Done (2026-11-01) |
 | **PH02** | 0.6.42 | KBN WB dependable Arch/Hyprland baseline and locked source installs across the fleet | [P01-kbn-wb-baseline.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P01-kbn-wb-baseline.md) | Done (2026-11-27) |
-| **PH03** | 0.7.x | Northern Torch adoption of `tam-pane` and the C17 app suite, followed by Hyprland removal | [P33-northern-torch.md](plans/P33-northern-torch.md) | In progress |
-| **PH04** | 1.0.0 | Craftsbury Flats fresh-install proof and the move from GitHub to GitLab | [P02-1.0.0-gitlab-and-source-install.md](plans/P02-1.0.0-gitlab-and-source-install.md) | Planned |
-| **PH05** | 1.1–1.3 | Support another systemd distribution, pilot Void/runit, and prove a repeatable minimal base | [P03-base-operating-system.md](plans/P03-base-operating-system.md) | Planned |
+| **PH03** | 0.7.x | Northern Torch: native desktop, Arch dependency closure, fleet acceptance and Release | [P33-northern-torch.md](plans/P33-northern-torch.md) | In closeout; 0.7.22 Run baseline, 0.7.24 Test |
+| **PH04** | 0.8 | Bear Swamp: prove Arch install breadth, including Mac laptops | [0.8 Install breadth](#08--install-breadth) | Planned |
+| **PH05** | 0.9 | Newport Beauty: session locking and voice | [0.9 Session locking and voice](#09--session-locking-and-voice) | Planned |
+| **PH06** | 0.10 | Nash Pendula: GitLab migration and Alpine/Void rootstock proofs | [0.10 Migration and rootstocks](#010--migration-and-rootstocks) | Planned |
+| **PH07** | 1.0.0 | Craftsbury Flats: bug squash and public distribution | [1.0 Distribution](#10--distribution) | Planned |
+| **PH08** | 1.1–1.3 | Additional systemd distribution, Void/runit, and minimal-base proofs | [P03-base-operating-system.md](plans/P03-base-operating-system.md) | Planned |
 
 ## Phases and milestones
 
@@ -62,18 +66,43 @@ repository, developed in public on branch `dev`.
 | **0.7.21** | Wayland pointer data drags in `tam-pane` and the native desktop acceptance battery in `tam-stem`. | Blocked before Test; carried into 0.7.22 |
 | **0.7.22** | Port `tam grow` and `tam chop` to LuaJIT and fix the installed data path in `tam-desktop-test`, carrying forward 0.7.21. | Done (2026-12-05, Run baseline) |
 | **0.7.23** | Slow-frame and present diagnostics in `tam-pane` and `tam-last`, native dock widget parity in `tam-twig` 0.4.12, and LuaJIT compositor helpers in `tam-stem` 0.2.7. | Tested (2026-12-06); four M9 defects found |
-| **0.7.24** | Fix the four M9 defects from 0.7.23: night light, the Capture menu screenshot, Style Font and Style Theme/Background. | In Test (2026-12-07) |
-| **0.7.25** | Switch to plain JetBrains Mono plus the separate Symbols Nerd Font Mono (private plan 69). | Inclusion recorded |
-| **0.7.x** | Close Northern Torch on Arch. Complete native dock parity and installed acceptance (M15), prove hardware and application drag behavior on the final Test candidate (M9), remove retired packages with rollback points (M16), and verify fleet operation before Release (M17). | In progress |
+| **0.7.24** | Fix the four M9 defects from 0.7.23: night light, the Capture menu screenshot, Style Font and Style Theme/Background. | In Test; confirm exact host evidence |
+| **0.7.25** | Switch to plain JetBrains Mono plus the separate Symbols Nerd Font Mono (recorded inclusion). | Not yet packaged |
+| **0.7.x** | Close Northern Torch on Arch. Complete native dock parity and installed acceptance (M15), prove hardware and application drag behavior on the final Test candidate (M9), remove retired packages with rollback points (M16), and verify fleet operation before Release (M17). | In progress; K70–K74 remain open |
 
-### Phase PH04: Fresh install and GitLab (1.0.0) — [P02-1.0.0-gitlab-and-source-install.md](plans/P02-1.0.0-gitlab-and-source-install.md)
+<a id="08--install-breadth"></a>
+
+### Phase PH04: Bear Swamp install breadth (0.8)
+
+Prove clean, bare-rootstock, and in-place Arch installs across a Fred-approved
+variety of computers, including the three older Mac laptops he wants to assess.
+Inventory each Mac's model and architecture before selecting install targets.
+The installed system, not a boot-only demonstration, must pass the stated
+acceptance checks.
+
+<a id="09--session-locking-and-voice"></a>
+
+### Phase PH05: Newport Beauty session locking and voice (0.9)
+
+Prove `tam-hide` session locking and fleet voice transcription on the Arch
+installs accepted in Bear Swamp.
+
+<a id="010--migration-and-rootstocks"></a>
+
+### Phase PH06: Nash Pendula migration and rootstocks (0.10)
+
+Move the repositories from GitHub to GitLab and prove Alpine and Void
+rootstock installs.
+
+<a id="10--distribution"></a>
+
+### Phase PH07: Craftsbury Flats distribution (1.0.0)
 
 | Version | Milestone | Status |
 | --- | --- | --- |
-| **1.0.0** | Review each repository and recreate it on GitLab one for one, with a fresh history and `dev`, `test` and `main` branches. Measure clone size and checkout time. | Planned |
-| **1.0.0** | Prove fresh Arch bootstrap with `tam-bud` and Make in graphical and console-only profiles. Publish the repository map and tested install instructions at cutover. | Planned |
+| **1.0.0** | Squash bugs and polish rough edges reported by beta testers; distribute Tamlinux through AUR and the project website. | Planned |
 
-### Phase PH05: Other distributions and minimal base (1.1–1.3) — [P03-base-operating-system.md](plans/P03-base-operating-system.md)
+### Phase PH08: Other distributions and minimal base (1.1–1.3) — [P03-base-operating-system.md](plans/P03-base-operating-system.md)
 
 | Version | Milestone | Status |
 | --- | --- | --- |

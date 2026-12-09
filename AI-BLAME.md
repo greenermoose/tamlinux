@@ -14,6 +14,11 @@ Work is handed from session to session in `work/`, as
   `AI-Model:` trailers.
 - Transcripts are kept privately by the author.
 
+2026-12-09: GitHub Copilot CLI `1.0.123` (Auto mode; concrete model not
+exposed) reconciles the public product README and roadmap with Northern
+Torch closeout and the Bear Swamp install-breadth milestone. The full
+tracked-file audit remains incomplete. [Record](work/W84-northern-torch-docs-audit).
+
 2026-12-07: Claude Code `2.1.337` (`claude-opus-5-5`) sweeps the docs: removes finished plans, 0.6 notes and the R1 review, points their links at GitHub permalinks, and rewrites the delivery, versioning and development docs for the current Grow delivery. [Record](work/W83-docs-sweep).
 
 2026-12-07: Claude Code `2.1.337` (`claude-opus-5-5`) declares plain JetBrains Mono and Symbols Nerd Font Mono in `dependencies.json`. [Record](work/W82-plain-font-and-symbols).
