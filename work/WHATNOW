@@ -1,6 +1,6 @@
 WHATNOW
 
-Updated: 2026-12-09, with W84
+Updated: 2026-12-09, with W82
 
 STATE
 
@@ -9,8 +9,10 @@ STATE
   Test and fixes the four M9 defects found in 0.7.23. It is recorded as
   installed on one fleet host; no 0.7.24 Test report is written yet.
 
-  0.7.25 has one recorded inclusion: plain JetBrains Mono plus Symbols
-  Nerd Font Mono (W82). It is not yet packaged.
+  0.7.25 is packaged (W82): product pin 2b4e138, staged at manifest
+  dd6f15e1153a25f13c0b855632632fb5205a2165086b7415149673e4ee85a94c,
+  advancing every changed component, including tam-pane 0.7.59 on its
+  own KMS backend and the Plan 69 fonts. Test starts on bosgame.
 
   The product README and roadmap now match the current cultivar sequence.
   The 0.7.24 Test record and all-file audit remain outstanding.
@@ -19,9 +21,10 @@ NEXT
 
   1. Verify and record exact 0.7.24 Test evidence, including the four M9
      fixes and physical workflows on the workstation and a laptop.
-  2. Package the recorded 0.7.25 inclusion only on Fred's word. Test the
-     exact final candidate across all three fleet hosts and gather daily-use
-     reports before Run and Release decisions.
+  2. Install 0.7.25 in Test on bosgame (snapshot, pkexec install of
+     ttf-jetbrains-mono and ttf-nerd-fonts-symbols-mono, console apply),
+     then the other fleet hosts; gather daily-use reports before Run and
+     Release decisions.
   3. Complete Northern Torch's remaining dock, package-cleanup, fleet, and
      Release gates in P33. Test, Run, and Release each need Fred's word.
   4. After 0.7 Release, begin Bear Swamp by assessing the three Mac laptops;

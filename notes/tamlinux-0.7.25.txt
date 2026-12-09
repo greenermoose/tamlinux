@@ -1,0 +1,31 @@
+Tamlinux 0.7.25 version notes
+
+Changes since Tamlinux 0.7.24.
+
+- tam-pane 0.7.59: the compositor now drives the display itself through
+  its own KMS, EGL and GLES2 backend on libtam, with a hardware cursor
+  plane, direct scanout for fullscreen windows, occlusion culling and
+  coalesced damage. The wlroots renderer fallback is retired; the nested
+  test backend runs on libtam-wire.
+- libtam 0.29.0: adds the compositor libraries tam-pane needs (KMS with
+  atomic apply, keymap, session, and Wayland wire tables).
+- Fonts: terminals and the desktop use plain JetBrains Mono, with icons
+  from Symbols Nerd Font Mono, instead of the full JetBrains Mono Nerd
+  Font (tam-atom 0.5.0, tam-last 0.3.13, tam-stem 0.3.1). Installs need
+  the Arch packages ttf-jetbrains-mono and ttf-nerd-fonts-symbols-mono.
+- Session: the graphical session now comes from tam-twig instead of
+  tam-stem (D303), and tam-desktop starts tam-pane-session from PATH
+  first. tam-twig 0.4.15 runs tam-pane msg with the session's own
+  compositor and says plainly when tam-dock cannot serve a request.
+- tam-stem 0.3.1: the remaining desktop helpers, the theme engine,
+  browser hosts, skills and proof workers run on LuaJIT; Python is no
+  longer needed for them. A removed zram device is recreated on resume.
+- tam 0.80.2: Grow installs the graphical session from tam-twig, runs
+  only on LuaJIT (all Python removed), declares the new font packages,
+  and installs libtam's compositor libraries.
+- tam knowledge 0.160.1: the Volume 0 and Volume 1 corpus reviews, new
+  glossary pages for AI coding harnesses and compiler terms (GLES2,
+  GIMPLE, RTL, UB, LTO, PGO), and the tam-pane compositor pages updated.
+- tam-ring 0.4.0: OAuth sign-in stores and renews access tokens, with
+  new access and renew commands.
+- tam-clif 0.5.2: an attachment picker and safer outbound mail.

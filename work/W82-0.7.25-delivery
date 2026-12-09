@@ -1,0 +1,53 @@
+W82 — Tamlinux 0.7.25 source delivery
+
+Date: 2026-12-09
+Harness: Antigravity (agy) 1.5.27, then Claude Code 2.1.340
+Model: gemini-4-neon-medium, then claude-opus-5-5
+
+Prompt:
+  "Look through all the Tamlinux repos for new versions and include them
+  in Tamlinux 0.7.25. Then package up and test Tamlinux 0.7.25. We'll
+  test it on bosgame first."
+
+  Fred on agy's plan: "1 advance tam-dump / 2 run pacman via pkexec
+  after the snapshot"
+
+  To Claude after agy ran out of tokens: "agy ran out of tokens in the
+  middle of packaging up and testing Tamlinux 0.7.25. Review its session
+  logs, take over its work claims, and complete this task. Ask if you
+  have any questions."
+
+Summary:
+  Froze Tamlinux 0.7.25 Northern Torch at product pin 2b4e138, advancing
+  every component that changed since 0.7.24: libtam 0.29.0, tam-alot
+  0.160.0, tam-atom 0.5.0, tam 0.80.2 (corpus 0.160.1), tam-clif 0.5.2,
+  tam-dump (cec098a), tam-last 0.3.13, tam-pane 0.7.59, tam-ring 0.4.0,
+  tam-stem 0.3.1 and tam-twig 0.4.15. tam-glot and tam-idol are not part
+  of the cultivar.
+
+Fixes made while packaging (before freezing):
+  - libtam ca06c47: man3 headers named 0.28.0 (check-man failed).
+  - tam-twig 1a359ea: three test fixtures predated tam-stem's LuaJIT
+    ports (missing tam_stem modules, luajit absent from closed PATHs,
+    dns_recovery.py renamed .lua). Tests only.
+  - tam-bud 2a8fed3, b3a61ec, c5f188f: Grow pinned the old tam-alot,
+    left LuaJIT share paths unmapped, and did not install libtam's
+    compositor libraries. Claude bumped tam to 0.80.2 (2058250) because
+    those commits had no version bump.
+
+Verification:
+  - Pre-freeze suites passed: libtam, tam-atom, tam-bud, tam-clif,
+    tam-last, tam-pane, tam-ring, tam-stem (199/199; test_user_defaults
+    needs setsid -w under agy's runner), tam-twig (check-session with
+    TAM_PANE_SOCKET unset).
+  - tam-bud 2058250: make test-grow, make test-command and check-repo
+    passed.
+  - LuaJIT Grow build: all 19 targets staged at manifest
+    dd6f15e1153a25f13c0b855632632fb5205a2165086b7415149673e4ee85a94c;
+    delivery SHA-256
+    2ba2bbe8ba2d1cfbbd18a67938fc039b84f2aacf4499808cc597ca0ed88ab29b.
+
+Next:
+  Prepare and plan Test on bosgame; snapshot, install the two font
+  packages with pkexec, and apply from a text console, each with Fred's
+  approval.

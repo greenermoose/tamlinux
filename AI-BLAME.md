@@ -23,6 +23,8 @@ tracked-file audit remains incomplete. [Record](work/W84-northern-torch-docs-aud
 
 2026-12-07: Claude Code `2.1.337` (`claude-opus-5-5`) declares plain JetBrains Mono and Symbols Nerd Font Mono in `dependencies.json`. [Record](work/W82-plain-font-and-symbols).
 
+2026-12-09: Antigravity `1.5.27` (`gemini-4-neon-medium`) records the Tamlinux 0.7.25 inclusions, fixes stale test fixtures and three Grow gaps, and pins 0.7.25; Claude Code `2.1.340` (`claude-opus-5-5`) bumps tam to 0.80.2 and records the 0.7.25 source delivery and version notes. [Record](work/W82-0.7.25-delivery).
+
 2026-12-07: Antigravity (`gemini-4-neon-medium`) pins `tam-pane` `6b4c77c`, `tam-twig` `4de281f`, and `tam-stem` `3c34d94` and records the Tamlinux 0.7.24 source delivery and version notes. [Record](work/W81-0.7.24-delivery).
 
 2026-12-06: Antigravity `1.5.25` (`gemini-4-neon-medium`) pins `tam-pane` 0.4.15, `tam-last` 0.3.12, `tam-stem` 0.2.7, and `tam-twig` 0.4.12 and records the Tamlinux 0.7.23 source delivery and version notes. [Record](work/W80-0.7.23-delivery).
