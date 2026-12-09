@@ -6,6 +6,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.7.25]
+
+- Update `libtam` (`0.29.0`, `ca06c47`) with compositor-mode KMS, atomic apply, `libtam-keymap.a`, `libtam-session.a`, `libtam-wire.a` (with Wayland XML scanner and xdg-shell/viewporter/fractional-scale wire tables), zero-alloc KMS property grouping, and synced man3 headers.
+- Update `tam-pane` (`0.7.59`, `2a33fa5`) with the P6 native KMS/DRM/EGL/GLES2/`libtam-wire` backend, nested backend on `libtam-wire`, lazy scene occlusion culling, damage coalescing, zero-alloc KMS pageflip, HW cursor plane, and fullscreen direct scanout.
+- Update `tam-atom` (`0.5.0`, `2bd913d`), `tam-last` (`0.3.13`, `b9f6404`), `tam-stem` (`0.3.1`, `825cdfa`), `tam-bud` (`0.80.1 (0.160.1)`, `d1b5215`), and `tamlinux` (`dependencies.json`) for Plan 69 plain JetBrains Mono + Symbols Nerd Font Mono fonts.
+- Move the graphical session from `tam-stem` (`0.3.1`, `825cdfa`) to `tam-twig` (`0.4.15`, `1a359ea`) (D303), port remaining `tam-stem` commands, theme engine, session helpers, browser hosts, skills, and proof workers to LuaJIT, and update `tam-bud` Grow (`0.80.1`) to place the session from `tam-twig` and remove Python scripts.
+- Update `tam-alot` (`0.160.0`, `905b44a`) with Volume 1 corpus review, AI coding harness CLIs, GLES2/GIMPLE/SIMPLE/RTL/UB/LTO/PGO glossary pages, and `tam-pane` compositor sweep.
+- Update `tam-ring` (`0.4.0`, `3e1a3f6`) with OAuth authorization code exchange/storage, `access`, and `renew`; update `tam-clif` (`0.5.2`, `5320ecc`) with attachment picker and outbound safety; advance `tam-dump` (`0.5.0`, `cec098a`).
+
 ## [0.7.24]
 
 - Update `tam-pane` (`6b4c77c`) to apply night light 1D LUTs directly on output state sized to `wlr_output_get_gamma_size()` for GLES2/DRM with clean headless fallback.
