@@ -1,7 +1,7 @@
 # P33: Northern Torch — tam-pane everywhere and complete Hyprland removal
 
 - **Phase:** PH03
-- **Status:** Closeout in Develop. 0.7.22 completed fleet Run; 0.7.17
+- **Status:** Closeout in Develop. 0.7.25 is the fleet Run baseline; 0.7.17
   proved a bare-Arch Grow on a fleet laptop. Full dock parity, M9 physical
   acceptance, M16 cleanup, and M17 final verification and Release are open.
 - **Versions:** 0.7.0 to 0.7.x

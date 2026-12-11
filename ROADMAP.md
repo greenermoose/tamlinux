@@ -3,7 +3,7 @@
 `tamlinux` is the Tamlinux workstation environment and desktop product
 repository, developed in public on branch `dev`.
 
-- **Current version:** Run baseline `0.7.22` · latest release `0.6.42`
+- **Current version:** Run baseline `0.7.25` · latest release `0.6.42`
 - **Progress:** KBN WB (`0.6.42`) is released. Northern Torch is in closeout;
   Bear Swamp install breadth is next.
 - **Versioning:** Cultivars name minor workstation releases. Phase IDs
@@ -15,7 +15,7 @@ repository, developed in public on branch `dev`.
 | --- | --- | --- | --- | --- |
 | **PH01** | 0.4.8–0.5.12 | Standalone Tamlinux and the Blue Sparkler input and appearance baseline | [P32-early-releases.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P32-early-releases.md) | Done (2026-11-01) |
 | **PH02** | 0.6.42 | KBN WB dependable Arch/Hyprland baseline and locked source installs across the fleet | [P01-kbn-wb-baseline.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P01-kbn-wb-baseline.md) | Done (2026-11-27) |
-| **PH03** | 0.7.x | Northern Torch: native desktop, Arch dependency closure, fleet acceptance and Release | [P33-northern-torch.md](plans/P33-northern-torch.md) | In closeout; 0.7.22 Run baseline, 0.7.24 Test |
+| **PH03** | 0.7.x | Northern Torch: native desktop, Arch dependency closure, fleet acceptance and Release | [P33-northern-torch.md](plans/P33-northern-torch.md) | In closeout; 0.7.25 Run baseline |
 | **PH04** | 0.8 | Bear Swamp: prove Arch install breadth, including Mac laptops | [0.8 Install breadth](#08--install-breadth) | Planned |
 | **PH05** | 0.9 | Newport Beauty: session locking and voice | [0.9 Session locking and voice](#09--session-locking-and-voice) | Planned |
 | **PH06** | 0.10 | Nash Pendula: GitLab migration and Alpine/Void rootstock proofs | [0.10 Migration and rootstocks](#010--migration-and-rootstocks) | Planned |
@@ -64,10 +64,10 @@ repository, developed in public on branch `dev`.
 | **0.7.19** | Add native clipboard history in `tam-twig`, publish `rootstocks.json` and `dependencies.json` for Grow, and port build and test harnesses to LuaJIT. | Tested (2026-12-04); superseded |
 | **0.7.20** | Start `tam-ring-polkit` from the installed path and place component user units under `/usr/lib/systemd/user`. | Tested (2026-12-05); superseded |
 | **0.7.21** | Wayland pointer data drags in `tam-pane` and the native desktop acceptance battery in `tam-stem`. | Blocked before Test; carried into 0.7.22 |
-| **0.7.22** | Port `tam grow` and `tam chop` to LuaJIT and fix the installed data path in `tam-desktop-test`, carrying forward 0.7.21. | Done (2026-12-05, Run baseline) |
+| **0.7.22** | Port `tam grow` and `tam chop` to LuaJIT and fix the installed data path in `tam-desktop-test`, carrying forward 0.7.21. | Done (2026-12-05; Run until 0.7.25) |
 | **0.7.23** | Slow-frame and present diagnostics in `tam-pane` and `tam-last`, native dock widget parity in `tam-twig` 0.4.12, and LuaJIT compositor helpers in `tam-stem` 0.2.7. | Tested (2026-12-06); four M9 defects found |
-| **0.7.24** | Fix the four M9 defects from 0.7.23: night light, the Capture menu screenshot, Style Font and Style Theme/Background. | In Test; confirm exact host evidence |
-| **0.7.25** | Switch to plain JetBrains Mono plus the separate Symbols Nerd Font Mono (recorded inclusion). | Not yet packaged |
+| **0.7.24** | Fix the four M9 defects from 0.7.23: night light, the Capture menu screenshot, Style Font and Style Theme/Background. | Tested (2026-12-07); superseded by 0.7.25 |
+| **0.7.25** | Drive displays via `tam-pane` 0.7.59's own KMS/EGL/GLES2 backend on `libtam` 0.29.0, switch to plain JetBrains Mono plus Symbols Nerd Font Mono, move the graphical session into `tam-twig`, and finish the LuaJIT port of `tam-stem` and Grow. | Done (2026-12-09, Run baseline) |
 | **0.7.x** | Close Northern Torch on Arch. Complete native dock parity and installed acceptance (M15), prove hardware and application drag behavior on the final Test candidate (M9), remove retired packages with rollback points (M16), and verify fleet operation before Release (M17). | In progress; K70–K74 remain open |
 
 <a id="08--install-breadth"></a>

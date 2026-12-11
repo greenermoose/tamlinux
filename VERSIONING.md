@@ -40,7 +40,7 @@ an end date or a final 1.x release.
 ## Cultivar names
 
 Each minor version has a cultivar name, shown with its version:
-`tam --version` prints `Tamlinux cultivar Northern Torch 0.7.24`. The names
+`tam --version` prints `Tamlinux cultivar Northern Torch 0.7.25`. The names
 come from cultivars of the tamarack (*Larix laricina*), the tree behind the
 *Tam* in Tamlinux, written as registered.
 
@@ -86,7 +86,7 @@ physical acceptance.
 ## Where the installed version lives
 
 ```bash
-cat /usr/lib/tamlinux/current/share/tamlinux/version    # e.g. 0.7.24
+cat /usr/lib/tamlinux/current/share/tamlinux/version    # e.g. 0.7.25
 cat /usr/lib/tamlinux/current/share/tamlinux/cultivar   # e.g. Northern Torch
 cat /var/lib/tamlinux/active.json                      # current and previous manifests
 tam --version
