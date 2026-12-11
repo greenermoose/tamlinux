@@ -1,33 +1,29 @@
 WHATNOW
 
-Updated: 2026-12-09, with W82
+Updated: 2026-12-11
 
 STATE
 
-  Latest Release is 0.6.42 KBN WB. Northern Torch 0.7.22 remains the
-  fleet Run baseline. 0.7.24 (product 1062e06, assembly 49a0647) is in
-  Test and fixes the four M9 defects found in 0.7.23. It is recorded as
-  installed on one fleet host; no 0.7.24 Test report is written yet.
+  Latest Release is 0.6.42 KBN WB. Northern Torch 0.7.25 (product 2b4e138,
+  assembly 9952412, manifest
+  dd6f15e1153a25f13c0b855632632fb5205a2165086b7415149673e4ee85a94c) is the
+  fleet Run baseline, installed on bosgame, toughbook, and slowhp.
 
-  0.7.25 is packaged (W82): product pin 2b4e138, staged at manifest
-  dd6f15e1153a25f13c0b855632632fb5205a2165086b7415149673e4ee85a94c,
-  advancing every changed component, including tam-pane 0.7.59 on its
-  own KMS backend and the Plan 69 fonts. Test starts on bosgame.
+  0.7.25 brings tam-pane 0.7.59 on its own KMS/EGL/GLES2 backend on
+  libtam 0.29.0, plain JetBrains Mono plus Symbols Nerd Font Mono, the
+  tam-twig graphical session, and the LuaJIT port of tam-stem and Grow.
 
-  The product README and roadmap now match the current cultivar sequence.
-  The 0.7.24 Test record and all-file audit remain outstanding.
+  The product README, ROADMAP.md, VERSIONING.md, and
+  plans/P33-northern-torch.md now reflect 0.7.25 as the Run baseline.
 
 NEXT
 
-  1. Verify and record exact 0.7.24 Test evidence, including the four M9
-     fixes and physical workflows on the workstation and a laptop.
-  2. Install 0.7.25 in Test on bosgame (snapshot, pkexec install of
-     ttf-jetbrains-mono and ttf-nerd-fonts-symbols-mono, console apply),
-     then the other fleet hosts; gather daily-use reports before Run and
-     Release decisions.
-  3. Complete Northern Torch's remaining dock, package-cleanup, fleet, and
-     Release gates in P33. Test, Run, and Release each need Fred's word.
-  4. After 0.7 Release, begin Bear Swamp by assessing the three Mac laptops;
+  1. Wrap up the tam-pane work and, on Fred's word, package and test
+     0.7.26.
+  2. Complete Northern Torch's remaining M9 physical workflows,
+     protected-host package cleanup (M16), dock parity, and fleet
+     acceptance gates in P33 before separate Run and Release decisions.
+  3. After 0.7 Release, begin Bear Swamp by assessing the three Mac laptops;
      do not choose install targets until their hardware is inventoried.
 
 WAITING FOR FRED
