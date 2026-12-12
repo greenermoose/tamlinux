@@ -1,0 +1,24 @@
+Tamlinux 0.7.26 version notes
+
+Changes since Tamlinux 0.7.25.
+
+- tam-pane 0.8.30: the compositor now serves Wayland with its own code and
+  no longer uses wlroots, libwayland-server, Pixman or xkbcommon.
+  Full-window repaints from software-drawn apps currently cost about twice
+  the CPU they did with wlroots.
+- libtam 0.29.1: reused Wayland object IDs and pending writes stay
+  consistent.
+- tam-atom 0.5.1: desktop apps redraw once a buffer is released and answer
+  pending resize requests.
+- tam-file 0.2.2: tam-file now browses directories, with sorting,
+  filtering, history, type-ahead find and path entry.
+- tam-twig 0.4.17: menu rows that launch a single app (Cursor, browsers,
+  VS Code, Files, Calculator) work again. A failed screenshot returns at
+  once, and Python is gone from the desktop package.
+- tam-stem 0.3.3: switching themes generates its configuration files in
+  about a fifth of the time.
+- tam 0.80.3: Grow chooses the compositor's build dependencies from the
+  tam-pane version it is building.
+- tam knowledge 0.161.1: a new Mesa graphics driver page, prerequisites
+  shown as a Background knowledge list, italic quiz questions, and no page
+  linking to itself.

@@ -6,6 +6,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.7.26]
+
+- Update `tam-pane` (`0.8.30`, `a685ff9`) with its own native Wayland server, scene and protocol objects, dropping the `wlroots`, `libwayland-server`, Pixman and `xkbcommon` links, and declare its Mesa, libglvnd, libinput and libdrm dependencies (`dependencies.json`).
+- Update `libtam` (`0.29.1`, `118546f`) to keep recycled wire IDs and pending writes consistent.
+- Update `tam-atom` (`0.5.1`, `6a29775`) to wake redraws on release and answer pending configures.
+- Update `tam-file` (`0.2.2`, `f68c5fe`) with the directory browser: scanning, sorting, filtering, navigation and history.
+- Update `tam-stem` (`0.3.3`, `9b2fdbf`) with `tam-theme-set-templates` in LuaJIT and a faster test harness.
+- Update `tam-twig` (`0.4.17`, `26f4d10`) to launch bare menu actions again, return at once from failed captures, and remove Python.
+- Update `tam-bud` (`0.80.3 (0.161.1)`, `5b2c174`) so Grow selects compositor dependencies from the pinned `tam-pane`, and `tam-alot` (`0.161.1`, `3a14604`) with the Mesa page and the Background knowledge page style.
+
 ## [0.7.25]
 
 - Update `libtam` (`0.29.0`, `ca06c47`) with compositor-mode KMS, atomic apply, `libtam-keymap.a`, `libtam-session.a`, `libtam-wire.a` (with Wayland XML scanner and xdg-shell/viewporter/fractional-scale wire tables), zero-alloc KMS property grouping, and synced man3 headers.
