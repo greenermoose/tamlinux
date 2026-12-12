@@ -1,0 +1,44 @@
+W86 TAMLINUX 0.7.26 SOURCE DELIVERY
+
+Date: 2026-12-12
+AI harness: Claude Code 2.1.346
+AI model: claude-sonnet-5-5
+Commits: b807750 and this commit (with 84a351f and 46b78a0).
+
+GUIDANCE
+
+  Fred: "Include libtam 0.29.1, tam 0.80.3 (0.161.1), tam-atom 0.5.1,
+  tam-file 0.2.2, tam-pane 0.8.30, tam-stem 0.3.3, and tam-twig 0.4.17
+  in Tamlinux 0.7.26. Then package up and test Tamlinux 0.7.26."
+  Fred chose "Move aside" for the development builds in ~/.local,
+  "tam-stem 0.3.4" and "Yes, tam 0.80.4 (0.161.1)" when Grow stopped.
+
+DONE
+
+  - Pinned libtam 0.29.1, tam 0.80.4 (corpus 0.161.1), tam-alot
+    0.161.1, tam-atom 0.5.1, tam-file 0.2.2, tam-pane 0.8.30, tam-stem
+    0.3.4 and tam-twig 0.4.17 (product pin b807750).
+  - Staged manifest
+    7fd4ed3f2dea163c5b099c04624c25ccbf8df4b1fb33296342dff2528dc42f8d;
+    delivery SHA-256
+    8eee8745fa6b4dbf2a6d8521d8735fbee48544095db7c02cf6d0a12ce48aa02a.
+    First stage with native tam-pane (W85): tam-pane links only libc,
+    libm, EGL, GLESv2, gbm and libinput.
+  - Suites passed before freezing: libtam, tam-atom, tam-file (and
+    sanitize), tam-pane, tam-twig, tam-bud (test-grow, test-command,
+    check-repo).
+
+FAILED
+
+  - Grow stopped twice: tam-stem 0.3.3 built a data path Grow could not
+    rewrite (tam-stem W36), then Grow rejected tam-twig's LuaJIT session
+    owner (tam-bud W47).
+  - Not fixed: tam-stem test_native_defaults fails on this host's font
+    setup (198/199, as its W34 records); one tam-bud guard test fails
+    under make check (tam-bud W47).
+
+NEXT
+
+  Fred installs on bosgame from a text console: sudo sh t0726.sh. Undo:
+  sudo sh t0726-undo.sh. Then verify the installed version, write the
+  private Test report and move test to the pins.
