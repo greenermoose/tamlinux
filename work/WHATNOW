@@ -1,8 +1,11 @@
 WHATNOW
 
-Updated: 2026-12-12, with W86
+Updated: 2026-12-12, with W87
 
 STATE
+
+  0.7.27 is built (W87), with fixes for the font, corpus and desktop
+  test failures. Installed Test evidence is pending.
 
   0.7.26 is in Test on bosgame (W86): product pin b807750, manifest
   7fd4ed3f2dea. Automated checks pass; tam-desktop-test itself has two
@@ -24,7 +27,7 @@ STATE
 
 NEXT
 
-  1. Use 0.7.26 on bosgame and finish tam-pane acceptance.
+  1. Finish the 0.7.27 suites and installed Test on bosgame.
   2. Complete Northern Torch's remaining M9 physical workflows,
      protected-host package cleanup (M16), dock parity, and fleet
      acceptance gates in P33 before separate Run and Release decisions.

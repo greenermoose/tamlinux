@@ -1,0 +1,23 @@
+W87 TAMLINUX 0.7.27 SOURCE DELIVERY
+
+Date: 2026-12-12
+AI harness: Codex 0.177.3
+AI model: gpt-6.2-sol
+Commits: c179316 and this commit.
+
+GUIDANCE
+
+  Fred: "Package and test the next version of Tamlinux."
+
+DONE
+
+  - Pin the font and essential corpus fixture fixes and the desktop
+    test's terminal close fix.
+  - Grow built manifest
+    4517ce5c32b540fbac8c094da649964b3a8aefb72731ef73802e3eebfe137b63.
+  - Grow recorded the source delivery and its exact component pins.
+
+HANDOFF
+
+  Finish the suites and installed verification before writing a passing
+  Test receipt.
