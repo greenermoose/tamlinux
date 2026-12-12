@@ -68,7 +68,7 @@ repository, developed in public on branch `dev`.
 | **0.7.23** | Slow-frame and present diagnostics in `tam-pane` and `tam-last`, native dock widget parity in `tam-twig` 0.4.12, and LuaJIT compositor helpers in `tam-stem` 0.2.7. | Tested (2026-12-06); four M9 defects found |
 | **0.7.24** | Fix the four M9 defects from 0.7.23: night light, the Capture menu screenshot, Style Font and Style Theme/Background. | Tested (2026-12-07); superseded by 0.7.25 |
 | **0.7.25** | Drive displays via `tam-pane` 0.7.59's own KMS/EGL/GLES2 backend on `libtam` 0.29.0, switch to plain JetBrains Mono plus Symbols Nerd Font Mono, move the graphical session into `tam-twig`, and finish the LuaJIT port of `tam-stem` and Grow. | Done (2026-12-09, Run baseline) |
-| **0.7.26** | Run `tam-pane` 0.8.30's native Wayland server without wlroots, with `libtam` 0.29.1, the `tam-file` directory browser, faster theme switching and working single-app menu rows. | Packaged for Test (2026-12-12) |
+| **0.7.26** | Run `tam-pane` 0.8.30's native Wayland server without wlroots, with `libtam` 0.29.1, the `tam-file` directory browser, faster theme switching and working single-app menu rows. | In Test on bosgame (2026-12-12) |
 | **0.7.x** | Close Northern Torch on Arch. Complete native dock parity and installed acceptance (M15), prove hardware and application drag behavior on the final Test candidate (M9), remove retired packages with rollback points (M16), and verify fleet operation before Release (M17). | In progress; K70–K74 remain open |
 
 <a id="08--install-breadth"></a>

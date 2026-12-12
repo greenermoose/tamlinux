@@ -4,11 +4,10 @@ Updated: 2026-12-12, with W86
 
 STATE
 
-  0.7.26 is packaged for Test (W86): product pin b807750, manifest
-  7fd4ed3f2dea.
-  Next step: Fred runs sudo sh t0726.sh from a text console on bosgame,
-  starts tam-desktop, and resumes the agent to verify, report and move
-  test. The stage is in /tmp/tam-bud-grow-0.7.26 until reboot.
+  0.7.26 is in Test on bosgame (W86): product pin b807750, manifest
+  7fd4ed3f2dea. Automated checks pass; tam-desktop-test itself has two
+  bugs (tam-twig B1, B2). Fred's feedback is pending; toughbook and
+  slowhp are still on 0.7.25.
 
   Latest Release is 0.6.42 KBN WB. Northern Torch 0.7.25 (product 2b4e138,
   assembly 9952412, manifest
@@ -25,7 +24,7 @@ STATE
 
 NEXT
 
-  1. Install and test 0.7.26 on bosgame, then tam-pane acceptance.
+  1. Use 0.7.26 on bosgame and finish tam-pane acceptance.
   2. Complete Northern Torch's remaining M9 physical workflows,
      protected-host package cleanup (M16), dock parity, and fleet
      acceptance gates in P33 before separate Run and Release decisions.

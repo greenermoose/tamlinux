@@ -37,8 +37,15 @@ FAILED
     setup (198/199, as its W34 records); one tam-bud guard test fails
     under make check (tam-bud W47).
 
+INSTALLED
+
+  Fred installed it on bosgame the same day. grow verify passes, tam
+  reports 0.80.4, corpus 0.161.1, libtam 0.29.1, and the running
+  compositor is the installed tam-pane 0.8.30. tam-desktop-test stopped
+  on two bugs in the test itself (tam-twig B1, B2); a corrected copy
+  passed 7/7. test moved to the pins.
+
 NEXT
 
-  Fred installs on bosgame from a text console: sudo sh t0726.sh. Undo:
-  sudo sh t0726-undo.sh. Then verify the installed version, write the
-  private Test report and move test to the pins.
+  Fred's feedback from use; toughbook and slowhp; fix tam-twig B1 in a
+  later candidate.
