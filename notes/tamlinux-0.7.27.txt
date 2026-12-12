@@ -1,0 +1,7 @@
+Tamlinux 0.7.27 version notes
+
+Changes since Tamlinux 0.7.26.
+
+- Isolate the tam-stem font checks from the workstation's font settings.
+- Check the tam-bud essential corpus install in its own staging directory.
+- Pass one window address when the desktop test closes its terminals.
