@@ -14,7 +14,7 @@ as defined in [`VERSIONING.md`](VERSIONING.md).
 - Update `tam-file` (`0.2.2`, `f68c5fe`) with the directory browser: scanning, sorting, filtering, navigation and history.
 - Update `tam-stem` (`0.3.4`, `cd97f99`) with `tam-theme-set-templates` in LuaJIT, its data path written so Grow can install it, and a faster test harness.
 - Update `tam-twig` (`0.4.17`, `26f4d10`) to launch bare menu actions again, return at once from failed captures, and remove Python.
-- Update `tam-bud` (`0.80.3 (0.161.1)`, `5b2c174`) so Grow selects compositor dependencies from the pinned `tam-pane`, and `tam-alot` (`0.161.1`, `3a14604`) with the Mesa page and the Background knowledge page style.
+- Update `tam-bud` (`0.80.4 (0.161.1)`, `9d98411`) so Grow selects compositor dependencies from the pinned `tam-pane` and accepts the LuaJIT session owner, and `tam-alot` (`0.161.1`, `3a14604`) with the Mesa page and the Background knowledge page style.
 
 ## [0.7.25]
 
