@@ -1,0 +1,29 @@
+W85 NORTHERN TORCH COMPOSITOR PREREQUISITES
+
+Date: 2026-12-12
+AI harness: Codex 0.177.3
+AI model: gpt-6.3-astra
+Commits: This commit.
+
+GUIDANCE
+
+  Fred: "Do tam-pane 0.8.29." (excerpt)
+  Fred: "Update the dependency lists and Grow checks too, preserving
+  older pinned builds. Leave installed packages and stages alone."
+  Fred: "Implement the plan."
+
+DONE
+
+  - Declared libdrm, Mesa, libglvnd and libinput for native tam-pane.
+    Retained Wayland client and XKB dependencies for other components.
+  - Checked that the JSON and Grow fallback package sets agree. Grow
+    0.80.3 still selects the legacy profile for the 0.7.59 pin.
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  The recorded 0.7.25 delivery and all component pins are unchanged.
+  Verify a native stage when the next candidate is authorized.

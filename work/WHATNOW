@@ -1,6 +1,6 @@
 WHATNOW
 
-Updated: 2026-12-11
+Updated: 2026-12-12, with W85
 
 STATE
 
@@ -13,13 +13,14 @@ STATE
   libtam 0.29.0, plain JetBrains Mono plus Symbols Nerd Font Mono, the
   tam-twig graphical session, and the LuaJIT port of tam-stem and Grow.
 
-  The product README, ROADMAP.md, VERSIONING.md, and
-  plans/P33-northern-torch.md now reflect 0.7.25 as the Run baseline.
+  W85 updates development dependencies for native tam-pane. Grow 0.80.3
+  checks the pinned compositor version and still requires wlroots for
+  0.7.25. Existing deliveries and component pins are unchanged.
 
 NEXT
 
-  1. Wrap up the tam-pane work and, on Fred's word, package and test
-     0.7.26.
+  1. Complete tam-pane acceptance and, on Fred's word, package and test
+     0.7.26. Check the new compositor prerequisites with Grow.
   2. Complete Northern Torch's remaining M9 physical workflows,
      protected-host package cleanup (M16), dock parity, and fleet
      acceptance gates in P33 before separate Run and Release decisions.

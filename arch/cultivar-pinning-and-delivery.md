@@ -33,6 +33,19 @@ stages the result under a manifest named by its SHA-256 digest. A host
 without network access can build from a LAN package mirror on the idol
 host.
 
+### Northern Torch compositor dependencies
+
+The Arch list declares Mesa for GBM, libglvnd for EGL and GLES2, libinput
+for physical devices and libdrm for the DRM headers. The Wayland client,
+protocol definitions and libxkbcommon remain available to desktop clients.
+
+Grow 0.80.3 reads the tam-pane pin when it resolves prerequisites. Before
+tam-pane 0.8.29 it adds wlroots 0.20 and checks the Wayland server. That
+includes the 0.7.59 compositor in Northern Torch 0.7.25. A newer compositor
+uses the native stack and Grow records this choice in the stage manifest
+for offline verification. Changes to the development dependency list leave
+existing component pins and recorded deliveries intact.
+
 ## Install and roll back
 
 Fred runs short privileged scripts from his home directory, one step at a
