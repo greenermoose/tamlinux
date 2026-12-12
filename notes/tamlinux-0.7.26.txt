@@ -15,7 +15,7 @@ Changes since Tamlinux 0.7.25.
 - tam-twig 0.4.17: menu rows that launch a single app (Cursor, browsers,
   VS Code, Files, Calculator) work again. A failed screenshot returns at
   once, and Python is gone from the desktop package.
-- tam-stem 0.3.3: switching themes generates its configuration files in
+- tam-stem 0.3.4: switching themes generates its configuration files in
   about a fifth of the time.
 - tam 0.80.3: Grow chooses the compositor's build dependencies from the
   tam-pane version it is building.
