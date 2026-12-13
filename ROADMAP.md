@@ -3,8 +3,8 @@
 `tamlinux` is the Tamlinux workstation environment and desktop product
 repository, developed in public on branch `dev`.
 
-- **Current version:** Northern Torch `0.7.27` released · Bear Swamp `0.8.0` in preparation
-- **Progress:** [Northern Torch `0.7.27`](https://github.com/greenermoose/tamlinux/releases/tag/v0.7.27) is the final 0.7 release. Bear Swamp (`0.8.0`) preparation has started.
+- **Current version:** Bear Swamp `0.8.0` on `dev` · latest release Northern Torch `0.7.27`
+- **Progress:** [Northern Torch `0.7.27`](https://github.com/greenermoose/tamlinux/releases/tag/v0.7.27) is the final 0.7 release. Bear Swamp (`0.8.0`) is now active on `dev`.
 - **Versioning:** Cultivars name minor workstation releases. Phase IDs
   follow milestone order and plan IDs are independent. See [VERSIONING.md](VERSIONING.md).
 
@@ -15,7 +15,7 @@ repository, developed in public on branch `dev`.
 | **PH01** | 0.4.8–0.5.12 | Standalone Tamlinux and the Blue Sparkler input and appearance baseline | [P32-early-releases.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P32-early-releases.md) | Done (2026-11-01) |
 | **PH02** | 0.6.42 | KBN WB dependable Arch/Hyprland baseline and locked source installs across the fleet | [P01-kbn-wb-baseline.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P01-kbn-wb-baseline.md) | Done (2026-11-27) |
 | **PH03** | 0.7.x | Northern Torch: native desktop, Arch dependency closure, fleet acceptance and Release | [P33-northern-torch.md](plans/P33-northern-torch.md) | Released at 0.7.27 |
-| **PH04** | 0.8.0–0.8.7 | Bear Swamp: smooth installation on older Mac hardware and isolated macOS/Windows containers | [P34-bear-swamp.md](plans/P34-bear-swamp.md) | In preparation (0.8.0) |
+| **PH04** | 0.8.0–0.8.7 | Bear Swamp: smooth installation on older Mac hardware and isolated macOS/Windows containers | [P34-bear-swamp.md](plans/P34-bear-swamp.md) | Active (`0.8.0` on `dev`) |
 | **PH05** | 0.9 | Newport Beauty: session locking and voice | [0.9 Session locking and voice](#09--session-locking-and-voice) | Planned |
 | **PH06** | 0.10 | Nash Pendula: GitLab migration and Alpine/Void rootstock proofs | [0.10 Migration and rootstocks](#010--migration-and-rootstocks) | Planned |
 | **PH07** | 1.0.0 | Craftsbury Flats: bug squash and public distribution | [1.0 Distribution](#10--distribution) | Planned |

@@ -1,7 +1,7 @@
 # P34: Bear Swamp — Smooth installation on older Mac hardware and container targets
 
 - **Phase:** PH04
-- **Status:** In preparation (holding `VERSION`/`CULTIVAR` flip on `dev` until Northern Torch 0.7.27 releases).
+- **Status:** Active on `dev` (`0.8.0 Bear Swamp`). Northern Torch released at `0.7.27`.
 - **Versions:** 0.8.0 to 0.8.7 (or the final accepted 0.8.x candidate).
 
 ## Goal

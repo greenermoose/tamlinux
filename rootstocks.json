@@ -88,14 +88,14 @@
   "cultivars": {
     "Bear Swamp": {
       "series": "0.8",
-      "status": "planned",
+      "status": "current",
       "rootstocks": [
         "arch-systemd"
       ]
     },
     "Northern Torch": {
       "series": "0.7",
-      "status": "current",
+      "status": "released",
       "rootstocks": [
         "arch-systemd"
       ]

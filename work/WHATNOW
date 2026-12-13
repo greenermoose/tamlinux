@@ -7,9 +7,9 @@ STATE
   Northern Torch is complete at 0.7.27. The tested delivery bfd809e is on
   main and all four release tags resolve to it. PH03 is closed (W88).
 
-  Bear Swamp preparation has started. Rootstock and dependency declarations
-  recognize Bear Swamp, and P34 defines milestones 0.8.0 through 0.8.7.
-  VERSION and CULTIVAR still identify the released Northern Torch series.
+  Bear Swamp is active on dev: VERSION is 0.8.0, CULTIVAR is Bear Swamp,
+  rootstocks.json marks Bear Swamp current (and Northern Torch released),
+  and P34 defines milestones 0.8.0 through 0.8.7.
 
 NEXT
 
