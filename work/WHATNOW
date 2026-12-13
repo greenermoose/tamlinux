@@ -1,8 +1,15 @@
 WHATNOW
 
-Updated: 2026-12-12, with W87
+Updated: 2026-12-13, with Bear Swamp 0.8.0 prep
 
 STATE
+
+  Northern Torch is closing at 0.7.27 (final 0.7.x release, currently being
+  finalized). Bear Swamp (0.8.0) preparation has started: `rootstocks.json`
+  and `dependencies.json` declare `Bear Swamp` (`0.8`), and
+  `plans/P34-bear-swamp.md` plus `ROADMAP.md` define milestones 0.8.0–0.8.7.
+  `VERSION` (`0.7.27`) and `CULTIVAR` (`Northern Torch`) are intentionally
+  held until 0.7.27 finishes releasing.
 
   0.7.27 is built (W87), with fixes for the font, corpus and desktop
   test failures. Installed Test evidence is pending.

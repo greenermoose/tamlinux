@@ -3,9 +3,8 @@
 `tamlinux` is the Tamlinux workstation environment and desktop product
 repository, developed in public on branch `dev`.
 
-- **Current version:** Run baseline `0.7.25` · latest release `0.6.42`
-- **Progress:** KBN WB (`0.6.42`) is released. Northern Torch is in closeout;
-  Bear Swamp install breadth is next.
+- **Current version:** Northern Torch closing at `0.7.27` · Bear Swamp `0.8.0` in preparation · latest release `0.6.42`
+- **Progress:** KBN WB (`0.6.42`) is released. Northern Torch is closing at `0.7.27` (final 0.7.x release); Bear Swamp (`0.8.0`) preparation has started.
 - **Versioning:** Cultivars name minor workstation releases. Phase IDs
   follow milestone order and plan IDs are independent. See [VERSIONING.md](VERSIONING.md).
 
@@ -15,8 +14,8 @@ repository, developed in public on branch `dev`.
 | --- | --- | --- | --- | --- |
 | **PH01** | 0.4.8–0.5.12 | Standalone Tamlinux and the Blue Sparkler input and appearance baseline | [P32-early-releases.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P32-early-releases.md) | Done (2026-11-01) |
 | **PH02** | 0.6.42 | KBN WB dependable Arch/Hyprland baseline and locked source installs across the fleet | [P01-kbn-wb-baseline.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P01-kbn-wb-baseline.md) | Done (2026-11-27) |
-| **PH03** | 0.7.x | Northern Torch: native desktop, Arch dependency closure, fleet acceptance and Release | [P33-northern-torch.md](plans/P33-northern-torch.md) | In closeout; 0.7.25 Run baseline |
-| **PH04** | 0.8 | Bear Swamp: prove Arch install breadth, including Mac laptops | [0.8 Install breadth](#08--install-breadth) | Planned |
+| **PH03** | 0.7.x | Northern Torch: native desktop, Arch dependency closure, fleet acceptance and Release | [P33-northern-torch.md](plans/P33-northern-torch.md) | Closing at 0.7.27 |
+| **PH04** | 0.8.0–0.8.7 | Bear Swamp: smooth installation on older Mac hardware and isolated macOS/Windows containers | [P34-bear-swamp.md](plans/P34-bear-swamp.md) | In preparation (0.8.0) |
 | **PH05** | 0.9 | Newport Beauty: session locking and voice | [0.9 Session locking and voice](#09--session-locking-and-voice) | Planned |
 | **PH06** | 0.10 | Nash Pendula: GitLab migration and Alpine/Void rootstock proofs | [0.10 Migration and rootstocks](#010--migration-and-rootstocks) | Planned |
 | **PH07** | 1.0.0 | Craftsbury Flats: bug squash and public distribution | [1.0 Distribution](#10--distribution) | Planned |
@@ -74,13 +73,20 @@ repository, developed in public on branch `dev`.
 
 <a id="08--install-breadth"></a>
 
-### Phase PH04: Bear Swamp install breadth (0.8)
+### Phase PH04: Bear Swamp install breadth (0.8.0–0.8.7) — [P34-bear-swamp.md](plans/P34-bear-swamp.md)
 
-Prove clean, bare-rootstock, and in-place Arch installs across a Fred-approved
-variety of computers, including the three older Mac laptops he wants to assess.
-Inventory each Mac's model and architecture before selecting install targets.
-The installed system, not a boot-only demonstration, must pass the stated
-acceptance checks.
+Establish a smooth, repeatable idol-host Arch installation process across older Mac hardware (four 2012–2013 Intel Macs: two `MacBookPro9,2`, one `MacBookAir6,1`, and one `MacBookPro11,3`) plus isolated macOS and Windows container targets. The installed system, not a boot-only demonstration, must pass the stated acceptance gates.
+
+| Version | Milestone | Status |
+| --- | --- | --- |
+| **0.8.0** | M1: Bear Swamp baseline (D294 cultivar metadata, `rootstocks.json`/`dependencies.json`, idol-host build) and four-Mac hardware inventory. | In preparation |
+| **0.8.1** | M2: Idol-to-idolator SSH transport and offline mirror/Git reverse tunnels over Ethernet and USB-Ethernet / USB-cable. | Planned |
+| **0.8.2** | M3: Pilot `MacBookPro9,2` Grow over SSH and Mac hardware enablement (`crocus`, `hid_apple`, trackpad, backlight, audio, `mbpfan`, suspend/resume). | Planned |
+| **0.8.3** | M4: Stump-cut safety (`tam chop` preserving Mac Wi-Fi/connectivity packages) and repeatable, reduced idol-side scripts on expendable hosts. | Planned |
+| **0.8.4** | M5: Multi-Mac breadth on `MacBookAir6,1` (USB transport, 1366×768 dock, `BCM4360`) and `MacBookPro11,3` (2880×1800 HiDPI, dual GPU, `BCM4360`). | Planned |
+| **0.8.5** | M6: Apple hardware detection and preflight hints in `tam look` / `tam grow preflight` plus Mac installation guides in `tam-alot`. | Planned |
+| **0.8.6** | M7: Isolated macOS and Windows container targets (leaving host operating systems untouched). | Planned |
+| **0.8.7** | M8: Bear Swamp fleet acceptance, Run, and Release (or final accepted `0.8.x` candidate). | Planned |
 
 <a id="09--session-locking-and-voice"></a>
 

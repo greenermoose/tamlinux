@@ -2,6 +2,94 @@
   "schema": 1,
   "description": "Public third-party ecosystem dependencies required to build and run each Tamlinux cultivar on each supported rootstock.",
   "cultivars": {
+    "Bear Swamp": {
+      "series": "0.8",
+      "rootstocks": {
+        "arch-systemd": {
+          "package_manager": "pacman",
+          "groups": {
+            "build_tools": [
+              "binutils",
+              "gcc",
+              "file",
+              "git",
+              "luajit",
+              "make",
+              "pkgconf",
+              "python"
+            ],
+            "build_libraries": [
+              "dbus",
+              "libdrm",
+              "systemd-libs",
+              "libcpuid",
+              "libarchive",
+              "ncurses",
+              "zlib",
+              "wayland",
+              "wayland-protocols",
+              "mesa",
+              "libglvnd",
+              "libinput",
+              "libxkbcommon",
+              "cairo",
+              "pango",
+              "argon2",
+              "pam",
+              "json-c",
+              "glib2",
+              "libpipewire",
+              "libpng"
+            ],
+            "runtime": [
+              "bash",
+              "coreutils",
+              "glibc",
+              "systemd",
+              "nftables",
+              "jq",
+              "man-db",
+              "pipewire",
+              "wireplumber",
+              "xdg-desktop-portal",
+              "xdg-desktop-portal-gtk",
+              "grim",
+              "slurp"
+            ],
+            "desktop_defaults": [
+              "adwaita-cursors",
+              "ttf-jetbrains-mono",
+              "ttf-nerd-fonts-symbols-mono",
+              "chromium"
+            ]
+          },
+          "component_notes": {
+            "tam-hide": [
+              "cairo",
+              "pango",
+              "argon2",
+              "pam"
+            ],
+            "tam-pane": [
+              "mesa",
+              "libglvnd",
+              "libinput",
+              "libdrm"
+            ],
+            "tam-twig": [
+              "json-c",
+              "glib2",
+              "libpipewire",
+              "libpng",
+              "grim",
+              "slurp",
+              "xdg-desktop-portal",
+              "xdg-desktop-portal-gtk"
+            ]
+          }
+        }
+      }
+    },
     "Northern Torch": {
       "series": "0.7",
       "rootstocks": {
