@@ -1,53 +1,22 @@
 WHATNOW
 
-Updated: 2026-12-13, with Bear Swamp 0.8.0 prep
+Updated: 2026-12-13, with W88
 
 STATE
 
-  Northern Torch is closing at 0.7.27 (final 0.7.x release, currently being
-  finalized). Bear Swamp (0.8.0) preparation has started: `rootstocks.json`
-  and `dependencies.json` declare `Bear Swamp` (`0.8`), and
-  `plans/P34-bear-swamp.md` plus `ROADMAP.md` define milestones 0.8.0–0.8.7.
-  `VERSION` (`0.7.27`) and `CULTIVAR` (`Northern Torch`) are intentionally
-  held until 0.7.27 finishes releasing.
+  Northern Torch is complete at 0.7.27. The tested delivery bfd809e is on
+  main and all four release tags resolve to it. PH03 is closed (W88).
 
-  0.7.27 is built (W87), with fixes for the font, corpus and desktop
-  test failures. Installed Test evidence is pending.
-
-  0.7.26 is in Test on bosgame (W86): product pin b807750, manifest
-  7fd4ed3f2dea. Automated checks pass; tam-desktop-test itself has two
-  bugs (tam-twig B1, B2). Fred's feedback is pending; toughbook and
-  slowhp are still on 0.7.25.
-
-  Latest Release is 0.6.42 KBN WB. Northern Torch 0.7.25 (product 2b4e138,
-  assembly 9952412, manifest
-  dd6f15e1153a25f13c0b855632632fb5205a2165086b7415149673e4ee85a94c) is the
-  fleet Run baseline, installed on bosgame, toughbook, and slowhp.
-
-  0.7.25 brings tam-pane 0.7.59 on its own KMS/EGL/GLES2 backend on
-  libtam 0.29.0, plain JetBrains Mono plus Symbols Nerd Font Mono, the
-  tam-twig graphical session, and the LuaJIT port of tam-stem and Grow.
-
-  W85 updates development dependencies for native tam-pane. Grow 0.80.3
-  checks the pinned compositor version and still requires wlroots for
-  0.7.25. Existing deliveries and component pins are unchanged.
+  Bear Swamp preparation has started. Rootstock and dependency declarations
+  recognize Bear Swamp, and P34 defines milestones 0.8.0 through 0.8.7.
+  VERSION and CULTIVAR still identify the released Northern Torch series.
 
 NEXT
 
-  1. Finish the 0.7.27 suites and installed Test on bosgame.
-  2. Complete Northern Torch's remaining M9 physical workflows,
-     protected-host package cleanup (M16), dock parity, and fleet
-     acceptance gates in P33 before separate Run and Release decisions.
-  3. After 0.7 Release, begin Bear Swamp by assessing the three Mac laptops;
-     do not choose install targets until their hardware is inventoried.
+  1. Continue Bear Swamp 0.8.0 preparation under P34 and inventory the
+     four Mac laptops before choosing installation targets.
 
 WAITING FOR FRED
 
-  Exact Package, Test, Run, and Release/Ship words remain separate stage
-  decisions. Host package removals and any disk or firmware actions need
-  separate approvals and rollback points.
-
-WATCH OUT
-
-  A version number is not permission to promote or install a candidate.
-  Grow requires the Guide lock to match tam-bud's source-build.json.
+  Exact Package, Test, Run and Release decisions for future candidates.
+  Protected host actions retain separate approvals and rollback points.

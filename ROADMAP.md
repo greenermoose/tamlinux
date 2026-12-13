@@ -3,8 +3,8 @@
 `tamlinux` is the Tamlinux workstation environment and desktop product
 repository, developed in public on branch `dev`.
 
-- **Current version:** Northern Torch closing at `0.7.27` · Bear Swamp `0.8.0` in preparation · latest release `0.6.42`
-- **Progress:** KBN WB (`0.6.42`) is released. Northern Torch is closing at `0.7.27` (final 0.7.x release); Bear Swamp (`0.8.0`) preparation has started.
+- **Current version:** Northern Torch `0.7.27` released · Bear Swamp `0.8.0` in preparation
+- **Progress:** [Northern Torch `0.7.27`](https://github.com/greenermoose/tamlinux/releases/tag/v0.7.27) is the final 0.7 release. Bear Swamp (`0.8.0`) preparation has started.
 - **Versioning:** Cultivars name minor workstation releases. Phase IDs
   follow milestone order and plan IDs are independent. See [VERSIONING.md](VERSIONING.md).
 
@@ -14,7 +14,7 @@ repository, developed in public on branch `dev`.
 | --- | --- | --- | --- | --- |
 | **PH01** | 0.4.8–0.5.12 | Standalone Tamlinux and the Blue Sparkler input and appearance baseline | [P32-early-releases.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P32-early-releases.md) | Done (2026-11-01) |
 | **PH02** | 0.6.42 | KBN WB dependable Arch/Hyprland baseline and locked source installs across the fleet | [P01-kbn-wb-baseline.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P01-kbn-wb-baseline.md) | Done (2026-11-27) |
-| **PH03** | 0.7.x | Northern Torch: native desktop, Arch dependency closure, fleet acceptance and Release | [P33-northern-torch.md](plans/P33-northern-torch.md) | Closing at 0.7.27 |
+| **PH03** | 0.7.x | Northern Torch: native desktop, Arch dependency closure, fleet acceptance and Release | [P33-northern-torch.md](plans/P33-northern-torch.md) | Released at 0.7.27 |
 | **PH04** | 0.8.0–0.8.7 | Bear Swamp: smooth installation on older Mac hardware and isolated macOS/Windows containers | [P34-bear-swamp.md](plans/P34-bear-swamp.md) | In preparation (0.8.0) |
 | **PH05** | 0.9 | Newport Beauty: session locking and voice | [0.9 Session locking and voice](#09--session-locking-and-voice) | Planned |
 | **PH06** | 0.10 | Nash Pendula: GitLab migration and Alpine/Void rootstock proofs | [0.10 Migration and rootstocks](#010--migration-and-rootstocks) | Planned |
@@ -67,7 +67,7 @@ repository, developed in public on branch `dev`.
 | **0.7.23** | Slow-frame and present diagnostics in `tam-pane` and `tam-last`, native dock widget parity in `tam-twig` 0.4.12, and LuaJIT compositor helpers in `tam-stem` 0.2.7. | Tested (2026-12-06); four M9 defects found |
 | **0.7.24** | Fix the four M9 defects from 0.7.23: night light, the Capture menu screenshot, Style Font and Style Theme/Background. | Tested (2026-12-07); superseded by 0.7.25 |
 | **0.7.25** | Drive displays via `tam-pane` 0.7.59's own KMS/EGL/GLES2 backend on `libtam` 0.29.0, switch to plain JetBrains Mono plus Symbols Nerd Font Mono, move the graphical session into `tam-twig`, and finish the LuaJIT port of `tam-stem` and Grow. | Done (2026-12-09, Run baseline) |
-| **0.7.27** | Isolate the font and essential corpus tests, and fix the desktop test's terminal close command. | Source delivery built |
+| **0.7.27** | Isolate the font and essential corpus tests, and fix the desktop test's terminal close command. | Released |
 | **0.7.26** | Run `tam-pane` 0.8.30's native Wayland server without wlroots, with `libtam` 0.29.1, the `tam-file` directory browser, faster theme switching and working single-app menu rows. | In Test on bosgame (2026-12-12) |
 | **0.7.x** | Close Northern Torch on Arch. Complete native dock parity and installed acceptance (M15), prove hardware and application drag behavior on the final Test candidate (M9), remove retired packages with rollback points (M16), and verify fleet operation before Release (M17). | In progress; K70–K74 remain open |
 

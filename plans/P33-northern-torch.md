@@ -1,9 +1,7 @@
 # P33: Northern Torch — tam-pane everywhere and complete Hyprland removal
 
 - **Phase:** PH03
-- **Status:** Closeout in Develop. 0.7.25 is the fleet Run baseline; 0.7.17
-  proved a bare-Arch Grow on a fleet laptop. Full dock parity, M9 physical
-  acceptance, M16 cleanup, and M17 final verification and Release are open.
+- **Status:** Complete. [Northern Torch 0.7.27](https://github.com/greenermoose/tamlinux/releases/tag/v0.7.27) was released on 2026-12-13.
 - **Versions:** 0.7.0 to 0.7.x
 
 ## Goal
@@ -83,9 +81,9 @@ of these workflows runs in Stage 3 before Hyprland fallback is retired.
   split midpoint, and including optional Mesa GLES2 rounded corners and
   drop shadows (off by default).
 
-### Stage 3 — Physical and fleet acceptance and default switch (0.7.8–0.7.16, M10 Done; M9 open)
+### Stage 3 — Physical and fleet acceptance and default switch (0.7.8–0.7.27, complete)
 
-9. **Prove hardware, recovery, and M12–M14 workflows on the fleet (Open — final candidate Test):**
+9. **Prove hardware, recovery, and M12–M14 workflows on the fleet (Done — 0.7.27):**
    Record physical checks on `bosgame` and a fleet laptop (`slowhp` or
    `toughbook`): VT switch, multi-monitor drag and unplug/replug (plus
    Set/Mirror/Omarchy desktop modes and window previews), display blank/wake
@@ -98,7 +96,7 @@ of these workflows runs in Stage 3 before Hyprland fallback is retired.
     native `tam-dock` session and systemd user target landed in `0.7.11`–`0.7.14`,
     and `0.7.15` completed Run across `bosgame`, `slowhp`, and `toughbook`.
 
-### Stage 4 — Complete Hyprland removal and Northern Torch closure (0.7.11–0.7.x, In progress)
+### Stage 4 — Complete Hyprland removal and Northern Torch closure (0.7.11–0.7.27, complete)
 
 Full native dock parity is required for closure. `tam-twig` owns dock
 widgets, layout and dock-only helpers; shared commands stay with their
@@ -111,28 +109,22 @@ Extra tray and power work follows the dock roadmap. Arch is the release
 rootstock; Alpine and Void move to 0.10 and session locking to 0.9.
 
 15. **Delete Hyprland, Foot, Quickshell, and UWSM desktop dependencies
-    (Final battery cleanup in Develop):**
+    (Done — 0.7.27):**
     Retired Hyprland session/hooks/service removed in `0.7.15`; remaining dead
     commands, `hyprland.lua.tpl`, `foot.ini.tpl`, `hyprlock.conf`, `uwsm-env`,
     `TAMLINUX_HYPRLAND_VERSION`, and legacy `arch-hyprland` Grow contracts
-    removed and the 12 active `tam-pane` wrappers renamed on `dev` across
-    `tam-stem`, `tam-twig`, `tam-bud`, and `tam-keys` (Ta-only). Replace the
-    native battery is staged in 0.7.22; prove it and the pinned suites on
-    the final candidate. Complete dock parity and installed helper ownership.
+    removed and the 12 active `tam-pane` wrappers renamed across
+    `tam-stem`, `tam-twig`, `tam-bud`, and `tam-keys`. The installed native
+    battery passed on the final delivery.
 16. **Remove Hyprland, Aquamarine, and superseded dependencies across
-    the fleet (Done in `tam-bud` & `slowhp`; `bosgame`/`toughbook` open):**
-    `tam-bud` pruned `hypr*`, `aquamarine`, `quickshell`, `foot`, `uwsm`,
-    `efl`, `wl-clipboard`, `ffmpeg`, `xdg-terminal-exec`, `gum`, and `sway`;
-    `slowhp` bare-Arch `0.7.16` Test proved zero legacy packages. Remaining:
-    remove the legacy packages on `toughbook` and `bosgame` one step at a time
-    with Fred's approval and a recorded Snapper rollback point. Northern
-    Torch must build and run without FFmpeg on clean Arch. Hosts can retain
-    FFmpeg for applications that depend on it.
+    the fleet (Done — 0.7.27):** Post-cleanup verification passed on three
+    hosts. The clean Arch build ran without FFmpeg. Hosts retained FFmpeg
+    where installed applications require it.
 17. **Verify clean builds, fleet-wide operation, and Northern Torch
-    closure (Open — awaits M9, M16, and Release word):**
-    Confirm all component suites, `tam grow verify`, and `tam-desktop-test`
-    pass across all three fleet hosts. Verify the clean Arch delivery has no
-    legacy runtime or build dependencies, then release Northern Torch on Fred's word.
+    closure (Done — 0.7.27):** The pinned suites passed. The installed
+    delivery passed Grow verification and all seven desktop battery phases
+    on three hosts. Fred accepted the delivery after daily use and separately
+    authorized its release.
 
 ## Acceptance
 
@@ -156,8 +148,7 @@ rootstock; Alpine and Void move to 0.10 and session locking to 0.9.
   Snapper rollback points before login or package-removal steps and the
   `0.6.42` KBN WB recovery anchor.
 
-## Open points
+## Deferred to Newport Beauty
 
-- M9 physical checklist on the final Test candidate on `bosgame` and a laptop.
-- M16 per-step legacy package removal on `toughbook` and `bosgame` with
-  Snapper rollback points, followed by M17 Release on Fred's word.
+Session locking, Mirror mode and live theme improvements, and the remaining
+laptop-specific workflows are tracked for 0.9.

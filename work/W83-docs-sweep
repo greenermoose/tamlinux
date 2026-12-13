@@ -5,7 +5,7 @@ Harness: Claude Code 2.1.337
 Model: claude-opus-5-5
 
 Prompt:
-  "Do a sweep through the docs in tamlinux and tamlinux-private. Fix
+  "Do a sweep through the docs in tamlinux and [redacted: private repository]. Fix
   errors and bring it up to date so other agents can rely on what they
   find when they read the docs in those repos. Consider how to prune or
   move things into sub-folders. I like to remove cruft from checkouts and
@@ -27,6 +27,6 @@ Summary:
   WHATNOW up to date, and added README-notes and README-deliveries.
 
 Verification:
-  tamlinux-private's tools/check-links reports no broken links outside
+  The link checker reports no broken links outside
   scratch/ (the 564 in scratch/source-install come from a disposable
   checkout that is not tracked).

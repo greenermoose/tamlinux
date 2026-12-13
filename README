@@ -30,8 +30,8 @@ Note: This repository is an explainer, not an installer.
   Follows the tam-idol 1.5.1 standard.
 
   Status
-  Latest release: 0.6.42 KBN WB. Northern Torch is closing at 0.7.27 (final
-  0.7.x release). Bear Swamp (0.8.0) preparation has started.
+  Latest release: 0.7.27 Northern Torch. Bear Swamp (0.8.0) preparation
+  has started.
 
 
 WHAT TAMLINUX IS
@@ -49,7 +49,7 @@ Tam can mean tamarack, total addressable market, the absolute max, or teaching
 and making. Like the tamarack's needles, Tamlinux sheds old packages to make
 room for new so the project can continually improve.
 
-Northern Torch 0.7 closes at 0.7.27 on Arch Linux. Bear Swamp 0.8 (now in
+Northern Torch 0.7 was released at 0.7.27 on Arch Linux. Bear Swamp 0.8 (now in
 preparation) establishes a smooth, repeatable Arch installation process on
 older Mac laptops plus isolated macOS and Windows container targets. The
 roadmap then sequences session locking and voice, additional rootstocks,

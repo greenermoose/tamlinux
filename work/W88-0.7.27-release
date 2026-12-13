@@ -1,0 +1,27 @@
+W88 NORTHERN TORCH RELEASE
+
+Date: 2026-12-13
+AI harness: Codex 0.177.4
+AI model: gpt-6.2-sol
+Continues: W87
+
+GUIDANCE
+
+  Fred: "Finish the suite evidence."
+  Fred: "Release Tamlinux 0.7.27"
+
+DONE
+
+  - Verified the pinned suites and bound daily-use acceptance to bfd809e.
+  - Published Tamlinux 0.7.27 and verified the release and all four tags.
+  - Closed PH03 and updated the roadmap.
+  - Redacted private repository references in an earlier work record.
+
+FAILED
+
+  - The first compositor suite run lacked the retired fixture library.
+    The rerun used the signed Arch package in a scratch directory.
+
+HANDOFF
+
+  Continue Bear Swamp preparation from P34.

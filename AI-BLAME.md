@@ -881,3 +881,5 @@ Candidate 0.6.29: [source selection](work/history/0.6.29-candidate-selection.md)
 Candidate 0.6.30: [source selection](work/history/0.6.30-candidate-selection.md).
 
 2026-12-12: Codex CLI `0.177.3` (`gpt-6.2-sol`) pins and builds the 0.7.27 source delivery. [Record](work/W87-0.7.27-delivery).
+
+2026-12-13: Codex CLI `0.177.4` (`gpt-6.2-sol`) verifies and publishes the accepted Northern Torch 0.7.27 delivery. [Record](work/W88-0.7.27-release).
