@@ -146,7 +146,7 @@ rootstock; Alpine and Void move to 0.10 and session locking to 0.9.
 
 - Hardware display/resume regressions on physical GPUs; mitigated by
   Snapper rollback points before login or package-removal steps and the
-  `0.6.42` KBN WB recovery anchor.
+  `0.7.27` Northern Torch recovery anchor.
 
 ## Deferred to Newport Beauty
 

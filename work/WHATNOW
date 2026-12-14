@@ -1,8 +1,11 @@
 WHATNOW
 
-Updated: 2026-12-13, with W88
+Updated: 2026-12-14, with W89
 
 STATE
+
+  Retired 26 obsolete delivery records and the bundle migration plan.
+  Verified that the two supported delivery files are unchanged.
 
   Northern Torch is complete at 0.7.27. The tested delivery bfd809e is on
   main and all four release tags resolve to it. PH03 is closed (W88).

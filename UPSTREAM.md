@@ -4,7 +4,7 @@ Tamlinux 0.x began on [Omarchy](https://github.com/omacom/omarchy). Gate A
 closed with released **0.4.8** (2026-10-22): the workstation no longer depends
 on Omarchy packages or servers. Northern Torch 0.7 runs on Arch Linux with
 Tamlinux's own compositor and desktop (tam-pane and tam-dock); Hyprland and
-Quickshell remain only in the 0.6.42 rollback. The public
+Quickshell are retired. The public
 [README](README) credits Arch rolling updates, AntiX's hardware
 longevity focus, Nix atomic rollbacks, and modern desktop ideas from Wayland,
 River, Hyprland, Quickshell, and Omarchy as technical inspirations. These are

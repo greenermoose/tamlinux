@@ -60,7 +60,12 @@ time (D156):
    battery.
 
 The undo script switches back to the previous manifest; the snapshot covers
-anything outside it. The rollback floor is the released 0.6.42.
+anything outside it. The recovery floor is 0.7.27.
+Keep its verified manifest, integration files and runtime alongside the
+current and previous versions. Check the anchor with `tam grow status`
+before an upgrade. The default rollback selects the previous version.
+Use the full retained anchor digest with `tam grow rollback --digest`
+for a direct return to 0.7.27 after checking settings and native packages.
 
 | Installed interface | Location |
 | --- | --- |

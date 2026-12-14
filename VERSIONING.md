@@ -28,8 +28,7 @@ prepared.
   version.
 
 Released so far: **0.4.8** (Gate A, Omarchy removed), **0.5.12** (Blue
-Sparkler) and **0.6.42** (KBN WB, the last Hyprland release and the current
-rollback floor). Northern Torch **0.7** released at **0.7.27**, and Bear
+Sparkler) and **0.6.42** (KBN WB, the last Hyprland release). Northern Torch **0.7** released at **0.7.27**, the rollback floor, and Bear
 Swamp **0.8** is underway (**0.8.0** done). The goals for each minor version are
 in [ROADMAP.md](ROADMAP.md). Versions before 0.4.5 used other numbering
 schemes; [`CHANGELOG.md`](CHANGELOG.md) and Git keep that history.
