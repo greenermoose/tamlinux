@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.8.0]
+
+- Start the `0.8` **Bear Swamp** cultivar series (`VERSION`, `CULTIVAR`, `rootstocks.json`, `dependencies.json`, and `plans/P34-bear-swamp.md`).
+- Update `tam-bud` (`0.81.0 (0.161.1)`, `8aab247`) with the HTML template system for generated Guide views and Bear Swamp `0.8.0` cultivar test coverage.
+- Update `tam-stem` (`3d2e691`) with the D294 cultivar validation table for Bear Swamp `0.8.0`.
+- Update `tam-pane` (`1849b7e`) and `tam-twig` (`4735397`) with Bear Swamp `0.8.0` preparation notes (`tam-alot` stays pinned at `3a14604` to match `tam-bud/source-build.json`).
+
 ## [0.7.27]
 
 - Isolate the tam-stem font checks from the workstation's font settings.

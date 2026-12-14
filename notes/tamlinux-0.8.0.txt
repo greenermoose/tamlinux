@@ -1,0 +1,7 @@
+Tamlinux 0.8.0 version notes
+
+Changes since Tamlinux 0.7.27 (first Bear Swamp 0.8 candidate).
+
+- Start the 0.8 Bear Swamp cultivar series (VERSION, CULTIVAR, rootstocks.json, dependencies.json, P34).
+- Include tam-bud 0.81.0 (0.161.1) with the HTML template system for generated Guide views and Bear Swamp cultivar tests.
+- Update tam-stem cultivar validation to D294 for Bear Swamp 0.8.0.
