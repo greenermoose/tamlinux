@@ -1,9 +1,10 @@
 # P35 — Shrinking Bear Swamp's ecosystem dependencies
 
-- **Status:** Phase 1 in progress (2026-12-14): steps 1 (json-c),
-  2 (libarchive), 3 (libdrm), 4 (wayland-protocols) and 5
-  (libxkbcommon) done; step 6 remains. Audit done 2026-12-14 against
-  `dependencies.json` as of Bear Swamp `0.8.0` (45 packages).
+- **Status:** Phase 1 complete (2026-12-14): steps 1 (json-c),
+  2 (libarchive), 3 (libdrm), 4 (wayland-protocols), 5 (libxkbcommon)
+  and 6 (libcpuid) done; Bear Swamp declares 39 packages. Audit done
+  2026-12-14 against `dependencies.json` as of Bear Swamp `0.8.0`
+  (45 packages).
 - **Kind:** Supporting plan for PH04 ([P34](P34-bear-swamp.md)).
 - **Target:** 45 packages to 39 after phase 1 and 33 after phase 2.
 
