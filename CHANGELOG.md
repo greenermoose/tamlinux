@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.8.2]
+
+- Update `tam-bud` (`0.84.0 (0.163.1)`, `c16e992`) with Grow source acquisition and verification across Internet, Ethernet SSH local link, and disconnected removable media (`fetch`, `check-sources`, `pack-media`, `serve`) plus guided `make` / `make install` installation (`tam grow guide`), bare-rootstock static LuaJIT module staging, safe cancellation, step-specific recovery guidance, optional `--essential-only` build without Volume 1, and synchronized Volume 0 / `docs/install-help.txt` documentation.
+
 ## [0.8.0]
 
 - Start the `0.8` **Bear Swamp** cultivar series (`VERSION`, `CULTIVAR`, `rootstocks.json`, `dependencies.json`, and `plans/P34-bear-swamp.md`).
