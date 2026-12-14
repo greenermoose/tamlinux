@@ -19,7 +19,6 @@
             ],
             "build_libraries": [
               "dbus",
-              "libdrm",
               "systemd-libs",
               "libcpuid",
               "ncurses",
@@ -70,8 +69,7 @@
             "tam-pane": [
               "mesa",
               "libglvnd",
-              "libinput",
-              "libdrm"
+              "libinput"
             ],
             "tam-twig": [
               "glib2",
@@ -103,7 +101,6 @@
             ],
             "build_libraries": [
               "dbus",
-              "libdrm",
               "systemd-libs",
               "libcpuid",
               "ncurses",
@@ -154,8 +151,7 @@
             "tam-pane": [
               "mesa",
               "libglvnd",
-              "libinput",
-              "libdrm"
+              "libinput"
             ],
             "tam-twig": [
               "glib2",

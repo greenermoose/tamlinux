@@ -1,8 +1,7 @@
 # P35 — Shrinking Bear Swamp's ecosystem dependencies
 
-- **Status:** Phase 1 in progress (2026-12-14): steps 1 (json-c) and
-  2 (libarchive) done; steps 3–6 remain. Audit done 2026-12-14 against
-  `dependencies.json`
+- **Status:** Phase 1 in progress (2026-12-14): steps 1 (json-c),
+  2 (libarchive) and 3 (libdrm) done; steps 4–6 remain. Audit done
   as of Bear Swamp `0.8.0` (45 packages).
 - **Kind:** Supporting plan for PH04 ([P34](P34-bear-swamp.md)).
 - **Target:** 45 packages to 39 after phase 1 and 33 after phase 2.
