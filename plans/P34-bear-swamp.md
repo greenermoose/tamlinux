@@ -1,40 +1,85 @@
-# P34: Bear Swamp — Smooth installation on older Mac hardware and container targets
+# P34 — Guided installation across computers
 
 - **Phase:** PH04
 - **Status:** Active (`0.8.0` M1 done; `0.8.1` M2 next on `dev`). Northern Torch released at `0.7.27`.
 - **Versions:** 0.8.0 to 0.8.7 (or the final accepted 0.8.x candidate).
 
-## Goal
+## Goal approved 2026-12-14
 
-Establish a smooth, repeatable way to install Tamlinux on older Mac hardware from an idol host over SSH, covering clean, bare-rootstock, and in-place Arch installs across a four-Mac 2012–2013 Intel laptop fleet (`MacBookPro9,2` ×2, `MacBookAir6,1`, `MacBookPro11,3`), plus isolated macOS and Windows container targets that leave their host operating systems untouched.
+Start with a bootable Linux rootstock. Obtain the small `tam-bud` checkout
+and its build prerequisites. From that directory run `make`, then
+`make install`. The bud should inspect the computer, explain what it found,
+guide the user through installation and verify the result. Ask for explicit
+confirmation before changing the system. This is the 0.8.x goal. Today
+plain `make install` in tam-bud installs a development command and Guide.
 
-Booting a target (`idolator`) from a stock installation image to a compatible Arch rootstock belongs to the rootstock tooling. Bear Swamp starts once the idolator reaches a compatible rootstock and connects to the idol host over SSH (Ethernet normally, USB-Ethernet or USB-cable fallback where Ethernet is absent).
+The first three installations were on computers that previously ran Windows.
+Four older Intel Macs are the next test of the same process. Stock media
+and initial Linux setup belong to the distribution. Help must still cover
+problems that prevent the bud from starting.
+
+Bear Swamp targets Arch Linux on x86_64. Keep package installation and
+service management specific to the rootstock. Alpine with OpenRC and Void
+with runit are scheduled for initial trials in 0.10.
+
+## Obtaining the installation materials
+
+A person installing alone can fetch public repositories and native
+packages over the Internet. At an install fest a nearby computer can
+supply the same material over a direct link or on removable media.
+The latter must work with every target network interface unavailable.
+Include the bud itself, build tools, pinned public Git sources, package
+metadata, dependencies, required firmware and offline instructions.
+Check availability and integrity before installation. Explain missing
+items and how to retry without silently going online. No private checkout,
+personal credentials, AI assistant or running Tamlinux desktop is required.
+
+Choose the source independently of the installation type. Exercise clean,
+bare-rootstock and in-place installs across the hardware trials. SSH with
+a local mirror is one useful direct-link option.
+
+Use the public rootstock registry and dependency lists here, the selected
+delivery and component pins. The [bud plan](https://github.com/greenermoose/tam-bud/blob/dev/docs/plans/bear-swamp.md)
+owns the user workflow and [offline help](https://github.com/greenermoose/tam-bud/blob/dev/docs/install-help.txt).
+
+Record each new installation blocker when encountered. Give the visible
+symptoms, affected hardware and stage, checks possible with the supplied
+materials, known facts and remaining uncertainty. Explain tested remedies,
+untested options, when to stop and how to retry. Say when no workaround
+is known. Keep equivalent help in the essential Guide and plain text
+readable on a nearby computer before the target boots.
+
+A reproducible hardware stop can close an individual assessment after
+Fred reviews and accepts the evidence. Keep the machine unsupported until
+it passes installation and operational checks. Missing materials, software
+defects and untested routes remain open. Each route needs a successful
+installation on working hardware.
 
 ## Versions and milestones
 
 | Version | Milestone | Summary | Status |
 | --- | --- | --- | --- |
-| **0.8.0** | **M1 — Bear Swamp baseline & four-Mac inventory** | Land D294 cultivar metadata (`tam-stem`, `rootstocks.json`, `dependencies.json`), flip `VERSION`/`CULTIVAR` to `0.8.0 Bear Swamp` after `0.7.27` Release, prove `0.8.0` builds and verifies on the idol host, and inventory all four 2012–2013 Intel Macs (CPU, GPU, RAM, storage, Wi-Fi/Ethernet, display, condition; no serial numbers). | Done (2026-12-13, Run) |
-| **0.8.1** | **M2 — Idol-to-idolator SSH transport (Ethernet & USB)** | Standardize key-only SSH and offline mirror/Git reverse tunnels (`127.0.0.1:8079` HTTP, `127.0.0.1:9418` Git) over built-in Ethernet (`MacBookPro9,2`) and USB-Ethernet / USB-cable transport for Ethernet-less Macs (`MacBookAir6,1`, `MacBookPro11,3`). | Planned |
-| **0.8.2** | **M3 — `MacBookPro9,2` pilot Grow & Mac hardware enablement** | Grow Bear Swamp onto the pilot 13" Mid-2012 MacBook Pro (`MacBookPro9,2`) over SSH, prove `tam-pane` on Intel HD 4000 (`crocus`), and verify `hid_apple` function keys, `libinput` trackpad, display/keyboard backlight, Cirrus audio (`snd_hda_intel`), `mbpfan` thermals, and suspend/resume (`ACPI wakeup`). | Planned |
-| **0.8.3** | **M4 — Stump-cut safety & repeatable idol-side scripts** | Ensure `tam chop` and idol-side scripts preserve critical Mac connectivity packages/firmware (e.g. `b43-firmware` / Ethernet+SSH), iterate with stump cuts and full wipes on expendable hosts to reduce script size and install time, and record lessons. | Planned |
-| **0.8.4** | **M5 — Multi-Mac breadth (`MacBookAir6,1` & `MacBookPro11,3`)** | Extend idol-side scripts and hardware profiles to the 11" Mid-2013 MacBook Air (USB transport, 1366×768 `tam-twig` layout, `BCM4360` Wi-Fi) and 15" Late-2013 Retina MacBook Pro (2880×1800 HiDPI scaling in `tam-pane`, dual-GPU Intel Iris Pro 5200 + NVIDIA GT 750M mux/power handling, `BCM4360` Wi-Fi), covering clean, bare-rootstock, and in-place installs. | Planned |
-| **0.8.5** | **M6 — Mac install diagnostics & offline Guide** | Add Apple hardware detection and actionable preflight hints to `tam look` and `tam grow preflight` (Broadcom Wi-Fi/firmware, `applesmc`/`mbpfan`, `hid_apple`, dual-GPU state) and publish concise Mac installation guides in `tam-alot`. | Planned |
-| **0.8.6** | **M7 — Isolated macOS & Windows container targets** | Develop isolated container installs for one macOS target and one Windows target (referencing Omarchy only for design comparison, zero Omarchy packages or servers), verifying neither disturbs its host OS. | Planned |
-| **0.8.7** | **M8 — Bear Swamp fleet acceptance & Release** | Pass all pinned suites, `tam grow verify`, `tam-desktop-test`, and physical checks across the approved bare-metal and container targets, then promote through Fred's separate Test, Run, and Release words. | Planned |
+| **0.8.0** | **M1 — Bear Swamp baseline & four-Mac inventory** | Land cultivar metadata (`tam-stem`, `rootstocks.json`, `dependencies.json`), flip `VERSION`/`CULTIVAR` to `0.8.0 Bear Swamp` after `0.7.27` Release, prove `0.8.0` builds and verifies on the idol host, and inventory all four 2012–2013 Intel Macs (CPU, GPU, RAM, storage, Wi-Fi/Ethernet, display, condition; no serial numbers). | Done (2026-12-13, Run) |
+| **0.8.1** | M2 — Source access | Verify Internet downloads, local Ethernet and USB networking, and fully disconnected removable media. | Planned |
+| **0.8.2** | M3 — Guided installation | Prove the confirmed Make workflow on the MacBookPro9,2 pilot and verify graphics, input, power, sound and suspend. | Planned |
+| **0.8.3** | M4 — Repeatable installation | Protect connectivity during stump cuts. Measure manual steps and time across clean, bare-rootstock and in-place installs. | Planned |
+| **0.8.4** | M5 — Hardware breadth | Exercise existing PCs, MacBookAir6,1 and MacBookPro11,3. Verify each model independently. | Planned |
+| **0.8.5** | M6 — Diagnostics and offline help | Match probes to hardware and cover every blocker in Volume 0 and plain text. | Planned |
+| **0.8.6** | M7 — Isolated containers | Run on macOS and Windows without changing the host systems. | Planned |
+| **0.8.7** | M8 — Acceptance and Release | Prove the full experience on one final 0.8.x candidate, with separate stage decisions. | Planned |
 
 ## Acceptance gates
 
 Each milestone is gated by explicit **Measured** (command/test output), **Observed** (recorded physical trial with journal boot IDs), and **Fred** (explicit approval) checks:
 
 - **0.8.0 (M1):** `tam-stem` product-install tests pass for `0.8.0 Bear Swamp`; `tam-bud` Grow preflight accepts `Bear Swamp` from `rootstocks.json` and `dependencies.json`; `0.8.0` builds and passes `tam grow verify` and `tam-desktop-test` on the idol host; all four Macs are inventoried with zero serial numbers recorded; Fred approves target hosts and install cases.
-- **0.8.1 (M2):** Key-only SSH succeeds over Ethernet (`MacBookPro9,2`) and USB transport (`MacBookAir6,1` or `MacBookPro11,3`); `curl http://127.0.0.1:8079/pkg/core.db` and `git ls-remote git://127.0.0.1:9418/tamlinux` pass through `ssh -R` with `ExitOnForwardFailure=yes`; transient systemd user units start and stop cleanly.
-- **0.8.2 (M3):** `/usr/bin/tam --version` reports `Tamlinux cultivar Bear Swamp 0.8.x`, `tam grow verify` and `tam-desktop-test` pass 7/7 on the pilot `MacBookPro9,2`; physical login proves `tam-pane` on Intel HD 4000 (`crocus`), `hid_apple`, `libinput` trackpad, backlight, PipeWire audio, `mbpfan` thermals, and suspend/resume.
+- **0.8.1 (M2):** From empty caches verify all pins, native packages and bootstrap inputs over the Internet and again from removable media with networking disabled. Interrupt a transfer and reject a missing or damaged input with retry guidance. Key-only SSH succeeds over Ethernet (`MacBookPro9,2`) and USB transport (`MacBookAir6,1` or `MacBookPro11,3`); `curl http://127.0.0.1:8079/pkg/core.db` and `git ls-remote git://127.0.0.1:9418/tamlinux` pass through `ssh -R` with `ExitOnForwardFailure=yes`; transient systemd user units start and stop cleanly.
+- **0.8.2 (M3):** Using only public instructions, demonstrate preflight, change preview, cancellation without system changes, confirmed installation and recovery guidance. `/usr/bin/tam --version` reports `Tamlinux cultivar Bear Swamp 0.8.x`, `tam grow verify` and `tam-desktop-test` pass 7/7 on the pilot `MacBookPro9,2`; physical login proves `tam-pane` on Intel HD 4000 (`crocus`), `hid_apple`, `libinput` trackpad, backlight, PipeWire audio, `mbpfan` thermals, and suspend/resume.
 - **0.8.3 (M4):** `tam chop` preserves Mac connectivity packages and re-grows Bear Swamp cleanly over SSH; at least one stump-cut cycle and one clean-install cycle pass on expendable hosts with rollback points recorded and script size/install time measured; Fred approves each destructive target before execution.
-- **0.8.4 (M5):** `tam grow verify` and `tam-desktop-test` pass on `MacBookAir6,1` and `MacBookPro11,3`, with physical verification of USB transport, `BCM4360` Wi-Fi, 1366×768 dock layout, 2880×1800 HiDPI scaling, dual-GPU handling, audio, backlight, `mbpfan`, and suspend/resume.
-- **0.8.5 (M6):** `tam look` and `tam grow preflight` Apple-hardware probes pass unit tests and match real Mac hardware; `tam-alot` corpus builds and lints cleanly with the new Mac installation guides.
+- **0.8.4 (M5):** Recheck the three existing PC installations. `tam grow verify` and `tam-desktop-test` pass on `MacBookAir6,1` and `MacBookPro11,3`, with physical verification of USB transport, `BCM4360` Wi-Fi, 1366×768 dock layout, 2880×1800 HiDPI scaling, dual-GPU handling, audio, backlight, `mbpfan`, and suspend/resume.
+- **0.8.5 (M6):** Fixture tests and physical checks agree for networking, storage, Broadcom firmware, Apple input, cooling and dual GPUs. A user can explain each stop and next action offline with Volume 0 alone or the plain-text copy before boot. Begin entries at discovery, including the observed SATA stall and missing BCM4360 interface.
 - **0.8.6 (M7):** Bear Swamp builds and runs inside isolated macOS and Windows containers with `/usr/bin/tam --version` and core CLI checks passing, and zero host OS files, boot settings, or services disturbed.
-- **0.8.7 (M8):** All pinned component suites, installed verification, and physical workflows pass across the approved fleet; Fred issues separate Test, Run, and Release words for the exact final candidate.
+- **0.8.7 (M8):** Complete an installation by each source path using only the provided instructions. Review any unsupported hardware separately. All pinned component suites, installed verification, and physical workflows pass across the approved fleet; Fred issues separate Test, Run, and Release words for the exact final candidate.
 
 ## Dependencies
 

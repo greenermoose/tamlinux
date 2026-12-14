@@ -25,6 +25,8 @@ Run promotes a tested delivery without rebuilding it.
 
 ## Build with Grow
 
+The [Bear Swamp plan](../plans/P34-bear-swamp.md) extends source access to independent Internet and offline media installs with the same pins and checks.
+
 On the idol host, `tam-bud`'s Grow (`grow/main.lua`, through `make
 grow-preflight grow-deps grow-build grow-delivery` or `tam grow`) checks out
 the pinned revisions, checks the rootstock prerequisites declared in

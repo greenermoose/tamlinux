@@ -17,8 +17,12 @@ To make the architecture intuitive, maintainable, and decoupled, Tamlinux uses a
                            │ runs
 ┌──────────────────────────▼─────────────────────────────┐
 │                      ROOTSTOCK                         │
-│   Base OS: Arch Linux, Void Linux, Windows, macOS, …   │
-│   (Target: minimal Void + runit + XBPS + Btrfs)        │
+│   Linux distribution (Arch today)                      │
+└──────────────────────────┬─────────────────────────────┘
+                           │ hosts
+┌──────────────────────────▼─────────────────────────────┐
+│                        BUD                             │
+│   tam-bud: inspection, help and installation           │
 └──────────────────────────┬─────────────────────────────┘
                            │ grows
 ┌──────────────────────────▼─────────────────────────────┐
@@ -41,7 +45,7 @@ To make the architecture intuitive, maintainable, and decoupled, Tamlinux uses a
 In horticulture, growing a prized tree rarely involves scattering wild seeds into unconditioned soil. A master gardener uses a deliberate, tiered approach:
 
 1. **The Host (Physical Hardware):** The physical computer (CPU, RAM, storage, displays, and power) on which the base operating system is installed.
-2. **The Rootstock (Base Operating System):** The base operating system installed on the host—such as Arch Linux, Void Linux, Windows, or macOS. In horticulture, the rootstock is the hardy root system and lower stem that handles mineral uptake and physical stability.
+2. **The Rootstock (Base Operating System):** The base operating system installed on the host—currently Arch Linux. Windows and macOS host isolated container trials. See the [installation plan](../plans/P34-bear-swamp.md) for future Linux bases. In horticulture, the rootstock is the hardy root system and lower stem that handles mineral uptake and physical stability.
 3. **The Bud (Initial Minimal Tamlinux Package):** The compact, initial Tamlinux package installed on the rootstock (currently `tam-bud`). Like a bud inserted in bud grafting, it is used to install ("grow") the rest of the Tamlinux scion.
 4. **The Scion (Tamlinux Software):** The Tamlinux software that installs on a rootstock—its window manager, shell, commands, themes, and offline `tam` guide.
 5. **The Cultivar (Major + Minor Version):** Each major + minor version of Tamlinux (such as `0.6` **KBN WB** or `0.7`), named from tamarack tree varieties.

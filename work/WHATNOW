@@ -1,8 +1,13 @@
 WHATNOW
 
-Updated: 2026-12-14, with W89
+Updated: 2026-12-14, with W90
 
 STATE
+
+  Tamlinux 0.8.0 baseline and four-Mac inventory complete. Three Macs
+  are active, one deferred after a storage stall. Document each new
+  blocker in Volume 0 and docs/install-help.txt in tam-bud. The guided
+  Make workflow is planned for 0.8.x.
 
   Retired 26 obsolete delivery records and the bundle migration plan.
   Verified that the two supported delivery files are unchanged.
@@ -16,8 +21,9 @@ STATE
 
 NEXT
 
-  1. Continue Bear Swamp 0.8.0 preparation under P34 and inventory the
-     four Mac laptops before choosing installation targets.
+  1. Follow plans/P34-bear-swamp.md for 0.8.1.
+     Prove source access from a bare Arch console over the Internet,
+     a direct local link and removable media with networking disabled.
 
 WAITING FOR FRED
 
