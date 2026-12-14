@@ -1,7 +1,7 @@
 # P34: Bear Swamp — Smooth installation on older Mac hardware and container targets
 
 - **Phase:** PH04
-- **Status:** Active on `dev` (`0.8.0 Bear Swamp`). Northern Torch released at `0.7.27`.
+- **Status:** Active (`0.8.0` M1 done; `0.8.1` M2 next on `dev`). Northern Torch released at `0.7.27`.
 - **Versions:** 0.8.0 to 0.8.7 (or the final accepted 0.8.x candidate).
 
 ## Goal
@@ -14,7 +14,7 @@ Booting a target (`idolator`) from a stock installation image to a compatible Ar
 
 | Version | Milestone | Summary | Status |
 | --- | --- | --- | --- |
-| **0.8.0** | **M1 — Bear Swamp baseline & four-Mac inventory** | Land D294 cultivar metadata (`tam-stem`, `rootstocks.json`, `dependencies.json`), flip `VERSION`/`CULTIVAR` to `0.8.0 Bear Swamp` after `0.7.27` Release, prove `0.8.0` builds and verifies on the idol host, and inventory all four 2012–2013 Intel Macs (CPU, GPU, RAM, storage, Wi-Fi/Ethernet, display, condition; no serial numbers). | In prep |
+| **0.8.0** | **M1 — Bear Swamp baseline & four-Mac inventory** | Land D294 cultivar metadata (`tam-stem`, `rootstocks.json`, `dependencies.json`), flip `VERSION`/`CULTIVAR` to `0.8.0 Bear Swamp` after `0.7.27` Release, prove `0.8.0` builds and verifies on the idol host, and inventory all four 2012–2013 Intel Macs (CPU, GPU, RAM, storage, Wi-Fi/Ethernet, display, condition; no serial numbers). | Done (2026-12-13, Run) |
 | **0.8.1** | **M2 — Idol-to-idolator SSH transport (Ethernet & USB)** | Standardize key-only SSH and offline mirror/Git reverse tunnels (`127.0.0.1:8079` HTTP, `127.0.0.1:9418` Git) over built-in Ethernet (`MacBookPro9,2`) and USB-Ethernet / USB-cable transport for Ethernet-less Macs (`MacBookAir6,1`, `MacBookPro11,3`). | Planned |
 | **0.8.2** | **M3 — `MacBookPro9,2` pilot Grow & Mac hardware enablement** | Grow Bear Swamp onto the pilot 13" Mid-2012 MacBook Pro (`MacBookPro9,2`) over SSH, prove `tam-pane` on Intel HD 4000 (`crocus`), and verify `hid_apple` function keys, `libinput` trackpad, display/keyboard backlight, Cirrus audio (`snd_hda_intel`), `mbpfan` thermals, and suspend/resume (`ACPI wakeup`). | Planned |
 | **0.8.3** | **M4 — Stump-cut safety & repeatable idol-side scripts** | Ensure `tam chop` and idol-side scripts preserve critical Mac connectivity packages/firmware (e.g. `b43-firmware` / Ethernet+SSH), iterate with stump cuts and full wipes on expendable hosts to reduce script size and install time, and record lessons. | Planned |
@@ -48,5 +48,5 @@ Bear Swamp targets the `arch-systemd` (`x86_64`) rootstock only (`rootstocks.jso
 
 ## Open points
 
-- Exact RAM, storage, and hardware condition of the three remaining Macs (to be recorded during M1 live inventory).
+- USB-Ethernet / Thunderbolt-Ethernet adapter details for the Ethernet-less Mac targets (`MacBookAir6,1` and `MacBookPro11,3`) in M2.
 - Container runtime and isolation mechanism for the macOS and Windows targets in M7.
