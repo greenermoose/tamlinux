@@ -56,7 +56,6 @@
           "sudo",
           "polkit",
           "git",
-          "python",
           "curl",
           "nano",
           "vi",

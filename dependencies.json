@@ -15,8 +15,7 @@
               "git",
               "luajit",
               "make",
-              "pkgconf",
-              "python"
+              "pkgconf"
             ],
             "build_libraries": [
               "dbus",
@@ -103,8 +102,7 @@
               "git",
               "luajit",
               "make",
-              "pkgconf",
-              "python"
+              "pkgconf"
             ],
             "build_libraries": [
               "dbus",
