@@ -8,7 +8,7 @@ as defined in [`VERSIONING.md`](VERSIONING.md).
 
 ## [0.8.2]
 
-- Update `tam-bud` (`0.84.1 (0.163.1)`, `1001af9`) with Grow source acquisition and verification across Internet, Ethernet SSH local link, and disconnected removable media (`fetch`, `check-sources`, `pack-media`, `serve`) plus guided `make` / `make install` installation (`tam grow guide`), bare-rootstock static LuaJIT module staging and `LUA_PATH` export, safe cancellation, step-specific recovery guidance, optional `--essential-only` build without Volume 1, and synchronized Volume 0 / `docs/install-help.txt` documentation.
+- Update `tam-bud` (`0.84.2 (0.163.1)`, `4e30802`) with Grow source acquisition and verification across Internet, Ethernet SSH local link, and disconnected removable media (`fetch`, `check-sources`, `pack-media`, `serve`) plus guided `make` / `make install` installation (`tam grow guide`), bare-rootstock static LuaJIT module staging and `LUA_PATH` export, safe cancellation, step-specific recovery guidance, optional `--essential-only` build without Volume 1, and synchronized Volume 0 / `docs/install-help.txt` documentation.
 
 ## [0.8.0]
 
