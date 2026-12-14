@@ -8,7 +8,7 @@ as defined in [`VERSIONING.md`](VERSIONING.md).
 
 ## [0.8.2]
 
-- Update `libtam` (`0.30.0`, `bfddb3d`), `tam-alot` (`05f1620`), and `tam-bud` (`0.84.2 (0.163.1)`, `365d965`) onto the shared `tam.*` LuaJIT modules, with Grow source acquisition and verification across Internet, Ethernet SSH local link, and disconnected removable media (`fetch`, `check-sources`, `pack-media`, `serve`) plus guided `make` / `make install` installation (`tam grow guide`), bare-rootstock static LuaJIT module staging and `LUA_PATH` export, safe cancellation, step-specific recovery guidance, optional `--essential-only` build without Volume 1, and synchronized Volume 0 / `docs/install-help.txt` documentation.
+- Update `libtam` (`0.30.0`, `bfddb3d`), `tam-alot` (`05f1620`), and `tam-bud` (`0.84.3 (0.163.1)`, `a046481`) onto the shared `tam.*` LuaJIT modules, with Grow source acquisition and verification across Internet, Ethernet SSH local link, and disconnected removable media (`fetch`, `check-sources`, `pack-media`, `serve`) plus guided `make` / `make install` installation (`tam grow guide`), bare-rootstock static LuaJIT module staging, `LUA_PATH` export, and cultivar `/usr/share/tamlinux/lua` staging, safe cancellation, step-specific recovery guidance, optional `--essential-only` build without Volume 1, and synchronized Volume 0 / `docs/install-help.txt` documentation.
 
 ## [0.8.0]
 
