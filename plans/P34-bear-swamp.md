@@ -60,7 +60,7 @@ installation on working hardware.
 | Version | Milestone | Summary | Status |
 | --- | --- | --- | --- |
 | **0.8.0** | **M1 — Bear Swamp baseline & four-Mac inventory** | Land cultivar metadata (`tam-stem`, `rootstocks.json`, `dependencies.json`), flip `VERSION`/`CULTIVAR` to `0.8.0 Bear Swamp` after `0.7.27` Release, prove `0.8.0` builds and verifies on the idol host, and inventory all four 2012–2013 Intel Macs (CPU, GPU, RAM, storage, Wi-Fi/Ethernet, display, condition; no serial numbers). | Done (2026-12-13, Run) |
-| **0.8.1** | M2 — Source access | Verify Internet downloads, local Ethernet and USB networking, and fully disconnected removable media. | Planned |
+| **0.8.1** | M2 — Source access | Verify Internet downloads, local Ethernet SSH networking, and fully disconnected removable media (USB networking deferred to 0.8.4 / M5). | Planned |
 | **0.8.2** | M3 — Guided installation | Prove the confirmed Make workflow on the MacBookPro9,2 pilot and verify graphics, input, power, sound and suspend. | Planned |
 | **0.8.3** | M4 — Repeatable installation | Protect connectivity during stump cuts. Measure manual steps and time across clean, bare-rootstock and in-place installs. | Planned |
 | **0.8.4** | M5 — Hardware breadth | Exercise existing PCs, MacBookAir6,1 and MacBookPro11,3. Verify each model independently. | Planned |
@@ -73,7 +73,7 @@ installation on working hardware.
 Each milestone is gated by explicit **Measured** (command/test output), **Observed** (recorded physical trial with journal boot IDs), and **Fred** (explicit approval) checks:
 
 - **0.8.0 (M1):** `tam-stem` product-install tests pass for `0.8.0 Bear Swamp`; `tam-bud` Grow preflight accepts `Bear Swamp` from `rootstocks.json` and `dependencies.json`; `0.8.0` builds and passes `tam grow verify` and `tam-desktop-test` on the idol host; all four Macs are inventoried with zero serial numbers recorded; Fred approves target hosts and install cases.
-- **0.8.1 (M2):** From empty caches verify all pins, native packages and bootstrap inputs over the Internet and again from removable media with networking disabled. Interrupt a transfer and reject a missing or damaged input with retry guidance. Key-only SSH succeeds over Ethernet (`MacBookPro9,2`) and USB transport (`MacBookAir6,1` or `MacBookPro11,3`); `curl http://127.0.0.1:8079/pkg/core.db` and `git ls-remote git://127.0.0.1:9418/tamlinux` pass through `ssh -R` with `ExitOnForwardFailure=yes`; transient systemd user units start and stop cleanly.
+- **0.8.1 (M2):** From empty caches verify all pins, native packages and bootstrap inputs over the Internet and again from removable media with networking disabled. Interrupt a transfer and reject a missing or damaged input with retry guidance. Key-only SSH succeeds over Ethernet (`MacBookPro9,2`); `curl http://127.0.0.1:8079/pkg/core.db` and `git ls-remote git://127.0.0.1:9418/tamlinux` pass through `ssh -R` with `ExitOnForwardFailure=yes`; transient systemd user units start and stop cleanly. (USB-Ethernet transport for `MacBookAir6,1` and `MacBookPro11,3` deferred to 0.8.4 / M5 pending dongle delivery.)
 - **0.8.2 (M3):** Using only public instructions, demonstrate preflight, change preview, cancellation without system changes, confirmed installation and recovery guidance. `/usr/bin/tam --version` reports `Tamlinux cultivar Bear Swamp 0.8.x`, `tam grow verify` and `tam-desktop-test` pass 7/7 on the pilot `MacBookPro9,2`; physical login proves `tam-pane` on Intel HD 4000 (`crocus`), `hid_apple`, `libinput` trackpad, backlight, PipeWire audio, `mbpfan` thermals, and suspend/resume.
 - **0.8.3 (M4):** `tam chop` preserves Mac connectivity packages and re-grows Bear Swamp cleanly over SSH; at least one stump-cut cycle and one clean-install cycle pass on expendable hosts with rollback points recorded and script size/install time measured; Fred approves each destructive target before execution.
 - **0.8.4 (M5):** Recheck the three existing PC installations. `tam grow verify` and `tam-desktop-test` pass on `MacBookAir6,1` and `MacBookPro11,3`, with physical verification of USB transport, `BCM4360` Wi-Fi, 1366×768 dock layout, 2880×1800 HiDPI scaling, dual-GPU handling, audio, backlight, `mbpfan`, and suspend/resume.
@@ -93,5 +93,5 @@ Bear Swamp targets the `arch-systemd` (`x86_64`) rootstock only (`rootstocks.jso
 
 ## Open points
 
-- USB-Ethernet / Thunderbolt-Ethernet adapter details for the Ethernet-less Mac targets (`MacBookAir6,1` and `MacBookPro11,3`) in M2.
+- USB-Ethernet / Thunderbolt-Ethernet adapter details for the Ethernet-less Mac targets (`MacBookAir6,1` and `MacBookPro11,3`), deferred from M2 to M5 (0.8.4) pending dongle delivery.
 - Container runtime and isolation mechanism for the macOS and Windows targets in M7.
