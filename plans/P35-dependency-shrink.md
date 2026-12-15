@@ -4,7 +4,10 @@
   2 (libarchive), 3 (libdrm), 4 (wayland-protocols), 5 (libxkbcommon)
   and 6 (libcpuid) done; Bear Swamp declares 39 packages. Fred verified
   tam-hide locks and unlocks on the libtam-keymap build (2026-12-14).
-  Audit done
+  Review fixes (2026-12-14): tam-bud `0.84.12` keeps Grow snapshots off
+  the source clones' index and corrects the `tam look` CPUID tables;
+  tam-twig `0.4.20` vendors the capture portal's four protocol XMLs,
+  which the audit missed. Audit done
   2026-12-14 against `dependencies.json` as of Bear Swamp `0.8.0`
   (45 packages).
 - **Kind:** Supporting plan for PH04 ([P34](P34-bear-swamp.md)).
@@ -43,9 +46,10 @@ Unused, or used for headers only:
 - **libdrm:** headers only; no `drm*()` call anywhere. libtam includes
   `<drm.h>` and `<drm_mode.h>`; tam-pane includes `<drm_fourcc.h>`.
   linux-api-headers ships all three under `<drm/...>`.
-- **wayland-protocols:** three Makefiles read three XML files from it:
-  tam-hide (session-lock, idle-notify), tam-twig (data-control) and
-  tam-pane (xdg-shell). tam-pane already vendors 27 XMLs in `protocols/`.
+- **wayland-protocols:** four Makefiles read XML files from it:
+  tam-hide (session-lock, idle-notify), tam-twig (data-control),
+  tam-twig's capture portal (four XMLs, missed at first) and tam-pane
+  (xdg-shell). tam-pane already vendors 27 XMLs in `protocols/`.
 - **libxkbcommon:** only tam-hide (`src/wl_lock.c`) and tam-pane test
   code. Production tam-pane already uses libtam-keymap.
 - **libcpuid:** only `tam-bud/src/look_hw.c`. Nothing else on the system
