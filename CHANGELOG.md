@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.8.4]
+
+- Refresh `components.lock` to the verified post-P35/D308 `dev` heads: `libtam` (`0.30.2`, `a5b61e1`), `tam-bud` (`0.85.0`, `e7b845d`, pinning `libtam 0.30.2` and updating Bear Swamp plan/ROADMAP docs), `tam-stem` (`0.3.5`, `86ecd44`), `tam-last` (`0.3.13`, `cdccfa1`), `tam-pane` (`0.8.40`, `0e47877`, completing D308 wlroots test-server retirement and fixing B51 cross-monitor Go focus and B52 freed capture reads), `tam-hide` (`0.3.6`, `537dc52`, fixing stuck modifier keys), and `tam-twig` (`0.4.21`, `2673b5a`, explicit integer FFI file modes, shared `tam.*` Lua modules, and repaired `tests/smoke.lua`).
+- Package and deliver Bear Swamp `0.8.4` (`deliveries/tamlinux-0.8.4.json`) for M5 / K79 live `tam-pane 0.8.40` display checks and PC/Mac hardware breadth verification.
+
 ## [0.8.3]
 
 - Harden `tam chop` in `tam-bud` (`0.84.11`, `f682a01`) and `rootstocks.json` to preserve Mac connectivity and hardware packages (`b43-firmware`, `broadcom-wl`, `broadcom-wl-dkms`, `dkms`, `linux-headers`, `linux-lts-headers`, `mbpfan`, `mbpfan-git`, `zram-generator`), protect installed Broadcom Wi-Fi packages in the safety floor, and preserve `luajit` and `/usr/share/tamlinux/lua` when keeping `/usr/bin/tam` (K78).
