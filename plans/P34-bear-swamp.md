@@ -1,7 +1,7 @@
 # P34 — Guided installation across computers
 
 - **Phase:** PH04
-- **Status:** Active (`0.8.0` M1 done; `0.8.1` M2, `0.8.2` M3, and `0.8.3` M4 proved on `dev`; `0.8.4` M5 next). Northern Torch released at `0.7.27`.
+- **Status:** Active (`0.8.0` M1 Run; `0.8.1`–`0.8.3` proved on `dev`; `0.8.4` M5 in Test on `bosgame` and verified across 6 PC/Mac hosts; `0.8.5` M6 next). Northern Torch released at `0.7.27`.
 - **Versions:** 0.8.0 to 0.8.7 (or the final accepted 0.8.x candidate).
 
 ## Goal approved 2026-12-14
@@ -63,7 +63,7 @@ installation on working hardware.
 | **0.8.1** | M2 — Source access | Verify Internet downloads, local Ethernet SSH networking, and fully disconnected removable media (USB networking deferred to 0.8.4 / M5). | Proved on `dev` (2026-12-14) |
 | **0.8.2** | M3 — Guided installation | Prove the confirmed Make workflow on the MacBookPro9,2 pilot and verify graphics, input, power, sound and suspend. | Proved on `dev` (2026-12-14) |
 | **0.8.3** | M4 — Repeatable installation | Protect connectivity during stump cuts. Measure manual steps and time across clean, bare-rootstock and in-place installs. | Proved on `dev` (2026-12-14) |
-| **0.8.4** | M5 — Pin refresh & hardware breadth | Refresh `components.lock` to the post-P35/D308 bug-fixed `dev` heads (`libtam 0.30.2`, `tam-stem 0.3.5`, `tam-twig 0.4.21`, `tam-pane 0.8.40`, `tam-bud 0.85.0` / `f4969bf`, `tam-hide 0.3.6`, `tam-last 0.3.13`), verify `tam-pane 0.8.40` on real displays (B51/B52), and exercise existing PCs, `MacBookAir6,1`, and `MacBookPro11,3` independently. | Planned |
+| **0.8.4** | M5 — Pin refresh & hardware breadth | Refresh `components.lock` to the post-P35/D308 bug-fixed `dev` heads (`libtam 0.30.2`, `tam-stem 0.3.5`, `tam-twig 0.4.21`, `tam-pane 0.8.40`, `tam-bud 0.85.0` / `e7b845d`, `tam-hide 0.3.6`, `tam-last 0.3.13`), verify `tam-pane 0.8.40` on real displays (B51/B52), and exercise existing PCs, `MacBookAir6,1`, and `MacBookPro11,3` independently. | Proved (2026-12-15, Test on `bosgame`, 6 hosts; USB-Ethernet dongle carried) |
 | **0.8.5** | M6 — Diagnostics and offline help | Match probes to hardware and cover every blocker in Volume 0 and plain text. | Planned |
 | **0.8.6** | M7 — Isolated containers | Run on macOS and Windows without changing the host systems. | Planned |
 | **0.8.7** | M8 — Acceptance and Release | Prove the full experience on one final 0.8.x candidate, with separate stage decisions. | Planned |
