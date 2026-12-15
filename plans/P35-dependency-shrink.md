@@ -2,7 +2,9 @@
 
 - **Status:** Phase 1 complete (2026-12-14): steps 1 (json-c),
   2 (libarchive), 3 (libdrm), 4 (wayland-protocols), 5 (libxkbcommon)
-  and 6 (libcpuid) done; Bear Swamp declares 39 packages. Audit done
+  and 6 (libcpuid) done; Bear Swamp declares 39 packages. Fred verified
+  tam-hide locks and unlocks on the libtam-keymap build (2026-12-14).
+  Audit done
   2026-12-14 against `dependencies.json` as of Bear Swamp `0.8.0`
   (45 packages).
 - **Kind:** Supporting plan for PH04 ([P34](P34-bear-swamp.md)).
