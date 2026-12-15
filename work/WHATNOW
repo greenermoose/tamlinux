@@ -1,8 +1,11 @@
 WHATNOW
 
-Updated: 2026-12-14, with W90
+Updated: 2026-12-15, with W91
 
 STATE
+
+  W91. Terminal UX research is in ideas/terminal-ux/synthesis.md. No changes
+  to workstation pins or deliveries.
 
   Tamlinux 0.8.0 baseline and four-Mac inventory complete. Three Macs
   are active, one deferred after a storage stall. Document each new
