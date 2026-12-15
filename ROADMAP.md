@@ -87,7 +87,7 @@ An accepted hardware stop leaves that computer unsupported.
 | **0.8.2** | M3 — Guided installation. Prove the confirmed Make workflow on the MacBookPro9,2 pilot and verify graphics, input, power, sound and suspend. | Proved on `dev` (2026-12-14) |
 | **0.8.3** | M4 — Repeatable installation. Protect connectivity during stump cuts. Measure manual steps and time across clean, bare-rootstock and in-place installs. | Proved on `dev` (2026-12-14) |
 | **0.8.4** | M5 — Pin refresh & hardware breadth. Refresh `components.lock` to the post-P35/D308 bug-fixed `dev` heads (`libtam 0.30.2`, `tam-stem 0.3.5`, `tam-twig 0.4.21`, `tam-pane 0.8.40`, `tam-bud` `e7b845d`, `tam-hide 0.3.6`, `tam-last 0.3.13`), verify `tam-pane 0.8.40` on real displays (B51/B52), and exercise existing PCs, `MacBookAir6,1`, and `MacBookPro11,3` independently. | Proved (2026-12-15, Test on `bosgame`, 6 hosts; USB-Ethernet dongle carried) |
-| **0.8.5** | M6 — Diagnostics and offline help. Match probes to hardware and cover every blocker in Volume 0 and plain text, including those found in the 0.8.4 installs ([list](plans/P34-bear-swamp.md#blockers-to-cover-in-085)). | Next |
+| **0.8.5** | M6 — Diagnostics and offline help. Match probes to hardware and cover every blocker in Volume 0 and plain text, including those found in the 0.8.4 installs ([list](plans/P34-bear-swamp.md#blockers-to-cover-in-085)). Teach `tam-pane` to pick the GPU with the connected display on computers with two. | Next |
 | **0.8.6** | M7 — Isolated containers. Run on macOS and Windows without changing the host systems. | Planned |
 | **0.8.7** | M8 — Acceptance and Release. Prove the full experience on one final 0.8.x candidate, with separate stage decisions. | Planned |
 
@@ -96,7 +96,8 @@ An accepted hardware stop leaves that computer unsupported.
 ### Phase PH05: Newport Beauty session locking and voice (0.9)
 
 Prove `tam-hide` session locking and fleet voice transcription on the Arch
-installs accepted in Bear Swamp.
+installs accepted in Bear Swamp. Bring back notifications, Do Not Disturb and
+the volume and brightness display inside `tam-dock` (tam-twig P07).
 
 <a id="010--migration-and-rootstocks"></a>
 
