@@ -22,7 +22,7 @@ tests a second systemd rootstock before the native **Void Linux** pilot, which
 uses **runit** for init and service supervision and **Btrfs** as the preferred
 filesystem. If Void presents a showstopper, **antiX Linux Core with runit**
 remains the later fallback. Build on the
-[Postus fresh-install path](P02-0.10-gitlab-cutover.md).
+[guided installation](P34-bear-swamp.md) from 0.8.
 
 ## Milestones
 

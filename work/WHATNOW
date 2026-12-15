@@ -7,10 +7,9 @@ STATE
   W91. Terminal UX research is in ideas/terminal-ux/synthesis.md. No changes
   to workstation pins or deliveries.
 
-  Tamlinux 0.8.0 baseline and four-Mac inventory complete. Three Macs
-  are active, one deferred after a storage stall. Document each new
-  blocker in Volume 0 and docs/install-help.txt in tam-bud. The guided
-  Make workflow is planned for 0.8.x.
+  0.8.0 is in Run and 0.8.4 is in Test (assembly 6386941). 0.8.4 is
+  verified on six computers and runs with software rendering on a
+  seventh. P34 lists the blockers those installs found.
 
   Retired 26 obsolete delivery records and the bundle migration plan.
   Verified that the two supported delivery files are unchanged.
@@ -18,17 +17,20 @@ STATE
   Northern Torch is complete at 0.7.27. The tested delivery bfd809e is on
   main and all four release tags resolve to it. PH03 is closed (W88).
 
-  Bear Swamp is active on dev: VERSION is 0.8.0, CULTIVAR is Bear Swamp,
-  rootstocks.json marks Bear Swamp current (and Northern Torch released),
-  and P34 defines milestones 0.8.0 through 0.8.7.
+  Bear Swamp is active on dev: VERSION is 0.8.4 and P34 defines
+  milestones 0.8.0 through 0.8.7. P35 phase 1 is done.
 
 NEXT
 
-  1. Follow plans/P34-bear-swamp.md for 0.8.1.
-     Prove source access from a bare Arch console over the Internet,
-     a direct local link and removable media with networking disabled.
+  1. Follow plans/P34-bear-swamp.md for 0.8.5: a probe or offline
+     explanation for every blocker it lists.
+  2. plans/P35-dependency-shrink.md phase 2, steps 7 to 9.
 
 WAITING FOR FRED
+
+  Whether 0.8.4 goes to Run, and which candidate includes the work that
+  landed on dev after it: the nouveau default, tam 0.86.0, tam-clam
+  0.4.9 and the Bash shortcuts.
 
   Exact Package, Test, Run and Release decisions for future candidates.
   Protected host actions retain separate approvals and rollback points.

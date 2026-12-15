@@ -17,9 +17,9 @@
   staged shared `tam.*` Lua modules in clean-clone and fixture tests (199/199);
   `tam-twig 0.4.21` added integer FFI file-mode casts, followed shared `tam.*`
   modules, and repaired `tests/smoke.lua`; `tam-hide 0.3.6` fixed stuck
-  modifier keys. `components.lock` is refreshed on `dev` to those heads; live
-  `tam-pane 0.8.40` display verification is tracked under `0.8.4` (M5) and
-  Phase 2 (steps 7–9) remains next. Audit done 2026-12-14 against
+  modifier keys. Tamlinux `0.8.4` carries those heads, and its Test passed
+  the live `tam-pane 0.8.40` display checks. Phase 2 (steps 7–9) is next and
+  has not started. Audit done 2026-12-14 against
   `dependencies.json` as of Bear Swamp `0.8.0` (45 packages).
 - **Kind:** Supporting plan for PH04 ([P34](P34-bear-swamp.md)).
 - **Target:** 45 packages to 39 after phase 1 and 33 after phase 2.
