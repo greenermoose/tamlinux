@@ -7,9 +7,20 @@
   Review fixes (2026-12-14): tam-bud `0.84.12` keeps Grow snapshots off
   the source clones' index and corrects the `tam look` CPUID tables;
   tam-twig `0.4.20` vendors the capture portal's four protocol XMLs,
-  which the audit missed. Audit done
-  2026-12-14 against `dependencies.json` as of Bear Swamp `0.8.0`
-  (45 packages).
+  which the audit missed.
+  Follow-up audit & D308 completion (2026-12-15): `tam-pane 0.8.38`–`0.8.40`
+  completed D308 (deleted wlroots test servers, compat headers, and
+  `wlroots-0.20`/`pixman-1`/`wayland-server` test dependencies) and fixed
+  D308 regressions plus B51 (cross-monitor Go keyboard focus) and B52
+  (freed capture state reads); `libtam 0.30.2` fixed `tam.posix.write_file`
+  write/close error reporting (pinned in `tam-bud` `f4969bf`); `tam-stem 0.3.5`
+  staged shared `tam.*` Lua modules in clean-clone and fixture tests (199/199);
+  `tam-twig 0.4.21` added integer FFI file-mode casts, followed shared `tam.*`
+  modules, and repaired `tests/smoke.lua`; `tam-hide 0.3.6` fixed stuck
+  modifier keys. `components.lock` is refreshed on `dev` to those heads; live
+  `tam-pane 0.8.40` display verification is tracked under `0.8.4` (M5) and
+  Phase 2 (steps 7–9) remains next. Audit done 2026-12-14 against
+  `dependencies.json` as of Bear Swamp `0.8.0` (45 packages).
 - **Kind:** Supporting plan for PH04 ([P34](P34-bear-swamp.md)).
 - **Target:** 45 packages to 39 after phase 1 and 33 after phase 2.
 
@@ -157,9 +168,11 @@ the 0.10 port, not disk space.
 ## Related: tam-pane test retirement (D308)
 
 Fred accepted tam-pane `0.8.30` on hardware on 2026-12-14, closing its
-P6. Under D308, tam-pane ports the tests that still link wlroots,
-pixman and xkbcommon, then deletes its in-process wlroots test servers.
-The order is in tam-pane `ROADMAP.md`, section Decided. Do not declare
+P6. Under D308, tam-pane ported the tests that still linked wlroots,
+pixman and xkbcommon onto production objects and saved answers, then
+deleted its in-process wlroots test servers and compat headers in
+`tam-pane 0.8.38` (`b55456c`). Follow-up fixes landed in `0.8.39`–`0.8.40`
+(`0e47877`) and are pinned in `components.lock` on `dev`. Do not declare
 `wlroots-0.20` or `pixman` here.
 
 ## Housekeeping
