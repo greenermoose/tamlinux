@@ -1,7 +1,7 @@
 # P34 — Guided installation across computers
 
 - **Phase:** PH04
-- **Status:** Active (`0.8.0` M1 done; `0.8.1` M2 and `0.8.2` M3 proved on `dev`; `0.8.3` M4 next). Northern Torch released at `0.7.27`.
+- **Status:** Active (`0.8.0` M1 done; `0.8.1` M2, `0.8.2` M3, and `0.8.3` M4 proved on `dev`; `0.8.4` M5 next). Northern Torch released at `0.7.27`.
 - **Versions:** 0.8.0 to 0.8.7 (or the final accepted 0.8.x candidate).
 
 ## Goal approved 2026-12-14
@@ -62,7 +62,7 @@ installation on working hardware.
 | **0.8.0** | **M1 — Bear Swamp baseline & four-Mac inventory** | Land cultivar metadata (`tam-stem`, `rootstocks.json`, `dependencies.json`), flip `VERSION`/`CULTIVAR` to `0.8.0 Bear Swamp` after `0.7.27` Release, prove `0.8.0` builds and verifies on the idol host, and inventory all four 2012–2013 Intel Macs (CPU, GPU, RAM, storage, Wi-Fi/Ethernet, display, condition; no serial numbers). | Done (2026-12-13, Run) |
 | **0.8.1** | M2 — Source access | Verify Internet downloads, local Ethernet SSH networking, and fully disconnected removable media (USB networking deferred to 0.8.4 / M5). | Proved on `dev` (2026-12-14) |
 | **0.8.2** | M3 — Guided installation | Prove the confirmed Make workflow on the MacBookPro9,2 pilot and verify graphics, input, power, sound and suspend. | Proved on `dev` (2026-12-14) |
-| **0.8.3** | M4 — Repeatable installation | Protect connectivity during stump cuts. Measure manual steps and time across clean, bare-rootstock and in-place installs. | Planned |
+| **0.8.3** | M4 — Repeatable installation | Protect connectivity during stump cuts. Measure manual steps and time across clean, bare-rootstock and in-place installs. | Proved on `dev` (2026-12-14) |
 | **0.8.4** | M5 — Hardware breadth | Exercise existing PCs, MacBookAir6,1 and MacBookPro11,3. Verify each model independently. | Planned |
 | **0.8.5** | M6 — Diagnostics and offline help | Match probes to hardware and cover every blocker in Volume 0 and plain text. | Planned |
 | **0.8.6** | M7 — Isolated containers | Run on macOS and Windows without changing the host systems. | Planned |
