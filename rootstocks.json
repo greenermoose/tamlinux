@@ -40,7 +40,8 @@
           "cryptsetup",
           "dosfstools",
           "e2fsprogs",
-          "snapper"
+          "snapper",
+          "zram-generator"
         ],
         "networking_and_discovery": [
           "networkmanager",
@@ -51,6 +52,16 @@
           "avahi",
           "nss-mdns",
           "nftables"
+        ],
+        "hardware_and_connectivity": [
+          "b43-firmware",
+          "broadcom-wl",
+          "broadcom-wl-dkms",
+          "dkms",
+          "linux-headers",
+          "linux-lts-headers",
+          "mbpfan",
+          "mbpfan-git"
         ],
         "privilege_and_bootstrap": [
           "sudo",

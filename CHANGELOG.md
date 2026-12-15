@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.8.3]
+
+- Harden `tam chop` in `tam-bud` (`0.84.11`, `f682a01`) and `rootstocks.json` to preserve Mac connectivity and hardware packages (`b43-firmware`, `broadcom-wl`, `broadcom-wl-dkms`, `dkms`, `linux-headers`, `linux-lts-headers`, `mbpfan`, `mbpfan-git`, `zram-generator`), protect installed Broadcom Wi-Fi packages in the safety floor, and preserve `luajit` and `/usr/share/tamlinux/lua` when keeping `/usr/bin/tam` (K78).
+- Land the three bare-Arch follow-ups from the `0.8.2` `macprosm` pilot: add `brightnessctl`, `pipewire-pulse`, and `pipewire-alsa` to Bear Swamp's `arch-systemd` runtime group (`dependencies.json` and `tam-bud/grow/arch-packages`), and update `tam-twig` (`0.4.19`, `6e65043`) to fix `test-battery` `O_CREAT` (`0x441`) and `session-owner.lua` variadic `open()` lock mode (`0600`).
+- Align `components.lock` with P35 Phase 1 dependency reductions (`libtam` `0.30.1` `aecb514`, `tam-pane` `0.8.32` `62daed4`, `tam-hide` `0.3.5` `69d3e12`).
+
 ## [0.8.2]
 
 - Update `libtam` (`0.30.0`, `bfddb3d`), `tam-alot` (`05f1620`), and `tam-bud` (`0.84.4 (0.163.1)`, `9171e28`) onto the shared `tam.*` LuaJIT modules, with Grow source acquisition and verification across Internet, Ethernet SSH local link, and disconnected removable media (`fetch`, `check-sources`, `pack-media`, `serve`) plus guided `make` / `make install` installation (`tam grow guide`), bare-rootstock static LuaJIT module staging, `LUA_PATH` export, and cultivar `/usr/share/tamlinux/lua` staging, safe cancellation, step-specific recovery guidance, optional `--essential-only` build without Volume 1, and synchronized Volume 0 / `docs/install-help.txt` documentation.
