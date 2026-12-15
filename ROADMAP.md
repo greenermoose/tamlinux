@@ -3,8 +3,8 @@
 `tamlinux` is the Tamlinux workstation environment and desktop product
 repository, developed in public on branch `dev`.
 
-- **Current version:** Bear Swamp `0.8.0` (Run) · latest release Northern Torch `0.7.27`
-- **Progress:** [Northern Torch `0.7.27`](https://github.com/greenermoose/tamlinux/releases/tag/v0.7.27) is the final 0.7 release. Bear Swamp `0.8.0` (M1) is done; `0.8.1` (M2) is next on `dev`.
+- **Current version:** Bear Swamp `0.8.0` (Run) · `0.8.3` on `dev` · latest release Northern Torch `0.7.27`
+- **Progress:** [Northern Torch `0.7.27`](https://github.com/greenermoose/tamlinux/releases/tag/v0.7.27) is the final 0.7 release. Bear Swamp `0.8.0` (M1) is done (Run); `0.8.1` (M2), `0.8.2` (M3), and `0.8.3` (M4) are proved on `dev`; `0.8.4` (M5) is next.
 - **Versioning:** Cultivars name minor workstation releases. Phase IDs
   follow milestone order and plan IDs are independent. See [VERSIONING.md](VERSIONING.md).
 
@@ -15,7 +15,7 @@ repository, developed in public on branch `dev`.
 | **PH01** | 0.4.8–0.5.12 | Standalone Tamlinux and the Blue Sparkler input and appearance baseline | [P32-early-releases.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P32-early-releases.md) | Done (2026-11-01) |
 | **PH02** | 0.6.42 | KBN WB dependable Arch/Hyprland baseline and locked source installs across the fleet | [P01-kbn-wb-baseline.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P01-kbn-wb-baseline.md) | Done (2026-11-27) |
 | **PH03** | 0.7.x | Northern Torch: native desktop, Arch dependency closure, fleet acceptance and Release | [P33-northern-torch.md](plans/P33-northern-torch.md) | Released at 0.7.27 |
-| **PH04** | 0.8.0–0.8.7 | Bear Swamp: guided installation across computers and isolated macOS/Windows containers | [P34-bear-swamp.md](plans/P34-bear-swamp.md) | Active (`0.8.0` done; `0.8.1` next) |
+| **PH04** | 0.8.0–0.8.7 | Bear Swamp: guided installation across computers and isolated macOS/Windows containers | [P34-bear-swamp.md](plans/P34-bear-swamp.md) | Active (`0.8.0` done; `0.8.1`–`0.8.3` proved on `dev`; `0.8.4` next) |
 | **PH05** | 0.9 | Newport Beauty: session locking and voice | [0.9 Session locking and voice](#09--session-locking-and-voice) | Planned |
 | **PH06** | 0.10 | Nash Pendula: GitLab migration and Alpine/Void rootstock proofs | [0.10 Migration and rootstocks](#010--migration-and-rootstocks) | Planned |
 | **PH07** | 1.0.0 | Craftsbury Flats: bug squash and public distribution | [1.0 Distribution](#10--distribution) | Planned |
@@ -83,9 +83,9 @@ An accepted hardware stop leaves that computer unsupported.
 | Version | Milestone | Status |
 | --- | --- | --- |
 | **0.8.0** | M1: Bear Swamp baseline (D294 cultivar metadata, `rootstocks.json`/`dependencies.json`, idol-host build) and four-Mac hardware inventory. | Done (2026-12-13, Run) |
-| **0.8.1** | M2 — Source access. Verify Internet downloads, local Ethernet and USB networking, and fully disconnected removable media. | Planned |
-| **0.8.2** | M3 — Guided installation. Prove the confirmed Make workflow on the MacBookPro9,2 pilot and verify graphics, input, power, sound and suspend. | Planned |
-| **0.8.3** | M4 — Repeatable installation. Protect connectivity during stump cuts. Measure manual steps and time across clean, bare-rootstock and in-place installs. | Planned |
+| **0.8.1** | M2 — Source access. Verify Internet downloads, local Ethernet SSH networking, and fully disconnected removable media (USB networking deferred to 0.8.4 / M5). | Proved on `dev` (2026-12-14) |
+| **0.8.2** | M3 — Guided installation. Prove the confirmed Make workflow on the MacBookPro9,2 pilot and verify graphics, input, power, sound and suspend. | Proved on `dev` (2026-12-14) |
+| **0.8.3** | M4 — Repeatable installation. Protect connectivity during stump cuts. Measure manual steps and time across clean, bare-rootstock and in-place installs. | Proved on `dev` (2026-12-14) |
 | **0.8.4** | M5 — Hardware breadth. Exercise existing PCs, MacBookAir6,1 and MacBookPro11,3. Verify each model independently. | Planned |
 | **0.8.5** | M6 — Diagnostics and offline help. Match probes to hardware and cover every blocker in Volume 0 and plain text. | Planned |
 | **0.8.6** | M7 — Isolated containers. Run on macOS and Windows without changing the host systems. | Planned |
