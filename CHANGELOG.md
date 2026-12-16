@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.8.5]
+
+- Update `tam-pane` (`0.8.41`, `0092f4f`) to select the GPU with connected display(s) on multi-GPU hosts (`tp_session_select_gpu_at`, plus optional `TAM_PANE_DRM_DEVICE` override) instead of refusing secondary GPUs (fixes `MacBookPro11,3` without `modprobe.blacklist=i915`).
+- Update `tam-bud` (`0.87.0 / 0.165.0`, `5d53c9b`) with searchable Go launcher, task help, guided Welcome, interactive tour (`0.86.0 / 0.164.0`), plus K80 hardware diagnostics in `tam look` and `tam grow preflight`/`guide` and synchronized Volume 0 / `docs/install-help.txt` offline help for all 11 observed Bear Swamp blockers.
+- Update `tam-clam` (`0.4.9`, `9face65`) with Welcome, Go, and prompt help, and `tam-stem` (`769b5e4`) shipping `/usr/lib/modprobe.d/50-tamlinux-nouveau.conf` (`nouveau.atomic=1`) and Bash shortcuts for Welcome, Go, and task help.
+- Package and deliver Bear Swamp `0.8.5` (`deliveries/tamlinux-0.8.5.json`) for M6 / K80 verification.
+
 ## [0.8.4]
 
 - Refresh `components.lock` to the verified post-P35/D308 `dev` heads: `libtam` (`0.30.2`, `a5b61e1`), `tam-bud` (`0.85.0`, `e7b845d`, pinning `libtam 0.30.2` and updating Bear Swamp plan/ROADMAP docs), `tam-stem` (`0.3.5`, `86ecd44`), `tam-last` (`0.3.13`, `cdccfa1`), `tam-pane` (`0.8.40`, `0e47877`, completing D308 wlroots test-server retirement and fixing B51 cross-monitor Go focus and B52 freed capture reads), `tam-hide` (`0.3.6`, `537dc52`, fixing stuck modifier keys), and `tam-twig` (`0.4.21`, `2673b5a`, explicit integer FFI file modes, shared `tam.*` Lua modules, and repaired `tests/smoke.lua`).

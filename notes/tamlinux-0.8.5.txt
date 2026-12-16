@@ -1,0 +1,14 @@
+Tamlinux 0.8.5 version notes
+
+Changes since Tamlinux 0.8.4 (Bear Swamp M6 / K80).
+
+- Teach tam-pane 0.8.41 (0092f4f) to select the GPU with connected
+  display(s) on multi-GPU hosts (fixing MacBookPro11,3 without
+  modprobe.blacklist=i915), with optional TAM_PANE_DRM_DEVICE override.
+- Update tam-bud 0.87.0 / 0.165.0 (5d53c9b) with searchable Go menu,
+  task help, guided Welcome, interactive tour, hardware diagnostics in
+  tam look and tam grow preflight/guide, and offline Volume 0 +
+  install-help.txt coverage for all 11 observed Bear Swamp blockers.
+- Update tam-clam 0.4.9 (9face65) and tam-stem (769b5e4) with Welcome,
+  Go, and task help prompt shortcuts, plus default nouveau.atomic=1 in
+  /usr/lib/modprobe.d/50-tamlinux-nouveau.conf for older NVIDIA cards.
