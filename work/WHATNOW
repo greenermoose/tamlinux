@@ -1,15 +1,15 @@
 WHATNOW
 
-Updated: 2026-12-15, with W91
+Updated: 2026-12-16
 
 STATE
 
   W91. Terminal UX research is in ideas/terminal-ux/synthesis.md. No changes
   to workstation pins or deliveries.
 
-  0.8.0 is in Run and 0.8.4 is in Test (assembly 6386941). 0.8.4 is
-  verified on six computers and runs with software rendering on a
-  seventh. P34 lists the blockers those installs found.
+  0.8.4 is in Run (assembly 6386941) and 0.8.5 is in Test (14beb94), with
+  M6 done. 0.8.4 is verified on six computers and runs with software
+  rendering on a seventh. P34 lists the blockers those installs found.
 
   Retired 26 obsolete delivery records and the bundle migration plan.
   Verified that the two supported delivery files are unchanged.
@@ -17,20 +17,18 @@ STATE
   Northern Torch is complete at 0.7.27. The tested delivery bfd809e is on
   main and all four release tags resolve to it. PH03 is closed (W88).
 
-  Bear Swamp is active on dev: VERSION is 0.8.4 and P34 defines
-  milestones 0.8.0 through 0.8.7. P35 phase 1 is done.
+  Bear Swamp is active on dev: VERSION is 0.8.5 and P34 defines
+  milestones 0.8.0 through 0.8.9. P35 phase 1 is done.
 
 NEXT
 
-  1. Follow plans/P34-bear-swamp.md for 0.8.5: a probe or offline
-     explanation for every blocker it lists.
+  1. 0.8.6 containers: follow TCK39.4 in tam-bud's
+     docs/plans/bear-swamp.md.
   2. plans/P35-dependency-shrink.md phase 2, steps 7 to 9.
 
 WAITING FOR FRED
 
-  Which candidate includes the work that
-  landed on dev after it: the nouveau default, tam 0.86.0, tam-clam
-  0.4.9 and the Bash shortcuts.
+  The Run decision for 0.8.5.
 
   Exact Package, Test, Run and Release decisions for future candidates.
   Protected host actions retain separate approvals and rollback points.

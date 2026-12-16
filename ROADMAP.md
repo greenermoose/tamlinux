@@ -3,8 +3,8 @@
 `tamlinux` is the Tamlinux workstation environment and desktop product
 repository, developed in public on branch `dev`.
 
-- **Current version:** Bear Swamp `0.8.0` (Run) · `0.8.4` (Test on `bosgame` / `dev`) · latest release Northern Torch `0.7.27`
-- **Progress:** [Northern Torch `0.7.27`](https://github.com/greenermoose/tamlinux/releases/tag/v0.7.27) is the final 0.7 release. Bear Swamp `0.8.0` (M1) is done (Run); `0.8.1` (M2), `0.8.2` (M3), and `0.8.3` (M4) are proved on `dev`; `0.8.4` (M5) is in Test on `bosgame` and verified across 6 PC/Mac hosts (USB-Ethernet dongle transport carried pending delivery). A seventh computer, a 2008 `MacBook5,1`, runs it with software rendering. `0.8.5` (M6) is next.
+- **Current version:** Bear Swamp `0.8.4` (Run) · `0.8.5` (Test on `bosgame`) · latest release Northern Torch `0.7.27`
+- **Progress:** [Northern Torch `0.7.27`](https://github.com/greenermoose/tamlinux/releases/tag/v0.7.27) is the final 0.7 release. Bear Swamp `0.8.0` (M1) is done (Run); `0.8.1` (M2), `0.8.2` (M3), and `0.8.3` (M4) are proved on `dev`; `0.8.4` (M5) is in Run and verified across 6 PC/Mac hosts (USB-Ethernet dongle transport carried pending delivery). A seventh computer, a 2008 `MacBook5,1`, runs with software rendering. `0.8.5` (M6) is done and in Test on `bosgame`; its checks passed on three Macs. `0.8.6` (M7) containers are in progress.
 - **Versioning:** Cultivars name minor workstation releases. Phase IDs
   follow milestone order and plan IDs are independent. See [VERSIONING.md](VERSIONING.md).
 
@@ -15,7 +15,7 @@ repository, developed in public on branch `dev`.
 | **PH01** | 0.4.8–0.5.12 | Standalone Tamlinux and the Blue Sparkler input and appearance baseline | [P32-early-releases.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P32-early-releases.md) | Done (2026-11-01) |
 | **PH02** | 0.6.42 | KBN WB dependable Arch/Hyprland baseline and locked source installs across the fleet | [P01-kbn-wb-baseline.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P01-kbn-wb-baseline.md) | Done (2026-11-27) |
 | **PH03** | 0.7.x | Northern Torch: native desktop, Arch dependency closure, fleet acceptance and Release | [P33-northern-torch.md](plans/P33-northern-torch.md) | Released at 0.7.27 |
-| **PH04** | 0.8.0–0.8.9 | Bear Swamp: guided installation across computers, isolated macOS/Windows containers and Arch/Alpine/Void rootstocks | [P34-bear-swamp.md](plans/P34-bear-swamp.md) | Active (`0.8.0` done; `0.8.1`–`0.8.3` proved on `dev`; `0.8.4` next; Alpine `0.8.8` and Void `0.8.9` planned) |
+| **PH04** | 0.8.0–0.8.9 | Bear Swamp: guided installation across computers, isolated macOS/Windows containers and Arch/Alpine/Void rootstocks | [P34-bear-swamp.md](plans/P34-bear-swamp.md) | Active (`0.8.0`–`0.8.5` done, with `0.8.4` in Run and `0.8.5` in Test; `0.8.6` in progress; Alpine `0.8.8` and Void `0.8.9` planned) |
 | **PH05** | 0.9 | Newport Beauty: full Craftsbury Flats program set, session locking and voice | [0.9 Full program set, locking and voice](#09--full-program-set-locking-and-voice) | Planned |
 | **PH06** | 0.10 | Nash Pendula: GitLab migration, website and public beta announcement | [0.10 Migration, website and beta](#010--migration-website-and-beta) | Planned |
 | **PH07** | 1.0.0 | Craftsbury Flats: bug squash and public distribution | [1.0 Distribution](#10--distribution) | Planned |
@@ -87,9 +87,9 @@ accepted hardware stop leaves that computer unsupported.
 | **0.8.1** | M2 — Source access. Verify Internet downloads, local Ethernet SSH networking, and fully disconnected removable media (USB networking deferred to 0.8.4 / M5). | Proved on `dev` (2026-12-14) |
 | **0.8.2** | M3 — Guided installation. Prove the confirmed Make workflow on the MacBookPro9,2 pilot and verify graphics, input, power, sound and suspend. | Proved on `dev` (2026-12-14) |
 | **0.8.3** | M4 — Repeatable installation. Protect connectivity during stump cuts. Measure manual steps and time across clean, bare-rootstock and in-place installs. | Proved on `dev` (2026-12-14) |
-| **0.8.4** | M5 — Pin refresh & hardware breadth. Refresh `components.lock` to the post-P35/D308 bug-fixed `dev` heads (`libtam 0.30.2`, `tam-stem 0.3.5`, `tam-twig 0.4.21`, `tam-pane 0.8.40`, `tam-bud` `e7b845d`, `tam-hide 0.3.6`, `tam-last 0.3.13`), verify `tam-pane 0.8.40` on real displays (B51/B52), and exercise existing PCs, `MacBookAir6,1`, and `MacBookPro11,3` independently. | Proved (2026-12-15, Test on `bosgame`, 6 hosts; USB-Ethernet dongle carried) |
-| **0.8.5** | M6 — Diagnostics and offline help. Match probes to hardware and cover every blocker in Volume 0 and plain text, including those found in the 0.8.4 installs ([list](plans/P34-bear-swamp.md#blockers-to-cover-in-085)). Teach `tam-pane` to pick the GPU with the connected display on computers with two. | Next |
-| **0.8.6** | M7 — Isolated containers. Run on macOS and Windows without changing the host systems. | Planned |
+| **0.8.4** | M5 — Pin refresh & hardware breadth. Refresh `components.lock` to the post-P35/D308 bug-fixed `dev` heads (`libtam 0.30.2`, `tam-stem 0.3.5`, `tam-twig 0.4.21`, `tam-pane 0.8.40`, `tam-bud` `e7b845d`, `tam-hide 0.3.6`, `tam-last 0.3.13`), verify `tam-pane 0.8.40` on real displays (B51/B52), and exercise existing PCs, `MacBookAir6,1`, and `MacBookPro11,3` independently. | Proved (2026-12-15, Run, 6 hosts; USB-Ethernet dongle carried) |
+| **0.8.5** | M6 — Diagnostics and offline help. Match probes to hardware and cover every blocker in Volume 0 and plain text, including those found in the 0.8.4 installs ([list](plans/P34-bear-swamp.md#blockers-to-cover-in-085)). Teach `tam-pane` to pick the GPU with the connected display on computers with two. | Done (2026-12-16, Test on `bosgame`) |
+| **0.8.6** | M7 — Isolated containers. Run the command-line programs on macOS and Windows without changing the host systems. | In progress; rehearsed on Linux (2026-12-16) |
 | **0.8.7** | M8 — Arch and container integration candidate; final acceptance moved to 0.8.9 (D309). | Planned |
 | **0.8.8** | M9 — Prove an Alpine Linux rootstock with OpenRC (D309). | Planned |
 | **0.8.9** | M10 — Prove a Void Linux rootstock with runit, then accept and Release the final candidate with separate stage decisions (D309). | Planned |

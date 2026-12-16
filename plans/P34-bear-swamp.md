@@ -1,7 +1,7 @@
 # P34 — Guided installation across computers
 
 - **Phase:** PH04
-- **Status:** Active (`0.8.0` M1 Run; `0.8.1`–`0.8.3` proved on `dev`; `0.8.4` M5 in Test on `bosgame` and verified across 6 PC/Mac hosts, and running with limits on a seventh; `0.8.5` M6 next). Northern Torch released at `0.7.27`.
+- **Status:** Active (`0.8.0`–`0.8.5` done; `0.8.4` M5 in Run, verified across 6 PC/Mac hosts and running with limits on a seventh; `0.8.5` M6 in Test on `bosgame`; `0.8.6` M7 in progress). Northern Torch released at `0.7.27`.
 - **Versions:** 0.8.0 to 0.8.9 (final accepted candidate: 0.8.9).
 
 ## Goal approved 2026-12-14
@@ -63,9 +63,9 @@ installation on working hardware.
 | **0.8.1** | M2 — Source access | Verify Internet downloads, local Ethernet SSH networking, and fully disconnected removable media (USB networking deferred to 0.8.4 / M5). | Proved on `dev` (2026-12-14) |
 | **0.8.2** | M3 — Guided installation | Prove the confirmed Make workflow on the MacBookPro9,2 pilot and verify graphics, input, power, sound and suspend. | Proved on `dev` (2026-12-14) |
 | **0.8.3** | M4 — Repeatable installation | Protect connectivity during stump cuts. Measure manual steps and time across clean, bare-rootstock and in-place installs. | Proved on `dev` (2026-12-14) |
-| **0.8.4** | M5 — Pin refresh & hardware breadth | Refresh `components.lock` to the post-P35/D308 bug-fixed `dev` heads (`libtam 0.30.2`, `tam-stem 0.3.5`, `tam-twig 0.4.21`, `tam-pane 0.8.40`, `tam-bud 0.85.0` / `e7b845d`, `tam-hide 0.3.6`, `tam-last 0.3.13`), verify `tam-pane 0.8.40` on real displays (B51/B52), and exercise existing PCs, `MacBookAir6,1`, and `MacBookPro11,3` independently. | Proved (2026-12-15, Test on `bosgame`, 6 hosts; USB-Ethernet dongle carried) |
-| **0.8.5** | M6 — Diagnostics and offline help | Match probes to hardware and cover every blocker in Volume 0 and plain text. `tam-pane` picks the GPU with the connected display when a computer has two. | Next |
-| **0.8.6** | M7 — Isolated containers | Run on macOS and Windows without changing the host systems. | Planned |
+| **0.8.4** | M5 — Pin refresh & hardware breadth | Refresh `components.lock` to the post-P35/D308 bug-fixed `dev` heads (`libtam 0.30.2`, `tam-stem 0.3.5`, `tam-twig 0.4.21`, `tam-pane 0.8.40`, `tam-bud 0.85.0` / `e7b845d`, `tam-hide 0.3.6`, `tam-last 0.3.13`), verify `tam-pane 0.8.40` on real displays (B51/B52), and exercise existing PCs, `MacBookAir6,1`, and `MacBookPro11,3` independently. | Proved (2026-12-15, Run, 6 hosts; USB-Ethernet dongle carried) |
+| **0.8.5** | M6 — Diagnostics and offline help | Match probes to hardware and cover every blocker in Volume 0 and plain text. `tam-pane` picks the GPU with the connected display when a computer has two. | Done (2026-12-16, Test on `bosgame`) |
+| **0.8.6** | M7 — Isolated containers | Run the command-line programs on macOS and Windows without changing the host systems. | In progress; rehearsed on Linux (2026-12-16) |
 | **0.8.7** | M8 — Arch and container integration | Complete the Arch and isolated-container trials; final acceptance moved to 0.8.9 (D309). | Planned |
 | **0.8.8** | M9 — Alpine rootstock | Prove a clean Alpine Linux install with OpenRC, `apk` ecosystem packages and offline help. | Planned (D309) |
 | **0.8.9** | M10 — Void rootstock and acceptance | Prove a clean Void Linux install with runit and `xbps`, then accept and Release the final candidate with separate stage decisions. | Planned (D309) |
@@ -80,6 +80,7 @@ Each milestone is gated by explicit **Measured** (command/test output), **Observ
 - **0.8.3 (M4):** `tam chop` preserves Mac connectivity packages and re-grows Bear Swamp cleanly over SSH; at least one stump-cut cycle and one clean-install cycle pass on expendable hosts with rollback points recorded and script size/install time measured; Fred approves each destructive target before execution.
 - **0.8.4 (M5):** `components.lock` pins the verified post-P35/D308 `dev` heads (`libtam 0.30.2`, `tam-stem 0.3.5`, `tam-twig 0.4.21`, `tam-pane 0.8.40`, `tam-bud` `f4969bf` pinning `libtam 0.30.2`, `tam-hide 0.3.6`, `tam-last 0.3.13`) with `tam-twig` `tests/smoke.lua` passing, and `tam-pane 0.8.40` passes physical display checks (cross-monitor Go focus B51; display disable with pointer on bar B52). Recheck the three existing PC installations. `tam grow verify` and `tam-desktop-test` pass on `MacBookAir6,1` and `MacBookPro11,3`, with physical verification of USB transport, `BCM4360` Wi-Fi, 1366×768 dock layout, 2880×1800 HiDPI scaling, dual-GPU handling, audio, backlight, `mbpfan`, and suspend/resume.
 - **0.8.5 (M6):** Fixture tests and physical checks agree for networking, storage, Broadcom firmware, Apple input, cooling and dual GPUs. A user can explain each stop and next action offline with Volume 0 alone or the plain-text copy before boot. Begin entries at discovery, including the observed SATA stall and missing BCM4360 interface.
+  **Result (2026-12-16):** passed on `bosgame`, `MacBookPro11,3`, `MacBookAir6,1` and `MacBook5,1`; the `MacBook5,1` run covered installation, probes and offline help, with no 0.8.5 desktop test recorded. Fred accepted two hardware limits on the `MacBook5,1`: a failed internal SATA drive or cable, and a GeForce 9400M that needs software rendering. Known defect: the `nouveau` warning is skipped without root ([B9](https://github.com/greenermoose/tam-bud/blob/dev/bugs/B9-nouveau-warning-skipped.md)).
 - **0.8.6 (M7):** Bear Swamp builds and runs inside isolated macOS and Windows containers with `/usr/bin/tam --version` and core CLI checks passing, and zero host OS files, boot settings, or services disturbed.
 - **0.8.7 (M8):** Complete the Arch and isolated-container trials by each source path using only the provided instructions. Review any unsupported hardware separately. All pinned component suites, installed verification, and physical workflows pass across the approved fleet's Arch hosts. Final acceptance moves to 0.8.9 (D309).
 - **0.8.8 (M9):** A clean Alpine Linux target obtains the bud and inputs by Internet, local link or removable media, and `tam grow verify` and `tam-desktop-test` pass with `apk` ecosystem packages and OpenRC service ownership. Offline help explains the Alpine blockers found. Fred approves each destructive step and its rollback point (D309).
@@ -87,15 +88,15 @@ Each milestone is gated by explicit **Measured** (command/test output), **Observ
 
 ## Blockers to cover in 0.8.5
 
-Found during the installs through 0.8.4. Only the SATA stall and the missing
-BCM4360 interface have Volume 0 and plain-text entries so far.
+Found during the installs through 0.8.4. All have Volume 0 and plain-text
+entries from 0.8.5.
 
 | Hardware or stage | Blocker | What worked |
 | --- | --- | --- |
 | `MacBook5,1` (Late 2008) | Boot stalls on `ata1: reset failed` | Remove the failing drive; install to USB |
 | `MacBookAir6,1`, `MacBookPro11,3` | No `BCM4360` Wi-Fi on stock media | `broadcom-wl-dkms` from offline media, `linux` and `linux-headers` at one version |
-| `MacBookPro11,3` | `tam-pane` refuses two GPUs | One-shot boot entry with `modprobe.blacklist=i915`; 0.8.5 teaches `tam-pane` to pick the GPU with the connected display |
-| Kepler and older NVIDIA | `nouveau` has atomic modesetting off | `nouveau.atomic=1`; a `tam-stem` default on `dev`, in no candidate yet |
+| `MacBookPro11,3` | `tam-pane` refuses two GPUs | From 0.8.5 `tam-pane` picks the GPU with the connected display; before that, a one-shot boot entry with `modprobe.blacklist=i915` |
+| Kepler and older NVIDIA | `nouveau` has atomic modesetting off | `nouveau.atomic=1`, the default from 0.8.5; run `mkinitcpio -P` if `nouveau` loads in the initramfs |
 | GeForce 9400M | 3D faults give a blank screen | Mesa software rendering; Chromium stays unusable |
 | NVIDIA MCP79 Ethernet | `forcedeth` hangs the machine | `forcedeth.msi=0 forcedeth.msix=0` |
 | `BCM4322` Wi-Fi | No firmware | `b43-fwcutter` and `b43-firmware` |
@@ -122,4 +123,4 @@ non-Mac hosts.
 ## Open points
 
 - USB-Ethernet / Thunderbolt-Ethernet adapter details for the Ethernet-less Mac targets (`MacBookAir6,1` and `MacBookPro11,3`). Both were installed over Wi-Fi in 0.8.4; the wired link is still unproved and waits for the adapter.
-- Container runtime and isolation mechanism for the macOS and Windows targets in M7.
+- Podman is chosen for the macOS and Windows targets in M7. Emulating x86_64 on an Apple silicon Mac is unproved. The [bud plan](https://github.com/greenermoose/tam-bud/blob/dev/docs/plans/bear-swamp.md) (TCK39.4) owns the container install.
