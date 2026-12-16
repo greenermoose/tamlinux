@@ -12,9 +12,9 @@ distinct kinds of influence: historical base, system building blocks, and
 ideas for the future. Neither an inspiration nor a survey finding commits
 Tamlinux to adopting a project's code or design without deliberate review.
 
-Next rootstocks after Arch: **Alpine** and **Void Linux with runit and
-Btrfs** (planned for 0.10). If Void presents a showstopper, try **antiX
-Linux Core with runit**. See the
+Next rootstocks after Arch: **Alpine** with OpenRC (0.8.8) and **Void Linux
+with runit and Btrfs** (0.8.9), proved inside Bear Swamp. If Void presents a
+showstopper, try **antiX Linux Core with runit**. See the
 [base operating system plan](plans/P03-base-operating-system.md). Historical
 surveys describe the target in scope when they were conducted.
 

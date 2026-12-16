@@ -16,9 +16,9 @@ not a universal age cutoff.
 
 ## Target and fallback
 
-The Arch workstation remains the working development system. Nash Pendula
-(0.10) separately proves Alpine and Void rootstock installs. This phase then
-tests a second systemd rootstock before the native **Void Linux** pilot, which
+The Arch workstation remains the working development system. Bear Swamp
+proves Alpine with OpenRC at 0.8.8 and Void with runit at 0.8.9. This phase
+then tests a second systemd rootstock before the native **Void Linux** pilot, which
 uses **runit** for init and service supervision and **Btrfs** as the preferred
 filesystem. If Void presents a showstopper, **antiX Linux Core with runit**
 remains the later fallback. Build on the

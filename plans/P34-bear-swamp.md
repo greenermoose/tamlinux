@@ -2,7 +2,7 @@
 
 - **Phase:** PH04
 - **Status:** Active (`0.8.0` M1 Run; `0.8.1`–`0.8.3` proved on `dev`; `0.8.4` M5 in Test on `bosgame` and verified across 6 PC/Mac hosts, and running with limits on a seventh; `0.8.5` M6 next). Northern Torch released at `0.7.27`.
-- **Versions:** 0.8.0 to 0.8.7 (or the final accepted 0.8.x candidate).
+- **Versions:** 0.8.0 to 0.8.9 (final accepted candidate: 0.8.9).
 
 ## Goal approved 2026-12-14
 
@@ -18,9 +18,9 @@ Four older Intel Macs followed in 0.8.2 to 0.8.4. Stock media
 and initial Linux setup belong to the distribution. Help must still cover
 problems that prevent the bud from starting.
 
-Bear Swamp targets Arch Linux on x86_64. Keep package installation and
-service management specific to the rootstock. Alpine with OpenRC and Void
-with runit are scheduled for initial trials in 0.10.
+Bear Swamp starts on Arch Linux on x86_64, then proves Alpine with OpenRC at
+0.8.8 and Void with runit at 0.8.9. Keep package installation and service
+management specific to the rootstock.
 
 ## Obtaining the installation materials
 
@@ -66,7 +66,9 @@ installation on working hardware.
 | **0.8.4** | M5 — Pin refresh & hardware breadth | Refresh `components.lock` to the post-P35/D308 bug-fixed `dev` heads (`libtam 0.30.2`, `tam-stem 0.3.5`, `tam-twig 0.4.21`, `tam-pane 0.8.40`, `tam-bud 0.85.0` / `e7b845d`, `tam-hide 0.3.6`, `tam-last 0.3.13`), verify `tam-pane 0.8.40` on real displays (B51/B52), and exercise existing PCs, `MacBookAir6,1`, and `MacBookPro11,3` independently. | Proved (2026-12-15, Test on `bosgame`, 6 hosts; USB-Ethernet dongle carried) |
 | **0.8.5** | M6 — Diagnostics and offline help | Match probes to hardware and cover every blocker in Volume 0 and plain text. `tam-pane` picks the GPU with the connected display when a computer has two. | Next |
 | **0.8.6** | M7 — Isolated containers | Run on macOS and Windows without changing the host systems. | Planned |
-| **0.8.7** | M8 — Acceptance and Release | Prove the full experience on one final 0.8.x candidate, with separate stage decisions. | Planned |
+| **0.8.7** | M8 — Arch and container integration | Complete the Arch and isolated-container trials; final acceptance moved to 0.8.9 (D309). | Planned |
+| **0.8.8** | M9 — Alpine rootstock | Prove a clean Alpine Linux install with OpenRC, `apk` ecosystem packages and offline help. | Planned (D309) |
+| **0.8.9** | M10 — Void rootstock and acceptance | Prove a clean Void Linux install with runit and `xbps`, then accept and Release the final candidate with separate stage decisions. | Planned (D309) |
 
 ## Acceptance gates
 
@@ -79,7 +81,9 @@ Each milestone is gated by explicit **Measured** (command/test output), **Observ
 - **0.8.4 (M5):** `components.lock` pins the verified post-P35/D308 `dev` heads (`libtam 0.30.2`, `tam-stem 0.3.5`, `tam-twig 0.4.21`, `tam-pane 0.8.40`, `tam-bud` `f4969bf` pinning `libtam 0.30.2`, `tam-hide 0.3.6`, `tam-last 0.3.13`) with `tam-twig` `tests/smoke.lua` passing, and `tam-pane 0.8.40` passes physical display checks (cross-monitor Go focus B51; display disable with pointer on bar B52). Recheck the three existing PC installations. `tam grow verify` and `tam-desktop-test` pass on `MacBookAir6,1` and `MacBookPro11,3`, with physical verification of USB transport, `BCM4360` Wi-Fi, 1366×768 dock layout, 2880×1800 HiDPI scaling, dual-GPU handling, audio, backlight, `mbpfan`, and suspend/resume.
 - **0.8.5 (M6):** Fixture tests and physical checks agree for networking, storage, Broadcom firmware, Apple input, cooling and dual GPUs. A user can explain each stop and next action offline with Volume 0 alone or the plain-text copy before boot. Begin entries at discovery, including the observed SATA stall and missing BCM4360 interface.
 - **0.8.6 (M7):** Bear Swamp builds and runs inside isolated macOS and Windows containers with `/usr/bin/tam --version` and core CLI checks passing, and zero host OS files, boot settings, or services disturbed.
-- **0.8.7 (M8):** Complete an installation by each source path using only the provided instructions. Review any unsupported hardware separately. All pinned component suites, installed verification, and physical workflows pass across the approved fleet; Fred issues separate Test, Run, and Release words for the exact final candidate.
+- **0.8.7 (M8):** Complete the Arch and isolated-container trials by each source path using only the provided instructions. Review any unsupported hardware separately. All pinned component suites, installed verification, and physical workflows pass across the approved fleet's Arch hosts. Final acceptance moves to 0.8.9 (D309).
+- **0.8.8 (M9):** A clean Alpine Linux target obtains the bud and inputs by Internet, local link or removable media, and `tam grow verify` and `tam-desktop-test` pass with `apk` ecosystem packages and OpenRC service ownership. Offline help explains the Alpine blockers found. Fred approves each destructive step and its rollback point (D309).
+- **0.8.9 (M10):** A clean Void Linux target proves the same routes with `xbps` and runit, comparing musl and glibc where available and checking return to plain Void. Then complete an installation by each source path on the full accepted fleet, using only the provided instructions; all pinned component suites, installed verification, and physical workflows pass. Fred issues separate Test, Run, and Release words for the exact final `0.8.9` candidate (D309).
 
 ## Blockers to cover in 0.8.5
 
@@ -102,7 +106,12 @@ BCM4360 interface have Volume 0 and plain-text entries so far.
 
 ## Dependencies
 
-Bear Swamp targets the `arch-systemd` (`x86_64`) rootstock only (`rootstocks.json` and `dependencies.json`). Optional Mac hardware support (`b43-firmware`, `broadcom-wl-dkms`, `mbpfan`) is host-specific rootstock configuration, not a mandatory dependency for non-Mac hosts.
+Bear Swamp starts on `arch-systemd` (`x86_64`) and adds `alpine-openrc` at
+0.8.8 and `void-runit` at 0.8.9 (`rootstocks.json` and `dependencies.json`).
+Keep ecosystem package ownership per rootstock (`pacman`, `apk`, `xbps`).
+Optional Mac hardware support (`b43-firmware`, `broadcom-wl-dkms`, `mbpfan`)
+is host-specific rootstock configuration, not a mandatory dependency for
+non-Mac hosts.
 
 ## Risks
 

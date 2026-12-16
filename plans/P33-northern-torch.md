@@ -106,7 +106,8 @@ the independent `tamlinux.display` quick controls. Prove workspaces,
 indicators, version, clock, weather, tides, keyboard, agents, sysinfo,
 Monitors and Display in development and on the final installed delivery.
 Extra tray and power work follows the dock roadmap. Arch is the release
-rootstock; Alpine and Void move to 0.10 and session locking to 0.9.
+rootstock; Alpine and Void moved into Bear Swamp at 0.8.8/0.8.9 (D309) and
+session locking stays in 0.9.
 
 15. **Delete Hyprland, Foot, Quickshell, and UWSM desktop dependencies
     (Done — 0.7.27):**

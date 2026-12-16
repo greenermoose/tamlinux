@@ -15,9 +15,9 @@ repository, developed in public on branch `dev`.
 | **PH01** | 0.4.8–0.5.12 | Standalone Tamlinux and the Blue Sparkler input and appearance baseline | [P32-early-releases.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P32-early-releases.md) | Done (2026-11-01) |
 | **PH02** | 0.6.42 | KBN WB dependable Arch/Hyprland baseline and locked source installs across the fleet | [P01-kbn-wb-baseline.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P01-kbn-wb-baseline.md) | Done (2026-11-27) |
 | **PH03** | 0.7.x | Northern Torch: native desktop, Arch dependency closure, fleet acceptance and Release | [P33-northern-torch.md](plans/P33-northern-torch.md) | Released at 0.7.27 |
-| **PH04** | 0.8.0–0.8.7 | Bear Swamp: guided installation across computers and isolated macOS/Windows containers | [P34-bear-swamp.md](plans/P34-bear-swamp.md) | Active (`0.8.0` done; `0.8.1`–`0.8.3` proved on `dev`; `0.8.4` next) |
-| **PH05** | 0.9 | Newport Beauty: session locking and voice | [0.9 Session locking and voice](#09--session-locking-and-voice) | Planned |
-| **PH06** | 0.10 | Nash Pendula: GitLab migration and Alpine/Void rootstock proofs | [0.10 Migration and rootstocks](#010--migration-and-rootstocks) | Planned |
+| **PH04** | 0.8.0–0.8.9 | Bear Swamp: guided installation across computers, isolated macOS/Windows containers and Arch/Alpine/Void rootstocks | [P34-bear-swamp.md](plans/P34-bear-swamp.md) | Active (`0.8.0` done; `0.8.1`–`0.8.3` proved on `dev`; `0.8.4` next; Alpine `0.8.8` and Void `0.8.9` planned) |
+| **PH05** | 0.9 | Newport Beauty: full Craftsbury Flats program set, session locking and voice | [0.9 Full program set, locking and voice](#09--full-program-set-locking-and-voice) | Planned |
+| **PH06** | 0.10 | Nash Pendula: GitLab migration, website and public beta announcement | [0.10 Migration, website and beta](#010--migration-website-and-beta) | Planned |
 | **PH07** | 1.0.0 | Craftsbury Flats: bug squash and public distribution | [1.0 Distribution](#10--distribution) | Planned |
 | **PH08** | 1.1–1.3 | Additional systemd distribution, Void/runit, and minimal-base proofs | [P03-base-operating-system.md](plans/P03-base-operating-system.md) | Planned |
 
@@ -73,12 +73,13 @@ repository, developed in public on branch `dev`.
 
 <a id="08--install-breadth"></a>
 
-### Phase PH04: Bear Swamp install breadth (0.8.0–0.8.7) — [P34-bear-swamp.md](plans/P34-bear-swamp.md)
+### Phase PH04: Bear Swamp install breadth (0.8.0–0.8.9) — [P34-bear-swamp.md](plans/P34-bear-swamp.md)
 
 Grow from Arch with a minimal bud. Support independent Internet installs
 and install fests with a local connection or removable media. Verify on
-PCs and Intel Macs. Document every blocker offline from the first trial.
-An accepted hardware stop leaves that computer unsupported.
+PCs and Intel Macs, and prove Alpine with OpenRC at 0.8.8 and Void with
+runit at 0.8.9. Document every blocker offline from the first trial. An
+accepted hardware stop leaves that computer unsupported.
 
 | Version | Milestone | Status |
 | --- | --- | --- |
@@ -89,22 +90,26 @@ An accepted hardware stop leaves that computer unsupported.
 | **0.8.4** | M5 — Pin refresh & hardware breadth. Refresh `components.lock` to the post-P35/D308 bug-fixed `dev` heads (`libtam 0.30.2`, `tam-stem 0.3.5`, `tam-twig 0.4.21`, `tam-pane 0.8.40`, `tam-bud` `e7b845d`, `tam-hide 0.3.6`, `tam-last 0.3.13`), verify `tam-pane 0.8.40` on real displays (B51/B52), and exercise existing PCs, `MacBookAir6,1`, and `MacBookPro11,3` independently. | Proved (2026-12-15, Test on `bosgame`, 6 hosts; USB-Ethernet dongle carried) |
 | **0.8.5** | M6 — Diagnostics and offline help. Match probes to hardware and cover every blocker in Volume 0 and plain text, including those found in the 0.8.4 installs ([list](plans/P34-bear-swamp.md#blockers-to-cover-in-085)). Teach `tam-pane` to pick the GPU with the connected display on computers with two. | Next |
 | **0.8.6** | M7 — Isolated containers. Run on macOS and Windows without changing the host systems. | Planned |
-| **0.8.7** | M8 — Acceptance and Release. Prove the full experience on one final 0.8.x candidate, with separate stage decisions. | Planned |
+| **0.8.7** | M8 — Arch and container integration candidate; final acceptance moved to 0.8.9 (D309). | Planned |
+| **0.8.8** | M9 — Prove an Alpine Linux rootstock with OpenRC (D309). | Planned |
+| **0.8.9** | M10 — Prove a Void Linux rootstock with runit, then accept and Release the final candidate with separate stage decisions (D309). | Planned |
 
-<a id="09--session-locking-and-voice"></a>
+<a id="09--full-program-set-locking-and-voice"></a>
 
-### Phase PH05: Newport Beauty session locking and voice (0.9)
+### Phase PH05: Newport Beauty full program set, locking and voice (0.9)
 
-Prove `tam-hide` session locking and fleet voice transcription on the Arch
-installs accepted in Bear Swamp. Bring back notifications, Do Not Disturb and
-the volume and brightness display inside `tam-dock` (tam-twig P07).
+Decide and make working the full program set to ship in Craftsbury Flats.
+Prove `tam-hide` session locking and fleet voice transcription on the installs
+accepted in Bear Swamp. Bring back notifications, Do Not Disturb and the
+volume and brightness display inside `tam-dock` (tam-twig P07).
 
-<a id="010--migration-and-rootstocks"></a>
+<a id="010--migration-website-and-beta"></a>
 
-### Phase PH06: Nash Pendula migration and rootstocks (0.10)
+### Phase PH06: Nash Pendula migration, website and beta (0.10)
 
-Move the repositories from GitHub to GitLab and prove Alpine and Void
-rootstock installs.
+Move the repositories from GitHub to GitLab, bring `tamlinux.org` online with
+a swag store, and make the Tamlinux-only public beta announcement. Alpine and
+Void rootstock proofs are in Bear Swamp 0.8.8 and 0.8.9 (D309).
 
 <a id="10--distribution"></a>
 
