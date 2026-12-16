@@ -30,8 +30,8 @@ Note: This repository is an explainer, not an installer.
   Follows the tam-idol 1.5.1 standard.
 
   Status
-  Latest release: 0.7.27 Northern Torch. Bear Swamp 0.8.0 (M1) is done;
-  0.8.1 (M2) is next.
+  Latest release: 0.7.27 Northern Torch. Bear Swamp 0.8 is in
+  development; <ROADMAP.md> has the current milestone.
 
 
 WHAT TAMLINUX IS
@@ -53,7 +53,8 @@ Northern Torch 0.7 was released at 0.7.27 on Arch Linux. Bear Swamp 0.8
 aims to make installation repeatable across computers, starting with
 existing PCs and Intel Macs. See <plans/P34-bear-swamp.md> for the planned
 guided Make workflow from tam-bud, Internet and install-fest routes,
-offline troubleshooting and separate macOS and Windows container trials.
+offline troubleshooting, and <plans/P36-try-tamlinux-apps.md> for the
+Windows and macOS apps that will make Tamlinux easy to try.
 The roadmap then sequences session locking and voice, additional rootstocks,
 GitLab migration, and distribution; see <ROADMAP.md> for the current order.
 Void is a later rootstock pilot, not the current base.

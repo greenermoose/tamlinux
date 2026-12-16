@@ -883,3 +883,6 @@ Candidate 0.6.30: [source selection](work/history/0.6.30-candidate-selection.md)
 2026-12-12: Codex CLI `0.177.3` (`gpt-6.2-sol`) pins and builds the 0.7.27 source delivery. [Record](work/W87-0.7.27-delivery).
 
 2026-12-13: Codex CLI `0.177.4` (`gpt-6.2-sol`) verifies and publishes the accepted Northern Torch 0.7.27 delivery. [Record](work/W88-0.7.27-release).
+
+
+2026-12-16: Claude Code `2.1.349` (`claude-opus-5-5`) plans the 0.8.6 Windows and macOS apps for trying Tamlinux. [Record](work/W92-try-tamlinux-apps).

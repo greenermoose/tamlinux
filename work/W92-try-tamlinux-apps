@@ -1,0 +1,41 @@
+W92 TRY TAMLINUX APPS
+
+Date: 2026-12-16
+AI harness: Claude Code 2.1.349
+AI model: claude-opus-5-5
+
+GUIDANCE
+
+  Fred: "0.8.6 is meant to show the desktop. The VM trial should wait
+  until the 0.8.6 instructions are done. From the pros and cons, seems
+  like ease of installation strongly favors creating a native app for
+  Windows and a native app for MacOS that people can download and try.
+  That is the user experience I am aiming for. I don't want it to be a
+  major hassle just to see what Tamlinux looks like on your computer."
+
+  Fred: "Write up the goals, especially the key criteria that the whole
+  point of the Windows and MacOS installers are to make it as easy as
+  possible to try Tamlinux, and the plans. [...] just tee things up for
+  another AI agent to actually do the work to build a native Windows app
+  and a native MacOS app (or possibly two: one for Intel Macs and one for
+  ARM Macs)."
+
+DONE
+
+  - Wrote plans/P36-try-tamlinux-apps.md: goal, key criteria, approach,
+    eight work slices, risks and Fred's open points.
+  - Changed 0.8.6 (M7) in ROADMAP.md and P34 from command-line containers
+    to the apps. Corrected the stale status in README.
+  - Checked the development computer: QEMU 11.1.4 and KVM work without
+    root, but there is no window display or virtio graphics device.
+    Slice 1 is written around that.
+
+FAILED
+
+  Nothing was built or run. The numbers in the criteria are proposals.
+  Apple's Virtualization framework and Windows 11 Home support for the
+  hypervisor feature come from documentation and are untested here.
+
+HANDOFF
+
+  Start at P36 slice 1.
