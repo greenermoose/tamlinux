@@ -32,8 +32,7 @@ NEXT
      need Fred or his computers. Read its Key criteria first: ease of use
      decides every choice. Now that is slice 1, seeing the desktop in a
      VM on the Linux development computer. It needs no root, package
-     installs or Fred. Its first step checks that the Podman rehearsal
-     in tam-bud is finished.
+     installs or Fred. The Podman rehearsal it waited for is done.
      When a slice ends, mark it in P36, write its result there, and
      point this item at the next one.
      Leave VERSION and components.lock here alone until Fred asks for the

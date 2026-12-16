@@ -102,10 +102,8 @@ when a slice ends.
 Prove that Tamlinux starts in a plain VM on the Linux development computer.
 Software only; no root, package installs or Fred needed.
 
-1. Check that the Podman instructions are finished: `work/WHATNOW` in
-   `tam-bud` no longer lists their rehearsal under NEXT. If it does and no
-   other session holds that work, finish it first. Fred wants it done before
-   this trial.
+1. The prerequisite is met: the Podman instructions were finished and
+   rehearsed on Linux on 2026-12-16 (`tam-bud` W63).
 2. In a scratch folder, download the official Arch `basic` image
    (`Arch-Linux-x86_64-basic.qcow2`) from
    `https://geo.mirror.pkgbuild.com/images/latest/`. Check its SHA256 and
