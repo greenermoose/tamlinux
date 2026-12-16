@@ -22,8 +22,11 @@ STATE
 
 NEXT
 
-  1. 0.8.6 containers: follow TCK39.4 in tam-bud's
-     docs/plans/bear-swamp.md.
+  1. 0.8.6 containers: write and rehearse the container instructions.
+     The work is in tam-bud: "Next slice" under TCK39.4 in its
+     docs/plans/bear-swamp.md. Leave VERSION and components.lock here
+     alone until Fred asks for the 0.8.6 candidate. Grow refuses a lock
+     that differs from the recorded 0.8.5 delivery.
   2. plans/P35-dependency-shrink.md phase 2, steps 7 to 9.
 
 WAITING FOR FRED
