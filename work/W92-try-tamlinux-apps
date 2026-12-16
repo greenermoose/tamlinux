@@ -20,10 +20,17 @@ GUIDANCE
   and a native MacOS app (or possibly two: one for Intel Macs and one for
   ARM Macs)."
 
+  Fred: "Yes, create a new repo called tam-zest for the apps, and use the
+  phrase "Get a zest for Tamlinux""
+
+  Fred: "Tamlinux is a source-code-only-installs project."
+
 DONE
 
-  - Wrote plans/P36-try-tamlinux-apps.md: goal, key criteria, approach,
-    eight work slices, risks and Fred's open points.
+  - Wrote plans/P36-try-tamlinux-apps.md, then moved its criteria, design
+    and slices to the new tam-zest repository. P36 is now a summary.
+  - Replaced the first draft's downloadable apps with apps people build.
+    Windows comes first.
   - Changed 0.8.6 (M7) in ROADMAP.md and P34 from command-line containers
     to the apps. Corrected the stale status in README.
   - Checked the development computer: QEMU 11.1.4 and KVM work without
@@ -38,4 +45,4 @@ FAILED
 
 HANDOFF
 
-  Start at P36 slice 1.
+  Start at tam-zest's work/WHATNOW.

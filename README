@@ -54,7 +54,8 @@ aims to make installation repeatable across computers, starting with
 existing PCs and Intel Macs. See <plans/P34-bear-swamp.md> for the planned
 guided Make workflow from tam-bud, Internet and install-fest routes,
 offline troubleshooting, and <plans/P36-try-tamlinux-apps.md> for the
-Windows and macOS apps that will make Tamlinux easy to try.
+Windows and macOS apps, built from source in tam-zest, that will make
+Tamlinux easy to try.
 The roadmap then sequences session locking and voice, additional rootstocks,
 GitLab migration, and distribution; see <ROADMAP.md> for the current order.
 Void is a later rootstock pilot, not the current base.

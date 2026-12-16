@@ -4,10 +4,11 @@ Updated: 2026-12-16, with W92
 
 STATE
 
-  W92. 0.8.6 now shows the desktop: download-and-open apps for Windows
-  and macOS that make trying Tamlinux as easy as possible. The goal, key
-  criteria and work slices are in plans/P36-try-tamlinux-apps.md. No app
-  code exists yet.
+  W92. 0.8.6 shows the desktop on Windows, as easily as possible, from an
+  app people build with a C build chain. The Mac app follows. The new
+  tam-zest repository owns the criteria, slices and code; P36 is the
+  summary. Installs are from source only: never distribute binaries.
+  No app code exists yet.
 
   W91. Terminal UX research is in ideas/terminal-ux/synthesis.md. No changes
   to workstation pins or deliveries.
@@ -27,14 +28,11 @@ STATE
 
 NEXT
 
-  1. 0.8.6: "Do the next work slice" means the first slice in
-     plans/P36-try-tamlinux-apps.md that is not marked done and does not
-     need Fred or his computers. Read its Key criteria first: ease of use
-     decides every choice. Now that is slice 1, seeing the desktop in a
-     VM on the Linux development computer. It needs no root, package
-     installs or Fred. The Podman rehearsal it waited for is done.
-     When a slice ends, mark it in P36, write its result there, and
-     point this item at the next one.
+  1. 0.8.6: "Do the next work slice" means the first item under NEXT in
+     work/WHATNOW of the tam-zest repository, cloned beside this one
+     (https://github.com/greenermoose/tam-zest). Go there and follow it.
+     It is the demo app for Windows, then macOS. Change this repository
+     only to update the 0.8.6 rows in ROADMAP.md and P34.
      Leave VERSION and components.lock here alone until Fred asks for the
      0.8.6 candidate. Grow refuses a lock that differs from the recorded
      0.8.5 delivery.
@@ -43,8 +41,6 @@ NEXT
 WAITING FOR FRED
 
   The Run decision for 0.8.5.
-
-  The five open points at the end of P36. None blocks slices 1 to 3.
 
   Exact Package, Test, Run and Release decisions for future candidates.
   Protected host actions retain separate approvals and rollback points.
