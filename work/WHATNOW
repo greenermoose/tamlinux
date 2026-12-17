@@ -1,14 +1,13 @@
 WHATNOW
 
-Updated: 2026-12-16, with W92
+Updated: 2026-12-17, with W93
 
 STATE
 
-  W92. 0.8.6 shows the desktop on Windows, as easily as possible, from an
-  app people build with a C build chain. The Mac app follows. The new
-  tam-zest repository owns the criteria, slices and code; P36 is the
-  summary. Installs are from source only: never distribute binaries.
-  No app code exists yet.
+  W93. Windows feasibility was accepted on 2026-12-17. Remaining
+  WSL trial checks are deferred. tam-zest now has a native Mac app
+  source path for a stock ARM64 live ISO; Mac verification is pending.
+  P36 summarizes the demo. No product pins or stages changed.
 
   W91. Terminal UX research is in ideas/terminal-ux/synthesis.md. No changes
   to workstation pins or deliveries.
@@ -32,7 +31,7 @@ NEXT
      work/WHATNOW of the tam-zest repository, cloned beside this one
      (https://github.com/greenermoose/tam-zest). Go there and follow it.
      It is the demo app for Windows, then macOS. Change this repository
-     only to update the 0.8.6 rows in ROADMAP.md and P34.
+     to update P36, the 0.8.6 rows and the work handoff.
      Leave VERSION and components.lock here alone until Fred asks for the
      0.8.6 candidate. Grow refuses a lock that differs from the recorded
      0.8.5 delivery.

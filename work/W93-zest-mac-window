@@ -1,0 +1,30 @@
+W93 TRY TAMLINUX MAC WINDOW HANDOFF
+
+Date: 2026-12-17
+AI harness: Codex 0.178.0
+AI model: gpt-6.2-sol
+Commits: With this record
+Continues: W92
+
+GUIDANCE
+
+  Fred: "Do the next work slice of tam-zest and update the plans and
+  work files in the tamlinux repo, too. We are getting Tamlinux
+  working on Windows and MacOS."
+  Fred: "Implement the plan."
+
+DONE
+
+  Updated ROADMAP, P34 and P36 for accepted Windows WSL feasibility,
+  deferred full Windows trials and the first native Mac window source.
+  tam-zest W8 records its Darwin implementation and Linux test pass.
+  Product version, pins and stages remain unchanged.
+
+FAILED
+
+  Mac compile, signing and GUI trial await access to the M1 Mac.
+
+HANDOFF
+
+  Follow tam-zest WHATNOW for P03 slice 7. Keep the Mac demo and
+  full ARM64 port tracked independently.

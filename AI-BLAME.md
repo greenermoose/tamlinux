@@ -886,3 +886,5 @@ Candidate 0.6.30: [source selection](work/history/0.6.30-candidate-selection.md)
 
 
 2026-12-16: Claude Code `2.1.349` (`claude-opus-5-5`) plans the 0.8.6 Windows and macOS demo and moves its details to `tam-zest`. [Record](work/W92-try-tamlinux-apps).
+
+2026-12-17: Codex CLI `0.178.0` (`gpt-6.2-sol`) synchronizes the Windows feasibility and Mac slice 7 handoff. [Record](work/W93-zest-mac-window).
