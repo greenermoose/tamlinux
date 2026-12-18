@@ -8,7 +8,7 @@ Changes since Tamlinux 0.8.5 (Bear Swamp M7).
 - Add tam-moon 0.8.0, which installs the tam-moon command and the ffi
   and bit modules in /usr/lib/lua/5.5, so Tamlinux's Lua programs keep
   their fast C calls on standard Lua 5.5 (Plan 74).
-- tam 0.90.0: Grow builds and installs tam-moon; tam grow apply takes
+- tam 0.90.1: Grow builds and installs tam-moon; tam grow apply takes
   -q, -v and -vv to show less or more progress; guided installs work
   as root inside a container with --build-user and in places with no
   login service; Grow recognizes Void Linux and stops before the Arch

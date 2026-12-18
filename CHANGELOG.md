@@ -8,9 +8,9 @@ as defined in [`VERSIONING.md`](VERSIONING.md).
 
 ## [0.8.6]
 
-- Retire LuaJIT across Tamlinux (Plan 73, D310): every component's commands, desktop helpers, Grow and tests run on Lua 5.5 (`libtam` `6ba0f90`, `tam-alot` `645ef14`, `tam-stem` `dd8d987`, `tam-twig` `0.4.22` `029317e`, and build and test tooling in the other components), and all components adopt the tam-idol 1.8.1 standard.
+- Retire LuaJIT across Tamlinux (Plan 73, D310): every component's commands, desktop helpers, Grow and tests run on Lua 5.5 (`libtam` `0.30.3` `80e9fd0`, `tam-alot` `0.166.4` `a244186`, `tam-stem` `0.3.7` `71b9d89`, `tam-twig` `0.4.22` `029317e`, and build and test tooling in the other components), and all components adopt the tam-idol 1.8.1 standard.
 - Add `tam-moon` (`0.8.0`, `393361e`) to `components.lock` right after `libtam`; it installs `tam-moon` and `/usr/lib/lua/5.5/{ffi,bit}.so` (Plan 74).
-- Update `tam-bud` (`0.90.0 / 0.166.3`, `cd0d99e`): Grow builds and stages `tam-moon` with optional handling for older cultivars, `tam grow apply` verbosity levels (`0.88.0`), container-aware guided installs with `--build-user` (`0.89.x`), Void detection, Guide pages for the Podman trial, and the revised Welcome page.
+- Update `tam-bud` (`0.90.1 / 0.166.3`, `655ba15`): Grow builds and stages `tam-moon` with optional handling for older cultivars, `tam grow apply` verbosity levels (`0.88.0`), container-aware guided installs with `--build-user` (`0.89.x`), Void detection, Guide pages for the Podman trial, and the revised Welcome page.
 - Package Bear Swamp `0.8.6` for M7.
 
 ## [0.8.5]
