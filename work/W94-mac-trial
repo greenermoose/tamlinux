@@ -1,0 +1,26 @@
+W94 MAC LIVE GUEST TRIAL
+
+Date: 2026-12-17
+AI harness: Codex 0.178.0
+AI model: gpt-6.2-sol
+Commits: With this record
+Continues: W93
+
+GUIDANCE
+
+  Fred: "Installed"
+  Fred: "Fedora has booted and is asking me whether to install to the
+  hard drive."
+
+DONE
+
+  Updated P34, P36, ROADMAP and WHATNOW with the successful M1 build,
+  signing, installation tests and Fedora boot. See tam-zest W9.
+
+FAILED
+
+  Interactive Mac checks remain pending.
+
+HANDOFF
+
+  Follow tam-zest P03 and WHATNOW to finish the first Mac window.
