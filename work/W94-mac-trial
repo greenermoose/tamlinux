@@ -11,16 +11,18 @@ GUIDANCE
   Fred: "Installed"
   Fred: "Fedora has booted and is asking me whether to install to the
   hard drive."
+  Fred: "Move, resize and relaunch all work for Tam Zest."
 
 DONE
 
   Updated P34, P36, ROADMAP and WHATNOW with the successful M1 build,
-  signing, installation tests and Fedora boot. See tam-zest W9.
+  signing, installation tests, graphical Fedora boot, input and relaunch.
+  Slice 7 passed (tam-zest 0.3.0). See tam-zest W9.
 
 FAILED
 
-  Interactive Mac checks remain pending.
+  Nothing outstanding for slice 7.
 
 HANDOFF
 
-  Follow tam-zest P03 and WHATNOW to finish the first Mac window.
+  Follow tam-zest P03 slice 8 and WHATNOW for the actual desktop.

@@ -6,7 +6,8 @@ STATE
 
   W94. Windows feasibility was accepted on 2026-12-17. Remaining
   WSL trial checks are deferred. The native Mac app builds, signs and
-  boots Fedora on M1. Interactive Mac checks remain pending.
+  boots Fedora on M1. Fred passed all first-window checks, tam-zest 0.3.0.
+  Next is P03 slice 8: the actual Tamlinux desktop on ARM64.
   P36 summarizes the demo. No product pins or stages changed.
 
   W91. Terminal UX research is in ideas/terminal-ux/synthesis.md. No changes

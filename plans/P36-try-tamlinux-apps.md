@@ -1,6 +1,6 @@
 # P36 — Try Tamlinux on Windows and macOS
 
-- **Status:** In progress; Windows feasibility accepted 2026-12-17, first Mac window built, signed and booted Fedora on M1; interactive checks pending.
+- **Status:** In progress; Windows feasibility accepted 2026-12-17, first Mac window passed on M1 (tam-zest 0.3.0).
 - **Kind:** Supporting plan for PH04 ([P34](P34-bear-swamp.md)).
 - **Version:** 0.8.6 (M7).
 - **Owner repository:** [tam-zest](https://github.com/greenermoose/tam-zest)
@@ -35,7 +35,8 @@ evidence on 2026-12-17. Remaining [P02](https://github.com/greenermoose/tam-zest
 
 [P03](https://github.com/greenermoose/tam-zest/blob/dev/plans/P03-mac-app.md)
 slice 7 supplies the first native Mac window. The M1 Mac build, local signing, installation tests and Fedora boot passed.
-Live input and close/relaunch checks remain pending. Full ARM64
+Fred verified input, Retina, move/resize, and close/relaunch. Slice 7 is
+complete (tam-zest 0.3.0); slice 8 builds the actual Tamlinux desktop. Full ARM64
 support is tracked separately in [P04](https://github.com/greenermoose/tam-zest/blob/dev/plans/P04-arm64.md).
 
 ## Acceptance
