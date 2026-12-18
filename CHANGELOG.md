@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.8.6]
+
+- Retire LuaJIT across Tamlinux (Plan 73, D310): every component's commands, desktop helpers, Grow and tests run on Lua 5.5 (`libtam` `6ba0f90`, `tam-alot` `645ef14`, `tam-stem` `dd8d987`, `tam-twig` `0.4.22` `029317e`, and build and test tooling in the other components), and all components adopt the tam-idol 1.8.1 standard.
+- Add `tam-moon` (`0.8.0`, `393361e`) to `components.lock` right after `libtam`; it installs `tam-moon` and `/usr/lib/lua/5.5/{ffi,bit}.so` (Plan 74).
+- Update `tam-bud` (`0.90.0 / 0.166.3`, `cd0d99e`): Grow builds and stages `tam-moon` with optional handling for older cultivars, `tam grow apply` verbosity levels (`0.88.0`), container-aware guided installs with `--build-user` (`0.89.x`), Void detection, Guide pages for the Podman trial, and the revised Welcome page.
+- Package Bear Swamp `0.8.6` for M7.
+
 ## [0.8.5]
 
 - Update `tam-pane` (`0.8.41`, `0092f4f`) to select the GPU with connected display(s) on multi-GPU hosts (`tp_session_select_gpu_at`, plus optional `TAM_PANE_DRM_DEVICE` override) instead of refusing secondary GPUs (fixes `MacBookPro11,3` without `modprobe.blacklist=i915`).

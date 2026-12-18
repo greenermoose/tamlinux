@@ -1,0 +1,19 @@
+Tamlinux 0.8.6 version notes
+
+Changes since Tamlinux 0.8.5 (Bear Swamp M7).
+
+- Run Tamlinux's Lua programs on standard Lua 5.5 instead of LuaJIT.
+  Commands, the desktop, Grow and the tests in every component moved
+  together (Plan 73). LuaJIT is no longer needed.
+- Add tam-moon 0.8.0, which installs the tam-moon command and the ffi
+  and bit modules in /usr/lib/lua/5.5, so Tamlinux's Lua programs keep
+  their fast C calls on standard Lua 5.5 (Plan 74).
+- tam 0.90.0: Grow builds and installs tam-moon; tam grow apply takes
+  -q, -v and -vv to show less or more progress; guided installs work
+  as root inside a container with --build-user and in places with no
+  login service; Grow recognizes Void Linux and stops before the Arch
+  steps.
+- tam knowledge 0.166.3: the Guide explains the Podman command-line
+  trial and choosing the internet source by name, and the Welcome page
+  has new wording and the Tamlinux tree art.
+- tam-twig 0.4.22: the keyboard-shortcuts menu entry opens tam-keys.
