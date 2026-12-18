@@ -8,10 +8,12 @@ STATE
   and offline help passed on three Macs. The earlier 0.8.4 trial
   covered six computers plus software rendering on a seventh.
 
-  0.8.6 is in Test (delivery e976326, product 4cdbbeb). It brings
-  Lua 5.5 and tam-moon. Installed verification and all seven desktop
-  checks passed. The combined Guide is 0.166.4, despite the 0.166.3
-  in the version notes. Normal-use feedback is pending.
+  0.8.7 is in Test (delivery 7bce47d, product 6027ed2). It updates
+  tam-bud to 0.90.4 / 0.166.4 (B9 unreadable nouveau atomic warning fix
+  and updated source-path install instructions) on top of the 0.8.6
+  Lua 5.5 and tam-moon baseline. Installed verification (tam grow
+  verify, tam start --check) passed; full desktop battery and normal-use
+  feedback are pending.
 
   Northern Torch 0.7.27 remains the latest release. See P34 for Bear
   Swamp progress, P36 for the desktop demo and W91 for terminal research.
@@ -20,13 +22,12 @@ STATE
 
 NEXT
 
-  1. Inventory the 0.8.7 Arch integration candidate. Keep the frozen
-     0.8.6 delivery intact.
+  1. Complete normal-use verification and full desktop battery on 0.8.7.
   2. Continue the newcomer trial in tam-zest (P03 slice 11).
   3. P35 phase 2, steps 7 to 9.
 
 WAITING FOR FRED
 
-  Normal-use feedback on 0.8.6 and a separate Run decision.
+  Normal-use feedback on 0.8.7 and a separate Run decision.
   The Mac newcomer trial and the USB-Ethernet adapter trial.
   Future stage decisions and privileged steps need separate approval.
