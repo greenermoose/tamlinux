@@ -1,0 +1,12 @@
+Tamlinux 0.8.7 version notes
+
+Changes since Tamlinux 0.8.6 (Bear Swamp M7).
+
+- tam 0.90.3: tam look and tam grow preflight warn about nouveau
+  atomic modesetting even when /sys/module/nouveau/parameters/atomic
+  is unreadable without root (B9), checking /proc/cmdline and
+  modprobe.d configuration as fallback hints.
+- tam 0.90.4 / tam knowledge 0.166.4: updated Internet, local
+  Ethernet link, and offline removable media installation instructions
+  and the offline media README-OFFLINE.txt template for Lua 5.5 +
+  tam-moon bootstrap and repos/*.bundle paths.

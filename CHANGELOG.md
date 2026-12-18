@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.8.7]
+
+- Update `tam-bud` (`0.90.4 / 0.166.4`, `c8b783c`): fix B9 so `tam look` and `tam grow preflight` warn about `nouveau.atomic=1` even when `/sys/module/nouveau/parameters/atomic` is unreadable without root (`0.90.3`), and update the Internet, local Ethernet link, and offline removable media installation instructions and `README-OFFLINE.txt` template for Lua 5.5 + `tam-moon` bootstrap and `repos/*.bundle` paths (`0.90.4 / 0.166.4`).
+- Package Bear Swamp `0.8.7` (`deliveries/tamlinux-0.8.7.json`); other bespoke components remain at their verified `0.8.6` pins (`libtam` `80e9fd0` and `tam-alot` `a244186` match `tam-bud/source-build.json`).
+
 ## [0.8.6]
 
 - Retire LuaJIT across Tamlinux (Plan 73, D310): every component's commands, desktop helpers, Grow and tests run on Lua 5.5 (`libtam` `0.30.3` `80e9fd0`, `tam-alot` `0.166.4` `a244186`, `tam-stem` `0.3.7` `71b9d89`, `tam-twig` `0.4.22` `029317e`, and build and test tooling in the other components), and all components adopt the tam-idol 1.8.1 standard.
