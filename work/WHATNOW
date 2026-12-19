@@ -1,19 +1,23 @@
 WHATNOW
 
-Updated: 2026-12-18, with W96
+Updated: 2026-12-19, with W97
 
 STATE
+
+  0.8.8 (M9, Alpine with OpenRC) is in Develop. Grow builds every
+  component on Alpine 3.25.1, and the desktop runs from a console login
+  on a MacBookPro9,2. Installation there is not supported yet.
 
   Bear Swamp 0.8.5 is in Run (delivery 14beb94). Its hardware checks
   and offline help passed on three Macs. The earlier 0.8.4 trial
   covered six computers plus software rendering on a seventh.
 
-  0.8.7 is in Test (delivery 7bce47d, product 6027ed2). It updates
+  0.8.7 is in Run (delivery 7bce47d, product 6027ed2). It updates
   tam-bud to 0.90.4 / 0.166.4 (B9 unreadable nouveau atomic warning fix
   and updated source-path install instructions) on top of the 0.8.6
   Lua 5.5 and tam-moon baseline. Installed verification (tam grow
-  verify, tam start --check) passed; full desktop battery and normal-use
-  feedback are pending.
+  verify, tam start --check) and the
+  full desktop test passed.
 
   Northern Torch 0.7.27 remains the latest release. See P34 for Bear
   Swamp progress, P36 for the desktop demo and W91 for terminal research.
@@ -22,12 +26,14 @@ STATE
 
 NEXT
 
-  1. Complete normal-use verification and full desktop battery on 0.8.7.
+  1. Make Grow install, verify and roll back on Alpine, then prove M9 on
+     a clean system.
   2. Continue the newcomer trial in tam-zest (P03 slice 11).
   3. P35 phase 2, steps 7 to 9.
 
 WAITING FOR FRED
 
-  Normal-use feedback on 0.8.7 and a separate Run decision.
+  Hands-on checks of the Alpine desktop, and the target and rollback
+  point for the clean Alpine installation.
   The Mac newcomer trial and the USB-Ethernet adapter trial.
   Future stage decisions and privileged steps need separate approval.

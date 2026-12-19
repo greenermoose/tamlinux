@@ -67,7 +67,7 @@ installation on working hardware.
 | **0.8.5** | M6 — Diagnostics and offline help | Match probes to hardware and cover every blocker in Volume 0 and plain text. `tam-pane` picks the GPU with the connected display when a computer has two. | Done (2026-12-16, Test on `bosgame`) |
 | **0.8.6** | M7 — Try Tamlinux apps | Inside WSL on Windows, build the [tam-zest](https://github.com/greenermoose/tam-zest) app and see the desktop, as easily as possible ([P36](P36-try-tamlinux-apps.md)). The Mac app follows. | Windows feasibility accepted (2026-12-17); Mac slice 7 done (M1); delivery `e976326` (Lua 5.5 and tam-moon) in Test on `bosgame` since 2026-12-18 |
 | **0.8.7** | M8 — Arch and Try Tamlinux integration | Complete the Arch and Try Tamlinux trials; final acceptance moved to 0.8.9 (D309). | Planned |
-| **0.8.8** | M9 — Alpine rootstock | Prove a clean Alpine Linux install with OpenRC, `apk` ecosystem packages and offline help. | Planned (D309) |
+| **0.8.8** | M9 — Alpine rootstock | Prove a clean Alpine Linux install with OpenRC, `apk` ecosystem packages and offline help. | In progress. Grow builds the cultivar and the desktop runs on a live Alpine MacBookPro9,2 ([W97](../work/W97-alpine)) |
 | **0.8.9** | M10 — Void rootstock and acceptance | Prove a clean Void Linux install with runit and `xbps`, then accept and Release the final candidate with separate stage decisions. | Planned (D309) |
 
 ## Acceptance gates

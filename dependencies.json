@@ -5,6 +5,81 @@
     "Bear Swamp": {
       "series": "0.8",
       "rootstocks": {
+        "alpine-openrc": {
+          "package_manager": "apk",
+          "groups": {
+            "build_tools": [
+              "build-base",
+              "linux-headers",
+              "file",
+              "git",
+              "lua5.5",
+              "lua5.5-dev",
+              "pkgconf",
+              "ncurses",
+              "coreutils",
+              "bash"
+            ],
+            "build_libraries": [
+              "dbus-dev",
+              "elogind-dev",
+              "eudev-dev",
+              "libdrm-dev",
+              "wayland-dev",
+              "libffi-dev",
+              "pipewire-dev",
+              "libpng-dev",
+              "ncurses-dev",
+              "zlib-dev",
+              "mesa-dev",
+              "libinput-dev",
+              "glib-dev",
+              "gdk-pixbuf-dev",
+              "file-dev",
+              "cairo-dev",
+              "pango-dev",
+              "argon2-dev",
+              "linux-pam-dev"
+            ],
+            "runtime": [
+              "openrc",
+              "dbus",
+              "dbus-openrc",
+              "elogind",
+              "elogind-openrc",
+              "libelogind",
+              "linux-pam",
+              "util-linux-login",
+              "eudev",
+              "eudev-openrc",
+              "udev-init-scripts",
+              "udev-init-scripts-openrc",
+              "libinput-libs",
+              "mesa-dri-gallium",
+              "iproute2",
+              "nftables",
+              "jq",
+              "man-db",
+              "findutils",
+              "grep",
+              "brightnessctl",
+              "pipewire",
+              "pipewire-pulse",
+              "pipewire-alsa",
+              "wireplumber",
+              "xdg-desktop-portal",
+              "xdg-desktop-portal-gtk",
+              "grim",
+              "slurp"
+            ],
+            "desktop_defaults": [
+              "adwaita-icon-theme",
+              "font-jetbrains-mono",
+              "font-nerd-fonts-symbols",
+              "chromium"
+            ]
+          }
+        },
         "arch-systemd": {
           "package_manager": "pacman",
           "groups": {

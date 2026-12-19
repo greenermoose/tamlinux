@@ -1,0 +1,30 @@
+W97 DECLARE ALPINE PACKAGES FOR BEAR SWAMP
+
+Date: 2026-12-19
+AI harness: Codex 0.179.0, then Claude Code 2.1.353
+AI model: gpt-6.3-astra, then claude-opus-5-5
+
+GUIDANCE
+
+  Fred: "Approved. Proceed."
+  Fred: "codex ran out of tokens. Review its latest session, take over
+  its work claim, and continue working on Tamlinux 0.8.8."
+
+DONE
+
+  - dependencies.json lists apk packages for alpine-openrc. Every name
+    resolves in Alpine 3.25 main and community.
+  - A console login on a MacBookPro9,2 running Alpine from USB reached
+    the desktop. It used component commits newer than components.lock.
+
+FAILED
+
+  - The first list came from a build environment that hid runtime gaps.
+    A live system also needed libelogind, libinput-libs,
+    mesa-dri-gallium, iproute2, util-linux-login and the udev scripts.
+    findutils and grep were added because scripts use GNU options.
+
+HANDOFF
+
+  - rootstocks.json still lists Alpine as planned. Change it only after
+    a clean installation passes.
