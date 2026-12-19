@@ -4,7 +4,8 @@ Updated: 2026-12-19, with W106
 
 STATE
 
-  0.8.8 (M9, Alpine with OpenRC) is in Develop. Grow builds every
+  0.8.8 (M9, Alpine with OpenRC) is in Test (delivery f8ca20d, product
+  d71a304). Grow builds every
   component on Alpine 3.25.1, and the desktop runs from a console login
   on a MacBookPro9,2. W98 pins the components. Guided installation
   from GitHub passed on a clean encrypted HP 15 laptop, and Fred
@@ -14,7 +15,9 @@ STATE
   W103 adds NetworkManager for Wi-Fi.
   W105 installs the Alpine help for offline reading.
   Fred accepted Alpine with OpenRC on 2026-12-19. W106 lists it as
-  supported and records the delivery. Test has not started.
+  supported and records the delivery. On Arch, installed verification
+  (tam grow verify, tam start --check 20/20, tam grow help alpine) and
+  the desktop test battery (7/7 on default workspace 9) passed.
 
   Bear Swamp 0.8.5 (delivery 14beb94) was in Run until 0.8.7. Its
   hardware checks and offline help passed on three Macs. The earlier
@@ -34,12 +37,13 @@ STATE
 
 NEXT
 
-  1. Test 0.8.8 when Fred says so, then prove Void with runit in 0.8.9.
+  1. Review 0.8.8 normal-use feedback and Run decision, then prove Void
+     with runit in 0.8.9.
   2. Continue the newcomer trial in tam-zest (P03 slice 11).
   3. P35 phase 2, steps 7 to 9.
 
 WAITING FOR FRED
 
-  The word to Test 0.8.8.
+  Normal-use feedback and the Run word for 0.8.8.
   The Mac newcomer trial and the USB-Ethernet adapter trial.
   Future stage decisions and privileged steps need separate approval.
