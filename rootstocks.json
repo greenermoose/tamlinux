@@ -92,7 +92,7 @@
       "architectures": [
         "x86_64"
       ],
-      "status": "planned"
+      "status": "supported"
     }
   },
   "cultivars": {
@@ -100,7 +100,8 @@
       "series": "0.8",
       "status": "current",
       "rootstocks": [
-        "arch-systemd"
+        "arch-systemd",
+        "alpine-openrc"
       ]
     },
     "Northern Torch": {

@@ -1,0 +1,33 @@
+W106 ACCEPT ALPINE WITH OPENRC AND RECORD BEAR SWAMP 0.8.8
+
+Date: 2026-12-19
+AI harness: Claude Code 2.1.353
+AI model: claude-opus-5-5
+
+GUIDANCE
+
+  Fred: "Alpine with OpenRC passes. Record it and prepare the 0.8.8
+  delivery record."
+
+DONE
+
+  - rootstocks.json lists alpine-openrc as supported for Bear Swamp.
+  - On an HP 15 laptop with 4 GB of memory and an encrypted disk: a
+    guided installation from GitHub, two updates, an uninstall back to
+    plain Alpine and a reinstall, each followed by tam grow verify.
+  - Fred checked the keyboard, trackpad, terminal, Chromium, sound,
+    lock, suspend, lid, restart, login greeting and Wi-Fi there.
+    tam-desktop-test passed 7 of 7.
+  - The delivery holds the component revisions that laptop runs.
+
+FAILED
+
+  - Nothing.
+
+HANDOFF
+
+  - The offline kit, the direct link, tam chop and tam grow pack-media
+    do not support Alpine yet.
+  - An uninstall leaves six empty folders and an empty lock file.
+  - The printed network commands are too long to type on a console.
+  - The Guide has no Alpine page. tam grow help alpine covers it.

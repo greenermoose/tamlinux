@@ -1,6 +1,6 @@
 WHATNOW
 
-Updated: 2026-12-19, with W105
+Updated: 2026-12-19, with W106
 
 STATE
 
@@ -13,7 +13,8 @@ STATE
   in Alpine's login shell. W102 adds a greeting after login.
   W103 adds NetworkManager for Wi-Fi.
   W105 installs the Alpine help for offline reading.
-  There is no delivery record yet.
+  Fred accepted Alpine with OpenRC on 2026-12-19. W106 lists it as
+  supported and records the delivery. Test has not started.
 
   Bear Swamp 0.8.5 (delivery 14beb94) was in Run until 0.8.7. Its
   hardware checks and offline help passed on three Macs. The earlier
@@ -33,13 +34,12 @@ STATE
 
 NEXT
 
-  1. Install 0.8.8 on a clean Alpine disk, then record the delivery.
+  1. Test 0.8.8 when Fred says so, then prove Void with runit in 0.8.9.
   2. Continue the newcomer trial in tam-zest (P03 slice 11).
   3. P35 phase 2, steps 7 to 9.
 
 WAITING FOR FRED
 
-  Hands-on checks of the Alpine desktop, and the target and rollback
-  point for the clean Alpine installation.
+  The word to Test 0.8.8.
   The Mac newcomer trial and the USB-Ethernet adapter trial.
   Future stage decisions and privileged steps need separate approval.
