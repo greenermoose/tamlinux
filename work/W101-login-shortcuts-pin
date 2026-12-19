@@ -1,0 +1,26 @@
+W101 PIN TAM-BUD 0.91.7 IN BEAR SWAMP 0.8.8
+
+Date: 2026-12-19
+AI harness: Claude Code 2.1.353
+AI model: claude-opus-5-5
+
+GUIDANCE
+
+  Fred followed the login welcome on the Alpine laptop, typed hi, and
+  got "hi: not found". He asked for the missing alias.
+
+DONE
+
+  - components.lock moves tam-bud to 0.91.7, which sets hi, hello and
+    start in the login profile. The changelog and version notes say so.
+  - Built on Arch from the exact pins, then installed and uninstalled in
+    an isolated root.
+  - The new profile text was tried in Alpine's ash on the laptop.
+
+FAILED
+
+  - Nothing.
+
+HANDOFF
+
+  - This revision is not installed on the laptop yet.

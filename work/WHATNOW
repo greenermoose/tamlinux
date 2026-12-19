@@ -1,6 +1,6 @@
 WHATNOW
 
-Updated: 2026-12-19, with W100
+Updated: 2026-12-19, with W101
 
 STATE
 
@@ -9,7 +9,8 @@ STATE
   on a MacBookPro9,2. W98 pins the components. Guided installation
   from GitHub passed on a clean encrypted HP 15 laptop, and Fred
   confirmed the desktop there. W99 adds the welcome at the login prompt, and
-  W100 lets an update reuse existing source clones.
+  W100 lets an update reuse existing source clones. W101 makes hi work
+  in Alpine's login shell.
   There is no delivery record yet.
 
   Bear Swamp 0.8.5 (delivery 14beb94) was in Run until 0.8.7. Its
