@@ -23,8 +23,13 @@ FAILED
     A live system also needed libelogind, libinput-libs,
     mesa-dri-gallium, iproute2, util-linux-login and the udev scripts.
     findutils and grep were added because scripts use GNU options.
+  - The first desktop trial was called working from its processes alone.
+    Fred saw a blank screen: the bar draws its text with a sans font and
+    the list had none. font-noto fixed it. polkit, curl, lspci and xkbcli
+    were missing too.
 
 HANDOFF
 
+  - The Arch list names no sans font either. Check a clean install.
   - rootstocks.json still lists Alpine as planned. Change it only after
     a clean installation passes.
