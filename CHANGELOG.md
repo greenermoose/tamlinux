@@ -8,7 +8,7 @@ as defined in [`VERSIONING.md`](VERSIONING.md).
 
 ## [0.8.8]
 
-- Update `tam-bud` (`0.91.5 / 0.166.4`, `00e7a7d`): install, verify, roll back and uninstall on Alpine Linux with OpenRC, with a guided `make install` from the Internet source and the Tamlinux welcome at the login prompt. On every rootstock, `tam grow rollback` undoes an interrupted installation, `tam grow resume` finishes one, an undone first installation can be repeated, and copies left by killed installations are removed.
+- Update `tam-bud` (`0.91.6 / 0.166.4`, `0af85da`): install, verify, roll back and uninstall on Alpine Linux with OpenRC, with a guided `make install` from the Internet source and the Tamlinux welcome at the login prompt. On every rootstock, `tam grow rollback` undoes an interrupted installation, `tam grow resume` finishes one, an undone first installation can be repeated, copies left by killed installations are removed, and an update finds a newer cultivar when source clones already exist.
 - Update `tam-twig` (`0.4.27`, `615752b`) to start the desktop after a session service failed at logout, and to run the session, menu, logout, suspend and sleep lock without systemd. Update `tam-stem` (`0.3.11`, `bb203e1`) to start from an OpenRC console and to launch the browser, restart and shut down without systemd.
 - Update `tam-atom` (`0.5.3`, `21f2a20`) to report a closed compositor connection and find fonts in Alpine folders, `tam-last` (`0.3.14`, `4d8fa24`) for the same folders, and `tam-pane` (`0.8.42`, `81cfea8`) and `tam-clif` (`0.5.3`, `926c8b5`) to build on musl.
 - Declare Alpine packages for Bear Swamp in `dependencies.json`. Alpine stays listed as planned in `rootstocks.json` until a clean installation passes.
