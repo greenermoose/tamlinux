@@ -1,0 +1,24 @@
+W105 PIN THE OFFLINE INSTALLATION HELP IN BEAR SWAMP 0.8.8
+
+Date: 2026-12-19
+AI harness: Claude Code 2.1.353
+AI model: claude-opus-5-5
+
+GUIDANCE
+
+  Fred approved installing the help with Tamlinux and updating the 0.8.8
+  component list.
+
+DONE
+
+  - components.lock moves tam-bud to 0.91.10, which adds tam grow help.
+  - Built on Arch from the exact pins, installed in an isolated root,
+    read the help from the installed copy, and uninstalled.
+
+FAILED
+
+  - Nothing.
+
+HANDOFF
+
+  - The Alpine laptop does not run this revision yet.

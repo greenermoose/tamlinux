@@ -1,6 +1,6 @@
 WHATNOW
 
-Updated: 2026-12-19, with W103
+Updated: 2026-12-19, with W105
 
 STATE
 
@@ -12,6 +12,7 @@ STATE
   W100 lets an update reuse existing source clones. W101 makes hi work
   in Alpine's login shell. W102 adds a greeting after login.
   W103 adds NetworkManager for Wi-Fi.
+  W105 installs the Alpine help for offline reading.
   There is no delivery record yet.
 
   Bear Swamp 0.8.5 (delivery 14beb94) was in Run until 0.8.7. Its

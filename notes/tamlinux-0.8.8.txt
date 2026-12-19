@@ -7,7 +7,9 @@ Changes since Tamlinux 0.8.7 (Bear Swamp M9).
   guides the whole installation from the Internet source. The login
   prompt shows the Tamlinux welcome. NetworkManager is installed for
   the network menu and Wi-Fi, and the guide prints how to turn it on.
-- tam 0.91.9: tam grow rollback undoes an interrupted installation, and
+- tam 0.91.10: tam grow help reads the installation help without a
+  network, including a new Alpine topic.
+- Also in tam: tam grow rollback undoes an interrupted installation, and
   the new tam grow resume finishes one. A first installation that was
   undone can be installed again. Copies left by killed installations
   are removed. An update finds a newer cultivar when the source clones
