@@ -18,6 +18,7 @@
               "pkgconf",
               "ncurses",
               "coreutils",
+              "tar",
               "bash"
             ],
             "build_libraries": [
