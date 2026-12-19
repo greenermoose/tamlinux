@@ -1,0 +1,32 @@
+W98 PIN BEAR SWAMP 0.8.8 FOR THE ALPINE INSTALLATION
+
+Date: 2026-12-19
+AI harness: Claude Code 2.1.353
+AI model: claude-opus-5-5
+
+GUIDANCE
+
+  Fred: "yes, prepare 0.8.8"
+
+DONE
+
+  - components.lock moves tam-atom, tam-bud, tam-clif, tam-last,
+    tam-pane, tam-stem and tam-twig to their Alpine work. The other
+    components keep their 0.8.7 pins.
+  - VERSION, CHANGELOG.md and notes/tamlinux-0.8.8.txt describe 0.8.8.
+  - Built 0.8.8 on Arch from exact copies of the pins, and installed and
+    uninstalled it in an isolated root.
+  - The suites of all seven components pass at those pins.
+  - dependencies.json lists GNU tar for Alpine, which a bare system
+    lacked.
+
+FAILED
+
+  - Nothing in the product. The first isolated check used rollback where
+    uninstall was needed.
+
+HANDOFF
+
+  - There is no delivery record yet. Recording one freezes the version,
+    so it waits for the clean Alpine installation.
+  - Not installed on a workstation and not in Test.

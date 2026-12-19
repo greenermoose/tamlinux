@@ -91,7 +91,7 @@ accepted hardware stop leaves that computer unsupported.
 | **0.8.5** | M6 — Diagnostics and offline help. Match probes to hardware and cover every blocker in Volume 0 and plain text, including those found in the 0.8.4 installs ([list](plans/P34-bear-swamp.md#blockers-to-cover-in-085)). Teach `tam-pane` to pick the GPU with the connected display on computers with two. | Done (was in Run 2026-12-18 to 12-19, [delivery](deliveries/tamlinux-0.8.5.json)) |
 | **0.8.6** | M7 — Try Tamlinux apps. Inside WSL on Windows, clone [tam-zest](https://github.com/greenermoose/tam-zest), run `make` and `make install`, open the app and see the desktop ([P36](plans/P36-try-tamlinux-apps.md)). The Mac app follows. Written Podman instructions cover the command-line programs. | Tested 2026-12-18 (superseded by 0.8.7). Windows feasibility accepted, full trial moved to 0.8.9. Mac slice 10 passed. |
 | **0.8.7** | M8 — Arch and Try Tamlinux integration candidate; final acceptance moved to 0.8.9 (D309). | [In Run](deliveries/tamlinux-0.8.7.json) since 2026-12-19 |
-| **0.8.8** | M9 — Prove an Alpine Linux rootstock with OpenRC (D309). | Planned |
+| **0.8.8** | M9 — Prove an Alpine Linux rootstock with OpenRC (D309). | In Develop. Components pinned; a clean installation is next ([W98](work/W98-alpine-candidate)) |
 | **0.8.9** | M10 — Prove a Void Linux rootstock with runit, then accept and Release the final candidate with separate stage decisions (D309). | Planned |
 
 <a id="09--full-program-set-locking-and-voice"></a>

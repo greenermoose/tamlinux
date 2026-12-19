@@ -1,12 +1,14 @@
 WHATNOW
 
-Updated: 2026-12-19, with W97
+Updated: 2026-12-19, with W98
 
 STATE
 
   0.8.8 (M9, Alpine with OpenRC) is in Develop. Grow builds every
   component on Alpine 3.25.1, and the desktop runs from a console login
-  on a MacBookPro9,2. Installation there is not supported yet.
+  on a MacBookPro9,2. W98 pins the components. Guided installation
+  passed on a bare Alpine in RAM, from local copies of the sources.
+  There is no delivery record yet.
 
   Bear Swamp 0.8.5 (delivery 14beb94) was in Run until 0.8.7. Its
   hardware checks and offline help passed on three Macs. The earlier
@@ -26,8 +28,7 @@ STATE
 
 NEXT
 
-  1. Make Grow install, verify and roll back on Alpine, then prove M9 on
-     a clean system.
+  1. Install 0.8.8 on a clean Alpine disk, then record the delivery.
   2. Continue the newcomer trial in tam-zest (P03 slice 11).
   3. P35 phase 2, steps 7 to 9.
 
