@@ -6,16 +6,19 @@ Changes since Tamlinux 0.8.7 (Bear Swamp M9).
   install, verify, roll back and uninstall there, and make install
   guides the whole installation from the Internet source. The login
   prompt shows the Tamlinux welcome.
-- tam 0.91.7: tam grow rollback undoes an interrupted installation, and
+- tam 0.91.8: tam grow rollback undoes an interrupted installation, and
   the new tam grow resume finishes one. A first installation that was
   undone can be installed again. Copies left by killed installations
   are removed. An update finds a newer cultivar when the source clones
   from an earlier installation are still there. The shortcuts hi, hello
   and start work in every login shell, not only Bash and tam-clam.
+- A greeting follows each console or SSH login. The first one lists what
+  to type next; later ones tell you when you last logged in. Run
+  touch ~/.hushlogin to turn it off.
 - tam-twig 0.4.27: the desktop starts after a session service failed at
   logout. The session, menu, logout, suspend and sleep lock work without
   systemd.
-- tam-stem 0.3.11: the console start, browser launch, restart and shut
+- tam-stem 0.3.12: the console start, browser launch, restart and shut
   down work without systemd.
 - tam-atom 0.5.3: programs report when the compositor closes the
   connection.

@@ -1,0 +1,28 @@
+W102 PIN THE LOGIN GREETING IN BEAR SWAMP 0.8.8
+
+Date: 2026-12-19
+AI harness: Claude Code 2.1.353
+AI model: claude-opus-5-5
+
+GUIDANCE
+
+  Fred asked for a Tamlinux message in place of Alpine's message of the
+  day, one that welcomes people back after their first login, and
+  approved the proposed wording.
+
+DONE
+
+  - components.lock moves tam-bud to 0.91.8 and tam-stem to 0.3.12. The
+    changelog and version notes say so.
+  - Built on Arch from the exact pins, then installed and uninstalled in
+    an isolated root.
+  - The greeting was tried in Alpine's ash on the laptop, with a first
+    login, a later one, and one over SSH simulated.
+
+FAILED
+
+  - Nothing.
+
+HANDOFF
+
+  - This revision is not installed on the laptop yet.
