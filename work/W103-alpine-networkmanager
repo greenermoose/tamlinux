@@ -1,0 +1,31 @@
+W103 INSTALL NETWORKMANAGER ON ALPINE IN BEAR SWAMP 0.8.8
+
+Date: 2026-12-19
+AI harness: Claude Code 2.1.353
+AI model: claude-opus-5-5
+
+GUIDANCE
+
+  Fred tried Wi-Fi on the Alpine laptop and approved adding what it
+  needed to the package list, the installer and the help.
+
+DONE
+
+  - dependencies.json lists NetworkManager, its command line and Wi-Fi
+    parts, and wpa_supplicant for Alpine.
+  - components.lock moves tam-bud to 0.91.9, which prints the steps that
+    turn them on.
+  - On the HP 15, with the same packages and settings applied by hand,
+    Wi-Fi took over when the cable came out and reconnected after a lid
+    close.
+  - Built on Arch from the exact pins, then installed and uninstalled in
+    an isolated root.
+
+FAILED
+
+  - Nothing.
+
+HANDOFF
+
+  - A new installation has not used this list yet. Networking after a
+    restart of the laptop is still to be checked.
