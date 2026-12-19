@@ -4,8 +4,9 @@ Changes since Tamlinux 0.8.7 (Bear Swamp M9).
 
 - Alpine Linux with OpenRC (in development): tam grow can check, build,
   install, verify, roll back and uninstall there, and make install
-  guides the whole installation from the Internet source.
-- tam 0.91.4: tam grow rollback undoes an interrupted installation, and
+  guides the whole installation from the Internet source. The login
+  prompt shows the Tamlinux welcome.
+- tam 0.91.5: tam grow rollback undoes an interrupted installation, and
   the new tam grow resume finishes one. A first installation that was
   undone can be installed again. Copies left by killed installations
   are removed.

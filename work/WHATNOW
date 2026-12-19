@@ -1,13 +1,14 @@
 WHATNOW
 
-Updated: 2026-12-19, with W98
+Updated: 2026-12-19, with W99
 
 STATE
 
   0.8.8 (M9, Alpine with OpenRC) is in Develop. Grow builds every
   component on Alpine 3.25.1, and the desktop runs from a console login
   on a MacBookPro9,2. W98 pins the components. Guided installation
-  passed on a bare Alpine in RAM, from local copies of the sources.
+  from GitHub passed on a clean encrypted HP 15 laptop, and Fred
+  confirmed the desktop there. W99 adds the welcome at the login prompt.
   There is no delivery record yet.
 
   Bear Swamp 0.8.5 (delivery 14beb94) was in Run until 0.8.7. Its
