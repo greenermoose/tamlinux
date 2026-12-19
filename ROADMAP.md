@@ -3,7 +3,7 @@
 `tamlinux` is the Tamlinux workstation environment and desktop product
 repository, developed in public on branch `dev`.
 
-- **Current version:** Bear Swamp `0.8.5` (Run) · `0.8.7` (Test) · latest release [Northern Torch `0.7.27`](https://github.com/greenermoose/tamlinux/releases/tag/v0.7.27)
+- **Current version:** Bear Swamp `0.8.7` (Run) · latest release [Northern Torch `0.7.27`](https://github.com/greenermoose/tamlinux/releases/tag/v0.7.27)
 - **Progress:** M1–M6 are complete. The [0.8.7 delivery](deliveries/tamlinux-0.8.7.json) updates `tam-bud` (`0.90.4 / 0.166.4`) for the B9 unreadable nouveau atomic warning fix and updated source-path install instructions on top of the 0.8.6 Lua 5.5 and `tam-moon` baseline. Windows feasibility passed for M7. The Mac trial continues in [tam-zest](https://github.com/greenermoose/tam-zest).
 - **Versioning:** Cultivars name minor workstation releases. Phase IDs
   follow milestone order and plan IDs are independent. See [VERSIONING.md](VERSIONING.md).
@@ -15,7 +15,7 @@ repository, developed in public on branch `dev`.
 | **PH01** | 0.4.8–0.5.12 | Standalone Tamlinux and the Blue Sparkler input and appearance baseline | [P32-early-releases.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P32-early-releases.md) | Done (2026-11-01) |
 | **PH02** | 0.6.42 | KBN WB dependable Arch/Hyprland baseline and locked source installs across the fleet | [P01-kbn-wb-baseline.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P01-kbn-wb-baseline.md) | Done (2026-11-27) |
 | **PH03** | 0.7.x | Northern Torch: native desktop, Arch dependency closure, fleet acceptance and Release | [P33-northern-torch.md](plans/P33-northern-torch.md) | Released at 0.7.27 |
-| **PH04** | 0.8.0–0.8.9 | Bear Swamp: guided installation across computers, a desktop demo for Windows, then macOS, and Arch/Alpine/Void rootstocks | [P34-bear-swamp.md](plans/P34-bear-swamp.md) | Active (`0.8.0`–`0.8.5` done, with `0.8.5` in Run and `0.8.7` in Test; Alpine `0.8.8` and Void `0.8.9` planned) |
+| **PH04** | 0.8.0–0.8.9 | Bear Swamp: guided installation across computers, a desktop demo for Windows, then macOS, and Arch/Alpine/Void rootstocks | [P34-bear-swamp.md](plans/P34-bear-swamp.md) | Active (`0.8.0`–`0.8.7` done, with `0.8.7` in Run; Alpine `0.8.8` in Develop and Void `0.8.9` planned) |
 | **PH05** | 0.9 | Newport Beauty: full Craftsbury Flats program set, session locking and voice | [0.9 Full program set, locking and voice](#09--full-program-set-locking-and-voice) | Planned |
 | **PH06** | 0.10 | Nash Pendula: GitLab migration, website and public beta announcement | [0.10 Migration, website and beta](#010--migration-website-and-beta) | Planned |
 | **PH07** | 1.0.0 | Craftsbury Flats: bug squash and public distribution | [1.0 Distribution](#10--distribution) | Planned |
@@ -88,9 +88,9 @@ accepted hardware stop leaves that computer unsupported.
 | **0.8.2** | M3 — Guided installation. Prove the confirmed Make workflow on the MacBookPro9,2 pilot and verify graphics, input, power, sound and suspend. | Proved on `dev` (2026-12-14) |
 | **0.8.3** | M4 — Repeatable installation. Protect connectivity during stump cuts. Measure manual steps and time across clean, bare-rootstock and in-place installs. | Proved on `dev` (2026-12-14) |
 | **0.8.4** | M5 — Pin refresh & hardware breadth. Refresh `components.lock` to the post-P35/D308 bug-fixed `dev` heads (`libtam 0.30.2`, `tam-stem 0.3.5`, `tam-twig 0.4.21`, `tam-pane 0.8.40`, `tam-bud` `e7b845d`, `tam-hide 0.3.6`, `tam-last 0.3.13`), verify `tam-pane 0.8.40` on real displays (B51/B52), and exercise existing PCs, `MacBookAir6,1`, and `MacBookPro11,3` independently. | Proved (2026-12-15, six hosts, previously in Run, USB-Ethernet dongle pending) |
-| **0.8.5** | M6 — Diagnostics and offline help. Match probes to hardware and cover every blocker in Volume 0 and plain text, including those found in the 0.8.4 installs ([list](plans/P34-bear-swamp.md#blockers-to-cover-in-085)). Teach `tam-pane` to pick the GPU with the connected display on computers with two. | [In Run](deliveries/tamlinux-0.8.5.json) since 2026-12-18 |
-| **0.8.6** | M7 — Try Tamlinux apps. Inside WSL on Windows, clone [tam-zest](https://github.com/greenermoose/tam-zest), run `make` and `make install`, open the app and see the desktop ([P36](plans/P36-try-tamlinux-apps.md)). The Mac app follows. Written Podman instructions cover the command-line programs. | Tested 2026-12-18 (superseded in Test by 0.8.7). Windows feasibility accepted, full trial moved to 0.8.9. Mac slice 10 passed. |
-| **0.8.7** | M8 — Arch and Try Tamlinux integration candidate; final acceptance moved to 0.8.9 (D309). | [In Test](deliveries/tamlinux-0.8.7.json) since 2026-12-18 |
+| **0.8.5** | M6 — Diagnostics and offline help. Match probes to hardware and cover every blocker in Volume 0 and plain text, including those found in the 0.8.4 installs ([list](plans/P34-bear-swamp.md#blockers-to-cover-in-085)). Teach `tam-pane` to pick the GPU with the connected display on computers with two. | Done (was in Run 2026-12-18 to 12-19, [delivery](deliveries/tamlinux-0.8.5.json)) |
+| **0.8.6** | M7 — Try Tamlinux apps. Inside WSL on Windows, clone [tam-zest](https://github.com/greenermoose/tam-zest), run `make` and `make install`, open the app and see the desktop ([P36](plans/P36-try-tamlinux-apps.md)). The Mac app follows. Written Podman instructions cover the command-line programs. | Tested 2026-12-18 (superseded by 0.8.7). Windows feasibility accepted, full trial moved to 0.8.9. Mac slice 10 passed. |
+| **0.8.7** | M8 — Arch and Try Tamlinux integration candidate; final acceptance moved to 0.8.9 (D309). | [In Run](deliveries/tamlinux-0.8.7.json) since 2026-12-19 |
 | **0.8.8** | M9 — Prove an Alpine Linux rootstock with OpenRC (D309). | Planned |
 | **0.8.9** | M10 — Prove a Void Linux rootstock with runit, then accept and Release the final candidate with separate stage decisions (D309). | Planned |
 

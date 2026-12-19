@@ -8,9 +8,9 @@ STATE
   component on Alpine 3.25.1, and the desktop runs from a console login
   on a MacBookPro9,2. Installation there is not supported yet.
 
-  Bear Swamp 0.8.5 is in Run (delivery 14beb94). Its hardware checks
-  and offline help passed on three Macs. The earlier 0.8.4 trial
-  covered six computers plus software rendering on a seventh.
+  Bear Swamp 0.8.5 (delivery 14beb94) was in Run until 0.8.7. Its
+  hardware checks and offline help passed on three Macs. The earlier
+  0.8.4 trial covered six computers plus software rendering on a seventh.
 
   0.8.7 is in Run (delivery 7bce47d, product 6027ed2). It updates
   tam-bud to 0.90.4 / 0.166.4 (B9 unreadable nouveau atomic warning fix
