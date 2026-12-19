@@ -17,7 +17,10 @@ not a universal age cutoff.
 ## Target and fallback
 
 The Arch workstation remains the working development system. Bear Swamp
-proves Alpine with OpenRC at 0.8.8 and Void with runit at 0.8.9. This phase
+proves Alpine with OpenRC at 0.8.8, Void with runit at 0.8.9 and Gentoo with
+OpenRC at 0.8.10, and at 0.8.11 Fred chooses a preferred Linux rootstock from
+measurements on `slowhp` and `macpeggy` (D317). That choice may lead Fred to
+revise the milestones below. This phase
 then tests a second systemd rootstock before the native **Void Linux** pilot, which
 uses **runit** for init and service supervision and **Btrfs** as the preferred
 filesystem. If Void presents a showstopper, **antiX Linux Core with runit**

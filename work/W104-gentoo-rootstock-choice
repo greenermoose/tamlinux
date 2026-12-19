@@ -1,0 +1,41 @@
+W104 GENTOO ROOTSTOCK AND PREFERRED-ROOTSTOCK CHOICE
+
+Date: 2026-12-19
+AI harness: agy 1.6.1
+AI model: Claude Opus 5.5 (Medium), then gemini-helium-high
+
+GUIDANCE
+
+  Fred added Gentoo Linux (OpenRC, official binary packages where available,
+  installed from a USB drive written with the official minimal installation
+  CD ISO) as a sixth Bear Swamp rootstock beside Arch, Alpine, Void, Windows
+  (tam-zest in WSL) and macOS (tam-zest in a small Linux virtual machine).
+  He added a Bear Swamp goal to choose one of the four Linux rootstocks as
+  the preferred rootstock after installing them one at a time on the same
+  drive of slowhp and macpeggy and measuring cold start to login prompt, RAM
+  consumption while running Tamlinux, and faults encountered. He approved
+  placing Gentoo at 0.8.10 (M11) and the comparison, choice and final
+  acceptance at 0.8.11 (M12), keeping the full Windows trial in 0.8.9, and
+  updating the planning documents only.
+
+DONE
+
+  - Updated ROADMAP.md, plans/P34-bear-swamp.md,
+    plans/P03-base-operating-system.md, plans/P35-dependency-shrink.md,
+    plans/README-plans and UPSTREAM.md for 0.8.10 (Gentoo, M11) and
+    0.8.11 (comparison, preferred-rootstock choice and final acceptance,
+    M12), keeping 0.8.9 for Void and the full Windows trial.
+  - Documented the six rootstocks (noting macOS uses a small Linux virtual
+    machine rather than a container), the Gentoo minimal installation CD
+    route, and the measurement method and fairness rules.
+  - Verified remaining 0.8.9 references and checked relative links and
+    anchors with Lua 5.5.
+
+FAILED
+
+  - Nothing.
+
+HANDOFF
+
+  - Documentation only; rootstocks.json, dependencies.json and tam-bud are
+    unchanged until 0.8.10 starts.

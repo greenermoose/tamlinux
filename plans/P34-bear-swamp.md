@@ -1,8 +1,8 @@
 # P34 — Guided installation across computers
 
 - **Phase:** PH04
-- **Status:** Active (`0.8.0`–`0.8.5` done; `0.8.4` M5 verified across 6 PC/Mac hosts and running with limits on a seventh; `0.8.5` M6 in Run and `0.8.6` M7 in Test on `bosgame` since 2026-12-18). Northern Torch released at `0.7.27`.
-- **Versions:** 0.8.0 to 0.8.9 (final accepted candidate: 0.8.9).
+- **Status:** Active (`0.8.0`–`0.8.5` done; `0.8.4` M5 verified across 6 PC/Mac hosts and running with limits on a seventh; `0.8.5` M6 in Run and `0.8.6` M7 in Test on `bosgame` since 2026-12-18). Northern Torch released at `0.7.27`. On 2026-12-19 Fred added Gentoo at `0.8.10` and the measured choice of a preferred rootstock at `0.8.11` (D317).
+- **Versions:** 0.8.0 to 0.8.11 (final accepted candidate: 0.8.11; D317).
 
 ## Goal approved 2026-12-14
 
@@ -19,8 +19,43 @@ and initial Linux setup belong to the distribution. Help must still cover
 problems that prevent the bud from starting.
 
 Bear Swamp starts on Arch Linux on x86_64, then proves Alpine with OpenRC at
-0.8.8 and Void with runit at 0.8.9. Keep package installation and service
-management specific to the rootstock.
+0.8.8, Void with runit at 0.8.9 and Gentoo with OpenRC at 0.8.10. Keep
+package installation and service management specific to the rootstock.
+
+## Six rootstocks and the preferred one (D317, 2026-12-19)
+
+Bear Swamp develops and tests Tamlinux on six rootstocks. Four are Linux
+rootstocks that grow Tamlinux directly: Arch, Alpine, Void and Gentoo. On
+the other two, `tam-zest` runs Tamlinux for people trying it: in WSL on
+Windows, and in a small Linux virtual machine (Apple's Virtualization
+framework) on macOS.
+
+At 0.8.11 Fred chooses one of the four Linux rootstocks as the preferred
+rootstock. Install each of them, one at a time on the same drive, on
+`slowhp` and `macpeggy`, the two weakest machines, with the same Tamlinux
+delivery, and measure:
+
+| Measure | Method | Report |
+| --- | --- | --- |
+| Cold start to login prompt | From pressing the power button (machine fully off, on AC power) to the text login prompt, timed by stopwatch or video. Boot-time tools only as supporting data. Five cold starts. | Median and spread, in seconds |
+| RAM while running Tamlinux | `free -m` "used" after logging in to the Tamlinux desktop and idling 5 minutes with no applications open, plus the peak while `tam-desktop-test` runs. | MiB at idle and at peak |
+| Faults | Distinct problems found during installation and a fixed trial session (desktop test, terminal, Go menu, network, audio, suspend and shutdown), each with a bug or blocker entry. Accepted hardware limits are listed but not counted. | Count, with links |
+
+Keep firmware settings the same, record a boot ID for each run, and put the
+results in one comparison report. Each wipe between rootstocks needs Fred's
+approval and a rollback point (D156).
+
+## Installing Gentoo
+
+Gentoo starts from a USB drive written with Gentoo's official minimal
+installation CD (`install-amd64-minimal`), unmodified, after checking its
+signature and digest. From the live USB environment install base Gentoo
+following the Handbook: the OpenRC stage3, Portage using the official
+binary package host, the binary distribution kernel (`gentoo-kernel-bin`),
+a bootloader, networking, a user with passwords, and SSH. The result is a
+bare rootstock. Then obtain `tam-bud` and run `make` and `make install` as
+on the other rootstocks. 0.8.10 proves the Internet route; carrying the
+stage3 and binary packages on removable media comes later.
 
 ## Obtaining the installation materials
 
@@ -66,9 +101,11 @@ installation on working hardware.
 | **0.8.4** | M5 — Pin refresh & hardware breadth | Refresh `components.lock` to the post-P35/D308 bug-fixed `dev` heads (`libtam 0.30.2`, `tam-stem 0.3.5`, `tam-twig 0.4.21`, `tam-pane 0.8.40`, `tam-bud 0.85.0` / `e7b845d`, `tam-hide 0.3.6`, `tam-last 0.3.13`), verify `tam-pane 0.8.40` on real displays (B51/B52), and exercise existing PCs, `MacBookAir6,1`, and `MacBookPro11,3` independently. | Proved (2026-12-15, Run, 6 hosts; USB-Ethernet dongle carried) |
 | **0.8.5** | M6 — Diagnostics and offline help | Match probes to hardware and cover every blocker in Volume 0 and plain text. `tam-pane` picks the GPU with the connected display when a computer has two. | Done (2026-12-16, Test on `bosgame`) |
 | **0.8.6** | M7 — Try Tamlinux apps | Inside WSL on Windows, build the [tam-zest](https://github.com/greenermoose/tam-zest) app and see the desktop, as easily as possible ([P36](P36-try-tamlinux-apps.md)). The Mac app follows. | Windows feasibility accepted (2026-12-17); Mac slice 7 done (M1); delivery `e976326` (Lua 5.5 and tam-moon) in Test on `bosgame` since 2026-12-18 |
-| **0.8.7** | M8 — Arch and Try Tamlinux integration | Complete the Arch and Try Tamlinux trials; final acceptance moved to 0.8.9 (D309). | Planned |
+| **0.8.7** | M8 — Arch and Try Tamlinux integration | Complete the Arch and Try Tamlinux trials; final acceptance moved to 0.8.11 (D309, D317). | Planned |
 | **0.8.8** | M9 — Alpine rootstock | Prove a clean Alpine Linux install with OpenRC, `apk` ecosystem packages and offline help. | In progress. Grow builds the cultivar and the desktop runs on a live Alpine MacBookPro9,2 ([W97](../work/W97-alpine)) |
-| **0.8.9** | M10 — Void rootstock and acceptance | Prove a clean Void Linux install with runit and `xbps`, then accept and Release the final candidate with separate stage decisions. | Planned (D309) |
+| **0.8.9** | M10 — Void rootstock | Prove a clean Void Linux install with runit and `xbps`, and complete the full Windows trial (D316). | Planned (D309) |
+| **0.8.10** | M11 — Gentoo rootstock | Prove a clean Gentoo Linux install with OpenRC and binary packages, from a USB drive written with the minimal installation CD. | Planned (D317) |
+| **0.8.11** | M12 — Preferred rootstock and acceptance | Measure the four Linux rootstocks on `slowhp` and `macpeggy`, let Fred choose the preferred one, then accept and Release the final candidate with separate stage decisions. | Planned (D317) |
 
 ## Acceptance gates
 
@@ -82,9 +119,11 @@ Each milestone is gated by explicit **Measured** (command/test output), **Observ
 - **0.8.5 (M6):** Fixture tests and physical checks agree for networking, storage, Broadcom firmware, Apple input, cooling and dual GPUs. A user can explain each stop and next action offline with Volume 0 alone or the plain-text copy before boot. Begin entries at discovery, including the observed SATA stall and missing BCM4360 interface.
   **Result (2026-12-16):** passed on `bosgame`, `MacBookPro11,3`, `MacBookAir6,1` and `MacBook5,1`; the `MacBook5,1` run covered installation, probes and offline help, with no 0.8.5 desktop test recorded. Fred accepted two hardware limits on the `MacBook5,1`: a failed internal SATA drive or cable, and a GeForce 9400M that needs software rendering. Known defect: the `nouveau` warning is skipped without root ([B9](https://github.com/greenermoose/tam-bud/blob/dev/bugs/B9-nouveau-warning-skipped.md)).
 - **0.8.6 (M7):** A newcomer on Windows with WSL and a Linux C build chain, given only the link to `tam-zest`, builds and opens the app, reaches the Tamlinux desktop and later removes it without help. The [key criteria](https://github.com/greenermoose/tam-zest/blob/dev/arch/key-criteria.md) are measured on Windows 11. The Mac app follows and does not hold up 0.8.6. Partitions, boot settings and personal files are untouched. Fred changed this from command-line containers on 2026-12-16. On 2026-12-17 he accepted Windows feasibility and deferred the remaining trial checks. The Mac app passed all first-window checks on M1 (tam-zest 0.3.0); the actual Tamlinux guest follows in slice 8.
-- **0.8.7 (M8):** Complete the Arch trials by each source path and the Try Tamlinux trials, using only the provided instructions. Review any unsupported hardware separately. All pinned component suites, installed verification, and physical workflows pass across the approved fleet's Arch hosts. Final acceptance moves to 0.8.9 (D309).
+- **0.8.7 (M8):** Complete the Arch trials by each source path and the Try Tamlinux trials, using only the provided instructions. Review any unsupported hardware separately. All pinned component suites, installed verification, and physical workflows pass across the approved fleet's Arch hosts. Final acceptance moves to 0.8.11 (D309, D317).
 - **0.8.8 (M9):** A clean Alpine Linux target obtains the bud and inputs by Internet, local link or removable media, and `tam grow verify` and `tam-desktop-test` pass with `apk` ecosystem packages and OpenRC service ownership. Offline help explains the Alpine blockers found. Fred approves each destructive step and its rollback point (D309).
-- **0.8.9 (M10):** A clean Void Linux target proves the same routes with `xbps` and runit, comparing musl and glibc where available and checking return to plain Void. Then complete an installation by each source path on the full accepted fleet, using only the provided instructions; all pinned component suites, installed verification, and physical workflows pass. Fred issues separate Test, Run, and Release words for the exact final `0.8.9` candidate (D309).
+- **0.8.9 (M10):** A clean Void Linux target proves the same routes with `xbps` and runit, comparing musl and glibc where available and checking return to plain Void. The full Windows trial passes (D316).
+- **0.8.10 (M11):** A clean Gentoo Linux target, installed from a USB drive written with the official minimal installation CD (signature and digest checked), with the OpenRC stage3, the official binary package host and `gentoo-kernel-bin`, obtains the bud and inputs over the Internet. `tam grow verify` and `tam-desktop-test` pass with Portage ecosystem packages and OpenRC service ownership. Build time is recorded, return to plain Gentoo is checked, and offline help explains the Gentoo blockers found, from the live USB to the bud. Fred approves each destructive step and its rollback point (D317).
+- **0.8.11 (M12):** Arch, Alpine, Void and Gentoo are each installed, one at a time on the same drive, on `slowhp` and `macpeggy` with the same delivery, and measured as described [above](#six-rootstocks-and-the-preferred-one-d317-2026-12-19). One comparison report records the results, and Fred chooses the preferred rootstock. Then complete an installation by each source path on the full accepted fleet, using only the provided instructions; all pinned component suites, installed verification, and physical workflows pass. Fred issues separate Test, Run, and Release words for the exact final `0.8.11` candidate (D317).
 
 ## Blockers to cover in 0.8.5
 
@@ -108,8 +147,10 @@ entries from 0.8.5.
 ## Dependencies
 
 Bear Swamp starts on `arch-systemd` (`x86_64`) and adds `alpine-openrc` at
-0.8.8 and `void-runit` at 0.8.9 (`rootstocks.json` and `dependencies.json`).
-Keep ecosystem package ownership per rootstock (`pacman`, `apk`, `xbps`).
+0.8.8, `void-runit` at 0.8.9 and `gentoo-openrc` at 0.8.10 (`rootstocks.json`
+and `dependencies.json`; the Gentoo entries are added when 0.8.10 starts).
+Keep ecosystem package ownership per rootstock (`pacman`, `apk`, `xbps`,
+Portage with `emerge`).
 Optional Mac hardware support (`b43-firmware`, `broadcom-wl-dkms`, `mbpfan`)
 is host-specific rootstock configuration, not a mandatory dependency for
 non-Mac hosts.
@@ -119,6 +160,9 @@ non-Mac hosts.
 - **Stump cuts stranding Broadcom Wi-Fi:** `b43-firmware` and `broadcom-wl-dkms` come from the AUR. Mitigation: preserve declared connectivity packages in `tam chop` and keep Ethernet/USB-Ethernet as the primary idol-to-idolator link.
 - **Dual-GPU power and KMS selection on `MacBookPro11,3`:** Intel Iris Pro 5200 + NVIDIA GT 750M muxing can cause black screens or high idle power. Mitigation: capture KMS/DRM device inventory before desktop launch and verify `tam-pane` output selection explicitly.
 - **Thermal throttling during source builds:** Older MacBooks run hot under `make` without fan control. Mitigation: enable `applesmc` + `mbpfan` before heavy builds.
+- **Gentoo build time on weak hardware:** a Celeron N3060 and a 2 GiB Core 2 Duo compile slowly. Mitigation: the binary package host and `gentoo-kernel-bin` first; build any remaining heavy packages on the idol host.
+- **Networking from the Gentoo minimal CD:** `macpeggy` needs `forcedeth.msi=0 forcedeth.msix=0` for Ethernet and firmware for its Broadcom Wi-Fi. Mitigation: wired Ethernet with the known kernel options, and a help entry as soon as a blocker is found.
+- **An unfair rootstock comparison:** a different drive, firmware setting or Tamlinux delivery would skew the results. Mitigation: one rootstock at a time on the same drive, the same delivery and recorded boot IDs.
 
 ## Open points
 

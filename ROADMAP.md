@@ -15,7 +15,7 @@ repository, developed in public on branch `dev`.
 | **PH01** | 0.4.8–0.5.12 | Standalone Tamlinux and the Blue Sparkler input and appearance baseline | [P32-early-releases.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P32-early-releases.md) | Done (2026-11-01) |
 | **PH02** | 0.6.42 | KBN WB dependable Arch/Hyprland baseline and locked source installs across the fleet | [P01-kbn-wb-baseline.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P01-kbn-wb-baseline.md) | Done (2026-11-27) |
 | **PH03** | 0.7.x | Northern Torch: native desktop, Arch dependency closure, fleet acceptance and Release | [P33-northern-torch.md](plans/P33-northern-torch.md) | Released at 0.7.27 |
-| **PH04** | 0.8.0–0.8.9 | Bear Swamp: guided installation across computers, a desktop demo for Windows, then macOS, and Arch/Alpine/Void rootstocks | [P34-bear-swamp.md](plans/P34-bear-swamp.md) | Active (`0.8.0`–`0.8.7` done, with `0.8.7` in Run; Alpine `0.8.8` in Develop and Void `0.8.9` planned) |
+| **PH04** | 0.8.0–0.8.11 | Bear Swamp: guided installation across computers, a desktop demo for Windows, then macOS, Arch/Alpine/Void/Gentoo rootstocks, and a measured choice of the preferred Linux rootstock | [P34-bear-swamp.md](plans/P34-bear-swamp.md) | Active (`0.8.0`–`0.8.7` done, with `0.8.7` in Run; Alpine `0.8.8` in Develop; Void `0.8.9`, Gentoo `0.8.10` and the rootstock comparison `0.8.11` planned) |
 | **PH05** | 0.9 | Newport Beauty: full Craftsbury Flats program set, session locking and voice | [0.9 Full program set, locking and voice](#09--full-program-set-locking-and-voice) | Planned |
 | **PH06** | 0.10 | Nash Pendula: GitLab migration, website and public beta announcement | [0.10 Migration, website and beta](#010--migration-website-and-beta) | Planned |
 | **PH07** | 1.0.0 | Craftsbury Flats: bug squash and public distribution | [1.0 Distribution](#10--distribution) | Planned |
@@ -73,12 +73,16 @@ repository, developed in public on branch `dev`.
 
 <a id="08--install-breadth"></a>
 
-### Phase PH04: Bear Swamp install breadth (0.8.0–0.8.9) — [P34-bear-swamp.md](plans/P34-bear-swamp.md)
+### Phase PH04: Bear Swamp install breadth (0.8.0–0.8.11) — [P34-bear-swamp.md](plans/P34-bear-swamp.md)
 
 Grow from Arch with a minimal bud. Support independent Internet installs
 and install fests with a local connection or removable media. Verify on
-PCs and Intel Macs, and prove Alpine with OpenRC at 0.8.8 and Void with
-runit at 0.8.9. Document every blocker offline from the first trial. An
+PCs and Intel Macs, and prove Alpine with OpenRC at 0.8.8, Void with
+runit at 0.8.9 and Gentoo with OpenRC at 0.8.10. At 0.8.11 install the four
+Linux rootstocks on `slowhp` and `macpeggy`, the two weakest machines,
+measure them and choose the preferred one (D317). Windows and macOS, where
+`tam-zest` runs Tamlinux in WSL or a small Linux virtual machine, are the
+other two rootstocks. Document every blocker offline from the first trial. An
 accepted hardware stop leaves that computer unsupported.
 
 | Version | Milestone | Status |
@@ -90,9 +94,11 @@ accepted hardware stop leaves that computer unsupported.
 | **0.8.4** | M5 — Pin refresh & hardware breadth. Refresh `components.lock` to the post-P35/D308 bug-fixed `dev` heads (`libtam 0.30.2`, `tam-stem 0.3.5`, `tam-twig 0.4.21`, `tam-pane 0.8.40`, `tam-bud` `e7b845d`, `tam-hide 0.3.6`, `tam-last 0.3.13`), verify `tam-pane 0.8.40` on real displays (B51/B52), and exercise existing PCs, `MacBookAir6,1`, and `MacBookPro11,3` independently. | Proved (2026-12-15, six hosts, previously in Run, USB-Ethernet dongle pending) |
 | **0.8.5** | M6 — Diagnostics and offline help. Match probes to hardware and cover every blocker in Volume 0 and plain text, including those found in the 0.8.4 installs ([list](plans/P34-bear-swamp.md#blockers-to-cover-in-085)). Teach `tam-pane` to pick the GPU with the connected display on computers with two. | Done (was in Run 2026-12-18 to 12-19, [delivery](deliveries/tamlinux-0.8.5.json)) |
 | **0.8.6** | M7 — Try Tamlinux apps. Inside WSL on Windows, clone [tam-zest](https://github.com/greenermoose/tam-zest), run `make` and `make install`, open the app and see the desktop ([P36](plans/P36-try-tamlinux-apps.md)). The Mac app follows. Written Podman instructions cover the command-line programs. | Tested 2026-12-18 (superseded by 0.8.7). Windows feasibility accepted, full trial moved to 0.8.9. Mac slice 10 passed. |
-| **0.8.7** | M8 — Arch and Try Tamlinux integration candidate; final acceptance moved to 0.8.9 (D309). | [In Run](deliveries/tamlinux-0.8.7.json) since 2026-12-19 |
+| **0.8.7** | M8 — Arch and Try Tamlinux integration candidate; final acceptance moved to 0.8.11 (D309, D317). | [In Run](deliveries/tamlinux-0.8.7.json) since 2026-12-19 |
 | **0.8.8** | M9 — Prove an Alpine Linux rootstock with OpenRC (D309). | In Develop. Components pinned; a clean installation is next ([W98](work/W98-alpine-candidate)) |
-| **0.8.9** | M10 — Prove a Void Linux rootstock with runit, then accept and Release the final candidate with separate stage decisions (D309). | Planned |
+| **0.8.9** | M10 — Prove a Void Linux rootstock with runit, and complete the full Windows trial (D309, D316). | Planned |
+| **0.8.10** | M11 — Prove a Gentoo Linux rootstock with OpenRC and binary packages, installed from a USB drive written with Gentoo's minimal installation CD (D317). | Planned |
+| **0.8.11** | M12 — Install Arch, Alpine, Void and Gentoo on `slowhp` and `macpeggy`, measure cold start to login prompt, RAM used while running Tamlinux and faults found, and choose the preferred rootstock; then accept and Release the final candidate with separate stage decisions (D317). | Planned |
 
 <a id="09--full-program-set-locking-and-voice"></a>
 
@@ -108,8 +114,9 @@ volume and brightness display inside `tam-dock` (tam-twig P07).
 ### Phase PH06: Nash Pendula migration, website and beta (0.10)
 
 Move the repositories from GitHub to GitLab, bring `tamlinux.org` online with
-a swag store, and make the Tamlinux-only public beta announcement. Alpine and
-Void rootstock proofs are in Bear Swamp 0.8.8 and 0.8.9 (D309).
+a swag store, and make the Tamlinux-only public beta announcement. Alpine,
+Void and Gentoo rootstock proofs are in Bear Swamp 0.8.8 to 0.8.10, and the
+preferred rootstock is chosen at 0.8.11 (D309, D317).
 
 <a id="10--distribution"></a>
 

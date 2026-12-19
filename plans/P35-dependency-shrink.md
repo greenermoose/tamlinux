@@ -33,8 +33,8 @@ own code, close the gap in a repository we already have.
 ## Decisions
 
 - 2026-12-14, Fred: do phases 1 and 2. Phase 3 stays future work,
-  tied to the Alpine and Void port now planned in Bear Swamp 0.8.8/0.8.9
-  (D299, D309).
+  tied to the Alpine, Void and Gentoo ports now planned in Bear Swamp
+  0.8.8 to 0.8.10 (D299, D309, D317).
 - 2026-12-14, Fred: keep listing the packages that the rootstock seeds
   also guarantee (git, nftables, and bash, coreutils, glibc, systemd and
   file from `base`). `dependencies.json` records what our code needs.
@@ -147,12 +147,13 @@ copy the list by hand. tam-twig's gdk-pixbuf is not declared.
    Switch `tam-capture-screenshot`, `-text`, `-color` and `-region`.
    Drops **grim** and **slurp**.
 
-## Phase 3: future work, tied to Bear Swamp 0.8.8/0.8.9 (33 to about 28)
+## Phase 3: future work, tied to Bear Swamp 0.8.8 to 0.8.10 (33 to about 28)
 
 10. Native D-Bus transport in libtam on top of `tam_session_dbus.c`,
     keeping the `tam_dbus.h` API. Drops the **dbus** build library.
 11. Port the sd-bus and sd-login users to it. On Arch this barely
-    shortens the list, but Alpine and Void need it (D299, D309).
+    shortens the list, but Alpine, Void and Gentoo need it (D299, D309,
+    D317).
 12. FileChooser in tam-twig's tamlinux portal backend, on tam-atom.
     Drops **xdg-desktop-portal-gtk**.
 13. glib out of tam-twig: first replace gdk-pixbuf thumbnails with a
