@@ -890,3 +890,5 @@ Candidate 0.6.30: [source selection](work/history/0.6.30-candidate-selection.md)
 2026-12-17: Codex CLI `0.178.0` (`gpt-6.2-sol`) synchronizes the Windows feasibility and Mac slice 7 handoff. [Record](work/W93-zest-mac-window).
 
 2026-12-17: Codex CLI `0.178.0` (`gpt-6.2-sol`) records the M1 build and Fedora guest boot. [Record](work/W94-mac-trial).
+
+2026-12-19: Claude Code `2.1.353` (`claude-opus-5-5`) moves the Compose rules to libtam-keymap across seven repositories. [Record](work/W108-p37-shared-compose).

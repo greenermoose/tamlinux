@@ -1,0 +1,30 @@
+W108 P37: ONE SET OF COMPOSE RULES
+
+Date: 2026-12-19
+AI harness: Claude Code 2.1.353
+AI model: claude-opus-5-5
+
+GUIDANCE
+
+  Fred: "Do plan P37 of the tamlinux repo."
+  Fred: "For invalid keys, keep each caller's behavior during the move,
+  then decide separately." "You may fix it here by clearing it on Enter."
+
+DONE
+
+  - Moved the Compose and dead-key rules to libtam-keymap and removed the
+    copies in tam-atom and tam-last. P37 lists versions and results.
+  - Installed a development trial on one workstation: libtam, tam-atom,
+    tam-last, tam-math and tam-input. To go back: reinstall libtam 0.30.2
+    (a5b61e1) and tam-atom 0.4.17 (964b575), and uninstall the other
+    three, which were not there before.
+
+FAILED
+
+  - The tam-twig tests need a tam-stem checkout beside them. In a clone
+    without one, two weather tests fail.
+
+HANDOFF
+
+  Fred's keyboard checks and the open points in P37. The component
+  commits are not pushed, so no Grow pin was changed.

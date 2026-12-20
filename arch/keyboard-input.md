@@ -1,7 +1,7 @@
 # Who handles a keystroke?
 
-Design proposal, 2026-12-19. The native input method is in Develop.
-Moving the shared rules to libtam-keymap remains a proposal.
+In Develop, 2026-12-19: the native input method and the shared rules in
+libtam-keymap.
 
 A person types Compose, apostrophe, E. How does the focused editor get é?
 
@@ -22,7 +22,7 @@ Changing focus, locking the session or switching engines must clear it.
 
 | Component | Responsibility |
 | --- | --- |
-| libtam-keymap | Keyboard layout and modifier interpretation. Proposed home for the shared Compose table and matcher. |
+| libtam-keymap | Keyboard layout and modifier interpretation, and the one Compose table and matcher. |
 | tam-pane | Seat, focus, shortcut policy, input grabs, lock and delivery. |
 | tam-twig | Session selection and lifetime of a standalone input method, plus any candidate UI. |
 | tam-atom | Widget focus, editing, selection and local composition when needed. |
@@ -32,10 +32,9 @@ Changing focus, locking the session or switching engines must clear it.
 
 ## Why centralize
 
-The Compose files in tam-last and tam-atom matched byte for byte on
-2026-12-19. The native tam-twig client reuses Ta's matcher. A rule change
-should have one source, test suite and release dependency. Move only the
-pure matcher and its data first. Keep the engine replaceable so users can
+tam-last, Ta and the native tam-twig client share one matcher and table in
+libtam-keymap ([P37](../plans/P37-keyboard-composition.md)), so a rule
+change has one source and one test suite. Keep the engine replaceable so users can
 select Fcitx5 or IBus for dictionary and candidate support.
 
 ## Acceptance

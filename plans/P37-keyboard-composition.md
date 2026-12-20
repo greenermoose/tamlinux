@@ -1,8 +1,9 @@
 # P37 — Centralize keyboard composition
 
-**Status** — Migration not started, 2026-12-19. Supporting plan for
-Bear Swamp. No product version assigned. The proposed home is
-`libtam-keymap` in libtam.
+**Status** — Code done on `dev`, 2026-12-19. Fred's keyboard checks remain.
+Supporting plan for Bear Swamp. No product version assigned. Use these
+together, or later: libtam 0.31.1, tam-atom 0.6.2, tam-last 0.3.17,
+tam-twig 0.4.29, tam-keys 0.2.9, tam-math 0.1.3, tam-ring 0.4.2.
 
 ## Goal
 
@@ -12,10 +13,11 @@ Chromium. A pending accent must never follow the person to another field.
 
 ## Starting point and ownership
 
-The two `layouts/compose` files in tam-atom and tam-last are identical.
-Their callers still need separate tests. The native tam-twig 0.4.28
-engine reuses Ta's matcher. It can already run the [P38](P38-native-arch-desktop.md)
-trial while this migration is pending.
+tam-atom and tam-last had identical `layouts/compose` files and matchers.
+The native tam-twig 0.4.28 engine, used by the [P38](P38-native-arch-desktop.md)
+trial, reused Ta's matcher. libtam's `layouts/compose` is now the only
+table. tam-keys, tam-math, tam-ring and tam-twig link Ta, so they link
+`libtam-keymap.a` too.
 
 Share immutable rules and a small state machine. Give each input context
 its own state. Follow the [keystroke path](../arch/keyboard-input.md)
@@ -80,8 +82,33 @@ pin. If focus tests fail, isolate routing from matching with the same
 symbol fixture before changing the table. An input method must never
 feed its own returned keys back into the grab.
 
+## Results
+
+- The old matchers agreed on every rule, prefix, invalid key, repeated
+  Compose and reset. The library and both adapters match that record,
+  which libtam keeps in `tests/data/compose-sequences.txt`.
+- All affected programs build twice from clean clones. The tam-pane
+  input-method test receives one é and one arrow press and release.
+- Enter now ends a pending sequence in Ta entries and tam-last. Before,
+  the next letter could come out accented.
+
+## Decisions
+
+- 2026-12-19, Fred: each caller keeps its handling of an invalid final
+  key during the move. Ta and tam-last drop it; `tam-input` passes it on.
+- 2026-12-19, Fred: clear a pending accent on Enter.
+
 ## Open points
 
-Fred has requested a plan. The library move and its release slot remain
-open. Resolve any observed behavior differences before retiring either
-implementation. Dictionary engines and candidate UI are outside P37.
+- Fred's checks: é in Chromium, a Ta entry and tam-last with the engine
+  on and off, then focus change, lock, password field, AltGr and repeat.
+  With the engine on, use tam-pane 0.8.44 or later, which forwards
+  ordinary keys.
+- Should an invalid final key be typed or dropped, the same everywhere?
+- In tam-last, arrows, Home, Delete, Tab, Backspace, Page Up and F1 still
+  leave a sequence pending. Should they clear it too?
+- Ta windows always use the US layout, and no key is their Compose
+  trigger. With the engine off, nobody can compose in a Ta entry, so that
+  acceptance check cannot pass yet. Should Ta follow the session layout?
+- The release slot is open. Dictionary engines and candidate UI are
+  outside P37.
