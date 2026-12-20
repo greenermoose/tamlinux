@@ -1,6 +1,6 @@
 WHATNOW
 
-Updated: 2026-12-20, with W112
+Updated: 2026-12-20, with W113
 
 STATE
 
@@ -12,15 +12,8 @@ STATE
   W110 on dev. Fred approved the M10 implementation plan in P34.
   The Void trial remains open.
 
-  W109 on dev. P37's questions are answered; Fred's keyboard checks remain.
-  P39 plans the session keyboard layout for Ta and tam-last.
-
-  W108 on dev. P37: one Compose and dead-key table, in libtam-keymap. The
-  code is done.
-
-  W107 on dev. Repackage signed Arch Chromium and IBus for clean native
-  desktops. P37 covers shared Compose rules. P38 covers clean Arch
-  acceptance. Both are indexed in plans/README-plans.
+  Separate work on Compose, keyboard layout and clean Arch desktops
+  is tracked in P35 and P37 through P39.
 
   0.8.8 (M9, Alpine with OpenRC) is in Test (delivery f8ca20d, product
   d71a304). Grow builds every
@@ -51,16 +44,17 @@ STATE
   Northern Torch 0.7.27 remains the latest release. See P34 for Bear
   Swamp progress, P36 for the desktop demo and W91 for terminal research.
   Windows feasibility passed. The WSLg retest is recorded in P34.
-  The interactive Mac trial passed with tam-zest 0.3.3.
+  The M1 trial closed at tam-zest 0.3.4 with four items for 0.8.11.
 
 NEXT
 
-  1. Map XBPS packages and runit services for both Void libc variants.
+  1. Review the Void Grow transaction in tam-bud before offline help
+     and desktop rehearsal. Package mapping and comparative builds
+     are complete. Keep void-runit planned pending hardware proof.
   2. Review the existing WSLg trial limits at M10 acceptance.
-  3. P35 phase 2, steps 7 to 9.
 
 WAITING FOR FRED
 
   Normal-use feedback and the Run word for 0.8.8.
-  The Mac newcomer trial and the USB-Ethernet adapter trial.
+  The USB-Ethernet trial needs the adapter. Mac carries are in P03.
   Future stage decisions and privileged steps need separate approval.

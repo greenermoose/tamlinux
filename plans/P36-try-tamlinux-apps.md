@@ -1,8 +1,8 @@
 # P36 — Try Tamlinux on Windows and macOS
 
-- **Status:** In progress; Windows feasibility accepted 2026-12-17, first Mac window passed on M1 (tam-zest 0.3.0).
+- **Status:** Windows and M1 trials recorded. Review Windows limits at M10 and Mac carries at M12.
 - **Kind:** Supporting plan for PH04 ([P34](P34-bear-swamp.md)).
-- **Version:** 0.8.6 (M7).
+- **Version:** 0.8.6–0.8.11 (M7, M8, M10, M12).
 - **Owner repository:** [tam-zest](https://github.com/greenermoose/tam-zest)
   holds the design, work slices and code. Start at its
   [WHATNOW](https://github.com/greenermoose/tam-zest/blob/dev/work/WHATNOW).
@@ -31,13 +31,13 @@ app and see the Tamlinux desktop in a window.
 
 The Linux guest proof is recorded in [P01](https://github.com/greenermoose/tam-zest/blob/dev/plans/P01-guest-image.md).
 Fred accepted the Windows WSL desktop, terminal and Chromium as feasibility
-evidence on 2026-12-17. Remaining [P02](https://github.com/greenermoose/tam-zest/blob/dev/plans/P02-windows-app.md) checks are deferred.
+evidence on 2026-12-17. The existing WSLg trial at 0.3.5 confirmed
+clickable tags. Windows intercepted Meta+number.
 
+Fred accepted the M1 trial for 0.8.7 at tam-zest 0.3.4.
 [P03](https://github.com/greenermoose/tam-zest/blob/dev/plans/P03-mac-app.md)
-slice 7 supplies the first native Mac window. The M1 Mac build, local signing, installation tests and Fedora boot passed.
-Fred verified input, Retina, move/resize, and close/relaunch. Slice 7 is
-complete (tam-zest 0.3.0); slice 8 builds the actual Tamlinux desktop. Full ARM64
-support is tracked separately in [P04](https://github.com/greenermoose/tam-zest/blob/dev/plans/P04-arm64.md).
+tracks the remaining Mac checks for 0.8.11. Full ARM64 support is
+tracked separately in [P04](https://github.com/greenermoose/tam-zest/blob/dev/plans/P04-arm64.md).
 
 ## Acceptance
 
@@ -55,4 +55,5 @@ They are listed with each phase in `tam-zest`.
 
 ## Open points
 
-Which Tamlinux version carries the Mac app.
+The Mac trial leaves independent newcomer use, download size,
+8 GB and Intel coverage and the 50 Mbit/s check open.
