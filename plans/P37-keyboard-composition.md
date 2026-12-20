@@ -101,9 +101,17 @@ feed its own returned keys back into the grab.
   Any key that types no character ends a pending sequence. Backspace only
   cancels it. Done in tam-atom 0.6.3 and tam-last 0.3.18.
 - 2026-12-20, Fred: plan Ta's keyboard layout separately, in P39.
+- 2026-12-20, Fred: use `tam-input` for all Latin-based alphabets, and
+  type their letters from Caps Lock. Rules are in libtam 0.31.2 and the
+  Caps Lock sequences in tam-pane 0.8.45.
+- 2026-12-20, Fred: retire Right Alt as the Compose key. Use
+  `compose:menu`, which leaves Right Alt free as AltGr.
 
 ## Open points
 
+- The session defaults in tam-twig set `compose:caps` and also make Caps
+  Lock the chord key. The chord composer cannot open then. Should the
+  default become `compose:menu`?
 - Fred's checks: é in Chromium, a Ta entry and tam-last with the engine
   on, and in tam-last with it off. Then focus change, lock, password field, AltGr and repeat.
   With the engine on, use tam-pane 0.8.44 or later, which forwards
