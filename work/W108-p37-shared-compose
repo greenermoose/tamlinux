@@ -21,10 +21,11 @@ DONE
 
 FAILED
 
-  - The tam-twig tests need a tam-stem checkout beside them. In a clone
-    without one, two weather tests fail.
+  - Two tam-twig weather tests need tam-stem and libtam checkouts beside
+    them, so they fail in a lone clone. The full suite passed in the
+    ordinary checkout, against the installed trial libraries.
 
 HANDOFF
 
-  Fred's keyboard checks and the open points in P37. The component
-  commits are not pushed, so no Grow pin was changed.
+  Fred's keyboard checks and the open points in P37. No Grow pin was
+  changed.
