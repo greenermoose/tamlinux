@@ -5,7 +5,8 @@ Updated: 2026-12-19, with W107
 STATE
 
   W107 on dev. Repackage signed Arch Chromium and IBus for clean native
-  desktops. See arch/keyboard-input.md.
+  desktops. P37 covers shared Compose rules. P38 covers clean Arch
+  acceptance. Both are indexed in plans/README-plans.
 
   0.8.8 (M9, Alpine with OpenRC) is in Test (delivery f8ca20d, product
   d71a304). Grow builds every
