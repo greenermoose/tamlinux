@@ -1,0 +1,27 @@
+W107 REPACKAGE SIGNED ARCH CHROMIUM AND IBUS FOR CLEAN NATIVE DESKTOPS
+
+Date: 2026-12-19
+AI harness: codex 0.179.0
+AI model: gpt-6.3-astra
+
+GUIDANCE
+
+  Fred: "Write up your thoughts and save them in an appropriate place in
+  each affected repo."
+  Fred: "Implement the plan."
+
+DONE
+
+  Built local Chromium packages for 159.0.8154.58 and .112 and a slim IBus
+  package. The first Chromium reached about:blank in an isolated library
+  tree. Checked version ordering and detection of installed toolkits.
+  Recorded keyboard ownership in arch/keyboard-input.md.
+
+FAILED
+
+  Clean desktop acceptance remains open. No deployment.
+
+HANDOFF
+
+  Run the clean desktop checks in packaging/arch/README.md. Security
+  updates require rebuilding local packages.

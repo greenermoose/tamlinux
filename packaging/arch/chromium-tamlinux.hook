@@ -1,0 +1,10 @@
+[Trigger]
+Operation = Upgrade
+Operation = Install
+Type = Package
+Target = *
+
+[Action]
+Description = Check Chromium against Arch
+When = PostTransaction
+Exec = /usr/bin/lua -E /usr/share/chromium-tamlinux/check.lua
