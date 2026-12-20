@@ -1,11 +1,14 @@
 WHATNOW
 
-Updated: 2026-12-19, with W108
+Updated: 2026-12-20, with W109
 
 STATE
 
+  W109 on dev. P37's questions are answered; Fred's keyboard checks remain.
+  P39 plans the session keyboard layout for Ta and tam-last.
+
   W108 on dev. P37: one Compose and dead-key table, in libtam-keymap. The
-  code is done; Fred's keyboard checks and four questions remain.
+  code is done.
 
   W107 on dev. Repackage signed Arch Chromium and IBus for clean native
   desktops. P37 covers shared Compose rules. P38 covers clean Arch

@@ -1,0 +1,26 @@
+W109 P37 ANSWERS AND THE P39 LAYOUT PLAN
+
+Date: 2026-12-20
+AI harness: Claude Code 2.1.353
+AI model: claude-opus-5-5
+
+GUIDANCE
+
+  Fred approved the recommendations: type an invalid final key, clear a
+  pending accent on other keys, and plan Ta's layout separately.
+
+DONE
+
+  - Recorded Fred's answers in P37. tam-atom 0.6.3 and tam-last 0.3.18
+    carry the two behavior changes.
+  - Wrote P39: Ta and tam-last follow the session's keyboard layout.
+  - Refreshed the development trial on bosgame: tam-atom, tam-last and
+    tam-math. W108 has the way back.
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  Fred's keyboard checks in P37 and the open points in P39.

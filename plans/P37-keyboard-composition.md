@@ -2,7 +2,7 @@
 
 **Status** — Code done on `dev`, 2026-12-19. Fred's keyboard checks remain.
 Supporting plan for Bear Swamp. No product version assigned. Use these
-together, or later: libtam 0.31.1, tam-atom 0.6.2, tam-last 0.3.17,
+together, or later: libtam 0.31.1, tam-atom 0.6.3, tam-last 0.3.18,
 tam-twig 0.4.29, tam-keys 0.2.9, tam-math 0.1.3, tam-ring 0.4.2.
 
 ## Goal
@@ -67,7 +67,7 @@ Assign component versions when each change is ready. Start from libtam
 - With native input enabled, the Wayland fixture receives one é and one
   ordinary arrow press and release. Check the same character in Chromium,
   a Ta entry and tam-last. With the engine off, verify local composition
-  in Ta and tam-last. A committed character bypasses local composition.
+  in tam-last. [P39](P39-session-keyboard-layout.md) covers Ta. A committed character bypasses local composition.
 - Change fields, windows and engines halfway through a sequence. Lock
   and unlock. No pending text crosses a boundary. Check sensitive fields,
   held modifiers, repeat, AltGr and terminal control sequences.
@@ -97,18 +97,16 @@ feed its own returned keys back into the grab.
 - 2026-12-19, Fred: each caller keeps its handling of an invalid final
   key during the move. Ta and tam-last drop it; `tam-input` passes it on.
 - 2026-12-19, Fred: clear a pending accent on Enter.
+- 2026-12-20, Fred: after the move, type an invalid final key everywhere.
+  Any key that types no character ends a pending sequence. Backspace only
+  cancels it. Done in tam-atom 0.6.3 and tam-last 0.3.18.
+- 2026-12-20, Fred: plan Ta's keyboard layout separately, in P39.
 
 ## Open points
 
 - Fred's checks: é in Chromium, a Ta entry and tam-last with the engine
-  on and off, then focus change, lock, password field, AltGr and repeat.
+  on, and in tam-last with it off. Then focus change, lock, password field, AltGr and repeat.
   With the engine on, use tam-pane 0.8.44 or later, which forwards
   ordinary keys.
-- Should an invalid final key be typed or dropped, the same everywhere?
-- In tam-last, arrows, Home, Delete, Tab, Backspace, Page Up and F1 still
-  leave a sequence pending. Should they clear it too?
-- Ta windows always use the US layout, and no key is their Compose
-  trigger. With the engine off, nobody can compose in a Ta entry, so that
-  acceptance check cannot pass yet. Should Ta follow the session layout?
 - The release slot is open. Dictionary engines and candidate UI are
   outside P37.
