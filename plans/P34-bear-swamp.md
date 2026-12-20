@@ -1,7 +1,7 @@
 # P34 — Guided installation across computers
 
 - **Phase:** PH04
-- **Status:** Active (`0.8.0`–`0.8.5` done; `0.8.4` M5 verified across 6 PC/Mac hosts and running with limits on a seventh; `0.8.5` M6 in Run and `0.8.6` M7 in Test on `bosgame` since 2026-12-18). Northern Torch released at `0.7.27`. On 2026-12-19 Fred added Gentoo at `0.8.10` and the measured choice of a preferred rootstock at `0.8.11` (D317).
+- **Status:** Active. 0.8.7 is in Run and 0.8.8 is in Test. Fred approved the M10 plan on 2026-12-20.
 - **Versions:** 0.8.0 to 0.8.11 (final accepted candidate: 0.8.11; D317).
 
 ## Goal approved 2026-12-14
@@ -101,11 +101,52 @@ installation on working hardware.
 | **0.8.4** | M5 — Pin refresh & hardware breadth | Refresh `components.lock` to the post-P35/D308 bug-fixed `dev` heads (`libtam 0.30.2`, `tam-stem 0.3.5`, `tam-twig 0.4.21`, `tam-pane 0.8.40`, `tam-bud 0.85.0` / `e7b845d`, `tam-hide 0.3.6`, `tam-last 0.3.13`), verify `tam-pane 0.8.40` on real displays (B51/B52), and exercise existing PCs, `MacBookAir6,1`, and `MacBookPro11,3` independently. | Proved (2026-12-15, Run, 6 hosts; USB-Ethernet dongle carried) |
 | **0.8.5** | M6 — Diagnostics and offline help | Match probes to hardware and cover every blocker in Volume 0 and plain text. `tam-pane` picks the GPU with the connected display when a computer has two. | Done (2026-12-16, Test on `bosgame`) |
 | **0.8.6** | M7 — Try Tamlinux apps | Inside WSL on Windows, build the [tam-zest](https://github.com/greenermoose/tam-zest) app and see the desktop, as easily as possible ([P36](P36-try-tamlinux-apps.md)). The Mac app follows. | Windows feasibility accepted (2026-12-17); Mac slice 7 done (M1); delivery `e976326` (Lua 5.5 and tam-moon) in Test on `bosgame` since 2026-12-18 |
-| **0.8.7** | M8 — Arch and Try Tamlinux integration | Complete the Arch and Try Tamlinux trials; final acceptance moved to 0.8.11 (D309, D317). | Planned |
-| **0.8.8** | M9 — Alpine rootstock | Prove a clean Alpine Linux install with OpenRC, `apk` ecosystem packages and offline help. | Accepted 2026-12-19 on a clean HP 15 laptop, from the Internet source ([W106](../work/W106-alpine-accepted)) |
-| **0.8.9** | M10 — Void rootstock | Prove a clean Void Linux install with runit and `xbps`, and complete the full Windows trial (D316). | Planned (D309) |
+| **0.8.7** | M8 — Arch and Try Tamlinux integration | Complete the Arch and Try Tamlinux trials; final acceptance moved to 0.8.11 (D309, D317). | In Run since 2026-12-19. Source trials remain open. |
+| **0.8.8** | M9 — Alpine rootstock | Prove a clean Alpine Linux install with OpenRC, `apk` ecosystem packages and offline help. | In Test. Accepted 2026-12-19 on a clean HP 15 laptop, from the Internet source ([W106](../work/W106-alpine-accepted)) |
+| **0.8.9** | M10 — Void rootstock | Prove a clean Void Linux install with runit and `xbps`, and complete the full Windows trial (D316). | [Approved implementation](#m10-implementation) |
 | **0.8.10** | M11 — Gentoo rootstock | Prove a clean Gentoo Linux install with OpenRC and binary packages, from a USB drive written with the minimal installation CD. | Planned (D317) |
 | **0.8.11** | M12 — Preferred rootstock and acceptance | Measure the four Linux rootstocks on `slowhp` and `macpeggy`, let Fred choose the preferred one, then accept and Release the final candidate with separate stage decisions. | Planned (D317) |
+
+## M10 implementation
+
+### Void Linux with runit
+
+1. Compare disposable x86_64 glibc and musl roots using matching source
+   revisions, flags and workloads. Record package availability, compatibility,
+   build time, peak memory and installed size. Verify the bootstrap tools,
+   Lua 5.5 and tam-moon before building the full desktop.
+2. Add verified XBPS groups to dependencies.json. Keep void-runit planned
+   until hardware acceptance. In tam-bud query the target package database
+   for missing packages and file ownership. Stop on unreadable metadata or
+   collisions. Test live and staged roots without consulting the host by mistake.
+3. Use TAM_SESSION_INIT=runit in tam-stem and tam-twig. Keep native services
+   under runit. Use D-Bus and elogind for an unprivileged desktop. Exercise
+   application launch, logout, lock, sleep and power actions without a systemd
+   user manager. Preserve Arch and Alpine behavior in regression tests.
+4. Rehearse guided Internet installation, cancellation, recovery from an
+   interrupted update, verification and removal. Preserve native service
+   settings and user files. Provide offline bootstrap guidance and
+   `tam grow help void`. Explain unsupported source routes before changes.
+5. On a clean encrypted installation matching the boot media variant,
+   fetch public inputs over Ethernet and follow only the published steps.
+   Run `tam grow verify`, `tam start --check` and `tam-desktop-test`.
+   Check display, input, browser, audio, Wi-Fi, suspend, login and reboot.
+   Verify disconnected help and a working plain Void system after removal.
+   Reinstall and repeat desktop verification on the final pins. Record
+   limits separately for each variant. Native xbps-src packaging remains
+   part of the later [base pilot](P03-base-operating-system.md).
+
+### Windows through WSL
+
+Follow [P02](https://github.com/greenermoose/tam-zest/blob/dev/plans/P02-windows-app.md)
+for two trials. Retest an existing WSLg setup in a separate install prefix.
+Check Meta and clickable tags, focus, typing, resizing, browser use, immediate
+relaunch and removal. Record versions, startup time and build and runtime
+memory peaks. Then observe a newcomer given only the repository link on a
+fresh Windows 11 setup. Measure WSL setup separately from the build and
+launch. Record all twelve criteria, disclose leftovers and repeat missed
+steps after fixes. Require an unaided installation and removal plus explicit
+acceptance of any missed targets.
 
 ## Acceptance gates
 
@@ -121,7 +162,7 @@ Each milestone is gated by explicit **Measured** (command/test output), **Observ
 - **0.8.6 (M7):** A newcomer on Windows with WSL and a Linux C build chain, given only the link to `tam-zest`, builds and opens the app, reaches the Tamlinux desktop and later removes it without help. The [key criteria](https://github.com/greenermoose/tam-zest/blob/dev/arch/key-criteria.md) are measured on Windows 11. The Mac app follows and does not hold up 0.8.6. Partitions, boot settings and personal files are untouched. Fred changed this from command-line containers on 2026-12-16. On 2026-12-17 he accepted Windows feasibility and deferred the remaining trial checks. The Mac app passed all first-window checks on M1 (tam-zest 0.3.0); the actual Tamlinux guest follows in slice 8.
 - **0.8.7 (M8):** Complete the Arch trials by each source path and the Try Tamlinux trials, using only the provided instructions. Review any unsupported hardware separately. All pinned component suites, installed verification, and physical workflows pass across the approved fleet's Arch hosts. Final acceptance moves to 0.8.11 (D309, D317).
 - **0.8.8 (M9):** A clean Alpine Linux target obtains the bud and inputs by Internet, local link or removable media, and `tam grow verify` and `tam-desktop-test` pass with `apk` ecosystem packages and OpenRC service ownership. Offline help explains the Alpine blockers found. Fred approves each destructive step and its rollback point (D309).
-- **0.8.9 (M10):** A clean Void Linux target proves the same routes with `xbps` and runit, comparing musl and glibc where available and checking return to plain Void. The full Windows trial passes (D316).
+- **0.8.9 (M10):** A clean Void Linux target proves one of the same source routes with `xbps` and runit, comparing musl and glibc where available and checking return to plain Void. The full Windows trial passes (D316).
 - **0.8.10 (M11):** A clean Gentoo Linux target, installed from a USB drive written with the official minimal installation CD (signature and digest checked), with the OpenRC stage3, the official binary package host and `gentoo-kernel-bin`, obtains the bud and inputs over the Internet. `tam grow verify` and `tam-desktop-test` pass with Portage ecosystem packages and OpenRC service ownership. Build time is recorded, return to plain Gentoo is checked, and offline help explains the Gentoo blockers found, from the live USB to the bud. Fred approves each destructive step and its rollback point (D317).
 - **0.8.11 (M12):** Arch, Alpine, Void and Gentoo are each installed, one at a time on the same drive, on `slowhp` and `macpeggy` with the same delivery, and measured as described [above](#six-rootstocks-and-the-preferred-one-d317-2026-12-19). One comparison report records the results, and Fred chooses the preferred rootstock. Then complete an installation by each source path on the full accepted fleet, using only the provided instructions; all pinned component suites, installed verification, and physical workflows pass. Fred issues separate Test, Run, and Release words for the exact final `0.8.11` candidate (D317).
 

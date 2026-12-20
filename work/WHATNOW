@@ -1,8 +1,11 @@
 WHATNOW
 
-Updated: 2026-12-20, with W109
+Updated: 2026-12-20, with W110
 
 STATE
+
+  W110 on dev. Fred approved the M10 implementation plan in P34.
+  The Void and Windows trials remain open.
 
   W109 on dev. P37's questions are answered; Fred's keyboard checks remain.
   P39 plans the session keyboard layout for Ta and tam-last.
@@ -47,9 +50,8 @@ STATE
 
 NEXT
 
-  1. Review 0.8.8 normal-use feedback and Run decision, then prove Void
-     with runit in 0.8.9.
-  2. Continue the newcomer trial in tam-zest (P03 slice 11).
+  1. Map XBPS packages and runit services for both Void libc variants.
+  2. Rehearse the Windows trial in tam-zest P02 alongside that work.
   3. P35 phase 2, steps 7 to 9.
 
 WAITING FOR FRED

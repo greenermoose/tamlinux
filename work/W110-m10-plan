@@ -1,0 +1,26 @@
+W110 VOID AND WINDOWS PLAN
+
+Date: 2026-12-20
+AI harness: Codex CLI 0.179.0
+AI model: gpt-6.3-astra
+Commits: Plan and record committed together.
+
+GUIDANCE
+
+  Fred: "Implement Slice 1."
+  Fred: "I approve. Finalize slice 1 and give me the two parallel session
+  prompts."
+
+DONE
+
+  Recorded the approved M10 implementation in P34 and linked the roadmap.
+  Checked the handoff against the two independent trials.
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  Compare Void package availability and rehearse the WSL trial locally.
+  Hardware observations and newcomer acceptance remain open.
