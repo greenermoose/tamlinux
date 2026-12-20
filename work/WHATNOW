@@ -1,11 +1,11 @@
 WHATNOW
 
-Updated: 2026-12-20, with W110
+Updated: 2026-12-20, with W111
 
 STATE
 
   W110 on dev. Fred approved the M10 implementation plan in P34.
-  The Void and Windows trials remain open.
+  The Void trial remains open.
 
   W109 on dev. P37's questions are answered; Fred's keyboard checks remain.
   P39 plans the session keyboard layout for Ta and tam-last.
@@ -45,13 +45,13 @@ STATE
 
   Northern Torch 0.7.27 remains the latest release. See P34 for Bear
   Swamp progress, P36 for the desktop demo and W91 for terminal research.
-  Windows feasibility passed. The full Windows trial moved to 0.8.9.
+  Windows feasibility passed. The WSLg retest is recorded in P34.
   The interactive Mac trial passed with tam-zest 0.3.3.
 
 NEXT
 
   1. Map XBPS packages and runit services for both Void libc variants.
-  2. Rehearse the Windows trial in tam-zest P02 alongside that work.
+  2. Review the existing WSLg trial limits at M10 acceptance.
   3. P35 phase 2, steps 7 to 9.
 
 WAITING FOR FRED

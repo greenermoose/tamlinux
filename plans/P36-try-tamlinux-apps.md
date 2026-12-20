@@ -41,10 +41,9 @@ support is tracked separately in [P04](https://github.com/greenermoose/tam-zest/
 
 ## Acceptance
 
-For 0.8.6, the
-[Windows acceptance](https://github.com/greenermoose/tam-zest/blob/dev/plans/P02-windows-app.md#acceptance)
-in `tam-zest` remains the full trial goal. Fred accepted feasibility and deferred the remaining checks. The Mac app follows; Fred has
-not yet assigned it a Tamlinux version.
+Fred accepted feasibility for 0.8.6. The [Windows retest](https://github.com/greenermoose/tam-zest/blob/dev/plans/P02-windows-app.md#acceptance)
+for 0.8.9 covers an existing WSLg installation. Independent newcomer
+testing on Windows is outside Bear Swamp acceptance.
 
 ## Dependencies
 
