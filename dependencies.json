@@ -169,6 +169,85 @@
               "xdg-desktop-portal-gtk"
             ]
           }
+        },
+        "void-runit": {
+          "package_manager": "xbps",
+          "groups": {
+            "build_tools": [
+              "base-devel",
+              "linux-headers",
+              "file",
+              "git",
+              "lua55",
+              "lua55-devel",
+              "pkgconf",
+              "ncurses",
+              "coreutils",
+              "diffutils",
+              "tar",
+              "bash"
+            ],
+            "build_libraries": [
+              "dbus-devel",
+              "elogind-devel",
+              "eudev-libudev-devel",
+              "libdrm-devel",
+              "wayland-devel",
+              "libffi-devel",
+              "pipewire-devel",
+              "libpng-devel",
+              "ncurses-devel",
+              "zlib-devel",
+              "MesaLib-devel",
+              "libglvnd-devel",
+              "libinput-devel",
+              "glib-devel",
+              "gdk-pixbuf-devel",
+              "file-devel",
+              "cairo-devel",
+              "pango-devel",
+              "libargon2-devel",
+              "pam-devel"
+            ],
+            "runtime": [
+              "runit-void",
+              "dbus",
+              "elogind",
+              "libelogind",
+              "polkit",
+              "pam",
+              "util-linux",
+              "NetworkManager",
+              "wpa_supplicant",
+              "eudev",
+              "libinput",
+              "mesa-dri",
+              "iproute2",
+              "curl",
+              "pciutils",
+              "libxkbcommon-tools",
+              "nftables",
+              "jq",
+              "man-db",
+              "findutils",
+              "grep",
+              "brightnessctl",
+              "pipewire",
+              "alsa-pipewire",
+              "wireplumber",
+              "xdg-desktop-portal",
+              "xdg-desktop-portal-gtk",
+              "grim",
+              "slurp"
+            ],
+            "desktop_defaults": [
+              "adwaita-icon-theme",
+              "noto-fonts-ttf",
+              "dejavu-fonts-ttf",
+              "nerd-fonts-symbols-ttf",
+              "chromium"
+            ]
+          }
         }
       }
     },

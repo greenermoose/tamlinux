@@ -1,0 +1,39 @@
+W112 DECLARE VOID PACKAGES FOR BEAR SWAMP
+
+Date: 2026-12-20
+AI harness: Antigravity (agy) 1.6.1
+AI model: gemini-neon-medium
+
+GUIDANCE
+
+  Fred: "/plan Do Slice 5 of Tamlinux 0.8.9, Plan 79, K87. Slice 4 has
+  passed coordinator review with documented limits. Read W46 and the
+  Slice 2 and 4 reports. Implement Void dependency groups and target
+  XBPS preflight and ownership checks in tamlinux and tam-bud. Follow
+  the detailed Slice 5 prompt in Plan 79. Another agent is doing Slice
+  6 concurrently. Keep claims disjoint, leave slowhp untouched, commit
+  your work and stop for coordinator review."
+
+DONE
+
+  - Added the void-runit XBPS package groups (build_tools,
+    build_libraries, runtime, desktop_defaults) for Bear Swamp in
+    dependencies.json, matching the verified Slice 2 mapping and
+    Slice 4 build findings:
+    - diffutils for cmp, lua55 and lua55-devel in build_tools;
+    - all 20 Void -devel libraries in build_libraries;
+    - 29 runtime packages including runit-void, elogind, NetworkManager,
+      and xdg-desktop-portal/xdg-desktop-portal-gtk;
+    - adwaita-icon-theme, noto-fonts-ttf, dejavu-fonts-ttf,
+      nerd-fonts-symbols-ttf and chromium in desktop_defaults.
+  - Kept void-runit at status "planned" in rootstocks.json and out of
+    Bear Swamp's supported rootstocks list pending hardware acceptance.
+
+FAILED
+
+  - None.
+
+HANDOFF
+
+  - Keep void-runit planned in rootstocks.json until K87 hardware
+    acceptance on slowhp.

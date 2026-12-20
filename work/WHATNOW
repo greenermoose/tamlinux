@@ -1,8 +1,13 @@
 WHATNOW
 
-Updated: 2026-12-20, with W111
+Updated: 2026-12-20, with W112
 
 STATE
+
+  W112 on dev. Declared the void-runit XBPS package groups for Bear
+  Swamp in dependencies.json (including diffutils, versioned lua55,
+  DejaVu/Noto and Void Nerd Font symbols, and desktop portals) while
+  keeping void-runit planned in rootstocks.json.
 
   W110 on dev. Fred approved the M10 implementation plan in P34.
   The Void trial remains open.
