@@ -1,8 +1,13 @@
 WHATNOW
 
-Updated: 2026-12-21, with W115
+Updated: 2026-12-21, with W116 and 0.8.9 Test install
 
 STATE
+  0.8.9 (M10, Void with runit) is in Test (delivery 3689682, product
+  6331cba, pins from rehearsal/0.8.9-void 138cfaf; W116). Installed
+  verification passed (tam grow verify, tam start --check 20/20,
+  tam grow help void); live desktop battery pending.
+
   Fred accepted M10 and approved M11 in P34 for development on
   2026-12-21. W115 records the handoff. Reuse verified distribution
   inputs across trials.
@@ -22,8 +27,8 @@ STATE
   Separate work on Compose, keyboard layout and clean Arch desktops
   is tracked in P35 and P37 through P39.
 
-  0.8.8 (M9, Alpine with OpenRC) is in Test (delivery f8ca20d, product
-  d71a304). Grow builds every
+  0.8.8 (M9, Alpine with OpenRC) was in Test (delivery f8ca20d, product
+  d71a304) before 0.8.9. Grow builds every
   component on Alpine 3.25.1, and the desktop runs from a console login
   on a MacBookPro9,2. W98 pins the components. Guided installation
   from GitHub passed on a clean encrypted HP 15 laptop, and Fred
@@ -62,6 +67,7 @@ NEXT
 
 WAITING FOR FRED
 
-  Normal-use feedback and the Run word for 0.8.8.
+  Normal-use feedback and the Run word for 0.8.9 (after the live
+  desktop battery).
   The USB-Ethernet trial needs the adapter. Mac carries are in P03.
   Future stage decisions and privileged steps need separate approval.
