@@ -1,0 +1,332 @@
+{
+  "components": [
+    {
+      "layer": "foundation",
+      "name": "libtam",
+      "repo": "libtam",
+      "repo_verified": true,
+      "role": "Shared library; native D-Bus, wrapped tables",
+      "status": "locked",
+      "default_branch": "main"
+    },
+    {
+      "layer": "foundation",
+      "name": "tam-moon",
+      "repo": "tam-moon",
+      "repo_verified": true,
+      "role": "JIT and FFI for Lua 5.5, for Tamlinux scripts",
+      "status": "locked, in Test",
+      "default_branch": "dev",
+      "repo_description": "A JIT and FFI for Lua 5.5, for Tamlinux scripts"
+    },
+    {
+      "layer": "delivery",
+      "name": "tam-bud",
+      "repo": "tam-bud",
+      "repo_verified": true,
+      "role": "Grow engine: assembles/installs pinned sources",
+      "status": "locked",
+      "default_branch": "dev",
+      "repo_description": "Rootstock-agnostic non-pacman bootstrap for Tamlinux"
+    },
+    {
+      "layer": "delivery",
+      "name": "tam-alot",
+      "repo": "tam-alot",
+      "repo_verified": true,
+      "role": "Knowledge corpus / Tam Guide content",
+      "status": "locked",
+      "default_branch": "not rechecked 2026-12-21"
+    },
+    {
+      "layer": "desktop",
+      "name": "tam-stem",
+      "repo": "tam-stem",
+      "repo_verified": true,
+      "role": "Workstation commands, console entry, session assets, desktop tests",
+      "status": "locked",
+      "default_branch": "dev"
+    },
+    {
+      "layer": "apps",
+      "name": "tam-edit",
+      "repo": "tam-edit",
+      "repo_verified": true,
+      "role": "Text editor",
+      "status": "locked",
+      "default_branch": "dev",
+      "repo_description": "A terminal text editor in C11 that links only libtam and libc, reproducing micro"
+    },
+    {
+      "layer": "apps",
+      "name": "tam-grid",
+      "repo": "tam-grid",
+      "repo_verified": true,
+      "role": "Text spreadsheet: true grid, formulas, recalculation",
+      "status": "locked",
+      "default_branch": "dev",
+      "repo_description": "A terminal spreadsheet multitool in C, inspired by VisiData. Early development"
+    },
+    {
+      "layer": "apps",
+      "name": "tam-last",
+      "repo": "tam-last",
+      "repo_verified": true,
+      "role": "Terminal emulator",
+      "status": "locked",
+      "default_branch": "dev",
+      "repo_description": "The Tamlinux Wayland terminal emulator, written in C"
+    },
+    {
+      "layer": "apps",
+      "name": "tam-clam",
+      "repo": "tam-clam",
+      "repo_verified": true,
+      "role": "Interactive command shell",
+      "status": "locked",
+      "default_branch": "main",
+      "repo_description": "Tamlinux's own shell: POSIX core with the best of bash, zsh and fish, on libc and libtam"
+    },
+    {
+      "layer": "desktop",
+      "name": "tam-pane",
+      "repo": "tam-pane",
+      "repo_verified": true,
+      "role": "Wayland compositor/window manager, own KMS/EGL/GLES2 backend, no wlroots",
+      "status": "locked, running",
+      "default_branch": "not rechecked 2026-12-21"
+    },
+    {
+      "layer": "apps",
+      "name": "tam-view",
+      "repo": "tam-view",
+      "repo_verified": true,
+      "role": "Richer text file viewer, structured/hex in scope",
+      "status": "locked",
+      "default_branch": "dev",
+      "repo_description": "A fast C terminal file viewer for Tamlinux"
+    },
+    {
+      "layer": "apps",
+      "name": "tam-knox",
+      "repo": "tam-knox",
+      "repo_verified": true,
+      "role": "Multi-repository Git workbench, commit graph, explorer, file viewer",
+      "status": "locked",
+      "default_branch": "dev",
+      "repo_description": "Tamlinux multi-repository Git workbench, commit graph, explorer, and file viewer"
+    },
+    {
+      "layer": "desktop",
+      "name": "tam-hide",
+      "repo": "tam-hide",
+      "repo_verified": true,
+      "role": "Lock/idle helpers wired onto tam-pane; session locking PH05",
+      "status": "locked",
+      "default_branch": "dev"
+    },
+    {
+      "layer": "desktop",
+      "name": "tam-keys",
+      "repo": "tam-keys",
+      "repo_verified": true,
+      "role": "Keybinding and macro explorer (Meta+K), Ta-only",
+      "status": "locked",
+      "default_branch": "dev",
+      "repo_description": "Tamlinux native EFL Keybinding Explorer and Text Macro Manager"
+    },
+    {
+      "layer": "foundation",
+      "name": "tam-atom",
+      "repo": "tam-atom",
+      "repo_verified": true,
+      "role": "Ta graphical framework; secret input for tam-ring-polkit",
+      "status": "locked",
+      "default_branch": "dev",
+      "repo_description": "The Tamlinux widget toolkit: C17, EFL-like, only libc and libtam underneath"
+    },
+    {
+      "layer": "apps",
+      "name": "tam-clif",
+      "repo": "tam-clif",
+      "repo_verified": true,
+      "role": "Terminal email client (MUA) in C17",
+      "status": "locked",
+      "default_branch": "dev"
+    },
+    {
+      "layer": "desktop",
+      "name": "tam-twig",
+      "repo": "tam-twig",
+      "repo_verified": true,
+      "role": "Dock, clipboard, graphical session; replaces tam-dock",
+      "status": "locked",
+      "default_branch": "dev",
+      "repo_description": "Native Wayland dock for Tamlinux, built with tam-atom"
+    },
+    {
+      "layer": "apps",
+      "name": "tam-dump",
+      "repo": "tam-dump",
+      "repo_verified": true,
+      "role": "Binary, ELF, and core dump inspector",
+      "status": "locked",
+      "default_branch": "dev",
+      "repo_description": "Binary, ELF, and core dump inspector for Tamlinux"
+    },
+    {
+      "layer": "apps",
+      "name": "tam-file",
+      "repo": "tam-file",
+      "repo_verified": true,
+      "role": "Directory browser / file manager",
+      "status": "locked",
+      "default_branch": "dev"
+    },
+    {
+      "layer": "desktop",
+      "name": "tam-ring",
+      "repo": "tam-ring",
+      "repo_verified": true,
+      "role": "Authorization: tam-ring-polkit authentication agent",
+      "status": "locked",
+      "default_branch": "dev"
+    },
+    {
+      "layer": "apps",
+      "name": "tam-math",
+      "repo": "tam-math",
+      "repo_verified": true,
+      "role": "Calculator (Meta+M)",
+      "status": "locked",
+      "default_branch": "dev",
+      "repo_description": "The Tamlinux calculator: simple, scientific and graphing modes in C17 on libtam and tam-atom"
+    }
+  ],
+  "draft": "2026-12-21, for arch/components.json; all 21 repos verified public 2026-12-21",
+  "future": [
+    {
+      "name": "GitLab migration",
+      "notes": "all repos GitHub to GitLab, tamlinux.org via GitLab Pages",
+      "status": "planned PH06"
+    },
+    {
+      "name": "void-runit rootstock",
+      "status": "planned, prove 0.8.9"
+    },
+    {
+      "name": "alpine-openrc rootstock",
+      "status": "planned, prove 0.8.8"
+    },
+    {
+      "name": "AUR distribution",
+      "status": "planned 1.0"
+    }
+  ],
+  "not_locked": [
+    {
+      "name": "tam-zest",
+      "role": "Windows/macOS try-it apps",
+      "status": "verified public, dev; trial exists, full trial 0.8.9"
+    },
+    {
+      "name": "tam-dock",
+      "role": "Native dock/bar session",
+      "status": "superseded by tam-twig"
+    },
+    {
+      "name": "tamlinux-grow",
+      "role": "Boot-stage name for Grow; engine is tam-bud",
+      "status": "no separate repo stated"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "tamlinux/components.lock",
+      "to": "all 21 components",
+      "type": "pins exact commits"
+    },
+    {
+      "from": "tam-bud",
+      "to": "installed cultivar",
+      "type": "assembles/installs pinned sources"
+    },
+    {
+      "from": "tam-stem",
+      "to": "tam-twig",
+      "type": "commands and session assets"
+    },
+    {
+      "from": "tam-twig",
+      "to": "tam-pane",
+      "type": "graphical session starts"
+    },
+    {
+      "from": "tam-hide",
+      "to": "tam-pane",
+      "type": "lock/idle wired onto"
+    },
+    {
+      "from": "tam-pane",
+      "to": "libtam",
+      "type": "runs on"
+    },
+    {
+      "from": "libtam",
+      "to": "tam-ring",
+      "type": "supplies native D-Bus"
+    },
+    {
+      "from": "tam-atom",
+      "to": "tam-ring",
+      "type": "secret input for"
+    },
+    {
+      "from": "tam-twig",
+      "to": "tam-dock",
+      "type": "replaces"
+    }
+  ],
+  "other_public_tam_repos": [
+    {
+      "name": "tam-glot",
+      "description": "EFL-style widget library in C++17 (conflicts with tam-glot file-conversion naming 2026-12-19; reconcile)",
+      "status": "public, not locked"
+    },
+    {
+      "name": "tam-taos",
+      "description": "Pure-Lua helper library for Tamlinux application code",
+      "status": "public, not locked"
+    },
+    {
+      "name": "tam-idol",
+      "description": "Compositor host for the tam-pane session incl. lock screen; description mentions Hyprland/Aquamarine stack",
+      "status": "public, not locked"
+    },
+    {
+      "name": "tamlinux-tools",
+      "description": "Helper scripts: installing pinned components, testing, release snapshots",
+      "status": "public, not locked"
+    },
+    {
+      "name": "tamlinux-packages",
+      "description": "Arch package recipes for Tamlinux components",
+      "status": "public, not locked"
+    },
+    {
+      "name": "tam",
+      "description": "Fast scriptable single-binary command shell and scripting environment",
+      "status": "public, not locked"
+    },
+    {
+      "name": "tam-with",
+      "description": "Compare building native Linux desktop apps with Qt 6, GTK 4, and EFL on Tamlinux",
+      "status": "public archive"
+    },
+    {
+      "name": "tam-edit-micro-fork",
+      "description": "Archived old tam-edit history as a fork of micro",
+      "status": "public archive"
+    }
+  ]
+}
