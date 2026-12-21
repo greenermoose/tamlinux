@@ -1,0 +1,25 @@
+Tamlinux 0.8.9 version notes
+
+Changes since Tamlinux 0.8.8 (Bear Swamp M10).
+
+- Void Linux with runit is supported: tam grow can check, build,
+  install, verify, roll back and uninstall there, with offline Void
+  installation help (including network and Wi-Fi notes) and restart
+  guidance before the first desktop.
+- libtam 0.31.2 adds the shared Compose and dead-key matcher in
+  libtam-keymap covering 38 Latin alphabets. tam-atom, tam-last,
+  tam-twig, tam-keys, tam-math and tam-ring now share that matcher.
+- tam-stem 0.3.13 and tam-twig 0.4.30 run desktop sessions and command
+  routing under runit. tam-twig adds native Compose input and desktop
+  file and settings portals.
+- tam-pane 0.8.47 fixes GTK file chooser sidebar tooltips, forwards
+  ordinary keys from an active input method, types accented letters
+  with Caps Lock, lets programs copy while an input method is running,
+  and guards optional DRM formats for older libdrm.
+- tam-atom 0.6.4 and tam-last 0.3.20 find Void's Nerd Font symbols
+  folder, end pending Compose sequences on Enter, and type letters
+  that cannot take a pending accent. tam-last keeps a program's exit
+  status when its window ends.
+- tam-ring 0.4.4 exits cleanly when the compositor closes at logout.
+  tam-clif 0.5.5, tam-file 0.2.4 and tam-ring update musl and readelf
+  checks in their tests.

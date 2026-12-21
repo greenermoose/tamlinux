@@ -14,6 +14,8 @@ Work is handed from session to session in `work/`, as
   `AI-Model:` trailers.
 - Transcripts are kept privately by the author.
 
+2026-12-21: Antigravity CLI (`agy`) `1.6.1` (Gemini Helium High) pins Bear Swamp `0.8.9` from the accepted Void rehearsal revisions (`138cfaf`), marks `void-runit` supported in `rootstocks.json`, writes `notes/tamlinux-0.8.9.txt`, and records `deliveries/tamlinux-0.8.9.json`. [Record](work/W116-0.8.9-delivery).
+
 2026-12-09: GitHub Copilot CLI `1.0.123` (Auto mode; concrete model not
 exposed) reconciles the public product README and roadmap with Northern
 Torch closeout and the Bear Swamp install-breadth milestone. The full

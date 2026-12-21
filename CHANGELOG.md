@@ -6,6 +6,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.8.9]
+
+- Support Void Linux with runit in `rootstocks.json` for Bear Swamp, using the exact 21 component pins accepted on `slowhp` (`rehearsal/0.8.9-void`, `138cfaf`).
+- Update `tam-bud` (`0.94.4 / 0.166.8`, `a6b6379`): guided Grow for Void XBPS and runit, offline Void installation help (including network/Wi-Fi notes), nullable hardware identity handling, clean Void login prompt lines, exact Void network link undo, and restart guidance before the first Void desktop.
+- Update `libtam` (`0.31.2`, `0574771`) with the shared Compose and dead-key matcher in `libtam-keymap` (38 Latin alphabets, installed by `make install`), and move Compose matching to `libtam-keymap` in `tam-atom` (`0.6.4`, `eaf35c2`), `tam-last` (`0.3.20`, `941bca5`), `tam-twig` (`0.4.30`, `6ed85f1`), `tam-keys` (`0.2.9`, `e06a891`), `tam-math` (`0.1.3`, `77d997a`), and `tam-ring` (`0.4.4`, `48b4834`).
+- Update `tam-stem` (`0.3.13`, `3d9fc01`) and `tam-twig` (`0.4.30`, `6ed85f1`) to run desktop sessions and command routing under runit, with native Compose input and desktop file/settings portals in `tam-twig`.
+- Update `tam-pane` (`0.8.47`, `b032a48`) to keep GTK file choosers open on sidebar tooltip edges, forward ordinary keys from an active input method, type accented letters with Caps Lock, allow copy while an input method is running (B54), and guard optional DRM formats for older libdrm.
+- Update `tam-atom` (`0.6.4`, `eaf35c2`) and `tam-last` (`0.3.20`, `941bca5`) to find Void's Nerd Font symbols folder, end pending Compose/dead-key sequences on Enter, and type letters that cannot take a pending accent; `tam-last` keeps the program's exit status when its window ends.
+- Update `tam-ring` (`0.4.4`, `48b4834`) to exit cleanly when the compositor closes at logout, and recognize musl libc and check `readelf` exit status in CLI/polkit tests across `tam-clif` (`0.5.5`, `bf7e79c`), `tam-file` (`0.2.4`, `d4462b5`), and `tam-ring`.
+- Other components remain at their `0.8.8` pins (`tam-alot` stays at `a244186` to match `tam-bud/source-build.json`).
+
 ## [0.8.8]
 
 - Update `tam-bud` (`0.91.10 / 0.166.4`, `ff7642c`): install, verify, roll back and uninstall on Alpine Linux with OpenRC, with a guided `make install` from the Internet source and the Tamlinux welcome at the login prompt. On every rootstock, `tam grow rollback` undoes an interrupted installation, `tam grow resume` finishes one, an undone first installation can be repeated, copies left by killed installations are removed, and an update finds a newer cultivar when source clones already exist. `tam grow help` reads the installation help without a network. `hi`, `hello` and `start` work in every login shell. A greeting after console and SSH logins remembers the last one, and replaces an unedited Alpine `/etc/motd`.

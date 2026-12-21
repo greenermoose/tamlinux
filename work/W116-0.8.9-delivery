@@ -1,0 +1,29 @@
+W116 PACKAGE TAMLINUX 0.8.9 SOURCE DELIVERY
+
+Date: 2026-12-21
+AI harness: Antigravity CLI (agy) 1.6.1
+AI model: Gemini Helium (High)
+
+GUIDANCE
+
+  Fred: "Package up and test Tamlinux 0.8.9"
+
+DONE
+
+  - Pinned components.lock to the exact 21 revisions verified and
+    accepted on slowhp (rehearsal/0.8.9-void, 138cfaf), keeping
+    tam-alot at a244186 to match tam-bud/source-build.json.
+  - Marked void-runit supported for Bear Swamp in rootstocks.json.
+  - Updated VERSION, CHANGELOG.md, ROADMAP.md, and
+    notes/tamlinux-0.8.9.txt.
+  - Recorded deliveries/tamlinux-0.8.9.json bound to the pin commit.
+
+FAILED
+
+  - Nothing in pinning. Private blame ledger update deferred while
+    another session holds tamlinux-private/blame/tamlinux.tsv.
+
+HANDOFF
+
+  - Run fred-stage package-test 0.8.9, verify pinned component unit
+    suites, and wait for Fred's Test approval before installing.

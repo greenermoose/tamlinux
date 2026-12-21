@@ -82,7 +82,7 @@
       "architectures": [
         "x86_64"
       ],
-      "status": "planned"
+      "status": "supported"
     },
     "alpine-openrc": {
       "name": "Alpine Linux (OpenRC)",
@@ -101,7 +101,8 @@
       "status": "current",
       "rootstocks": [
         "arch-systemd",
-        "alpine-openrc"
+        "alpine-openrc",
+        "void-runit"
       ]
     },
     "Northern Torch": {
