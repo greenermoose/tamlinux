@@ -25,3 +25,6 @@ NEXT
 
   The desktop battery passed 7/7 and plain Void rebooted after removal.
   Pin corrected offline help (e56aa48) for the final verification.
+
+  slowhp Grow (Slice 14) found missing dock glyphs and a needed restart.
+  Pin tam-atom 0.6.4 (eaf35c2) and tam-bud 0.94.4 / corpus 0.166.8 (a6b6379).
