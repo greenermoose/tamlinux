@@ -104,7 +104,7 @@ installation on working hardware.
 | **0.8.7** | M8 — Arch and Try Tamlinux integration | Complete the Arch and Try Tamlinux trials; final acceptance moved to 0.8.11 (D309, D317). | In Run since 2026-12-19. Source trials remain open. |
 | **0.8.8** | M9 — Alpine rootstock | Prove a clean Alpine Linux install with OpenRC, `apk` ecosystem packages and offline help. | In Test. Accepted 2026-12-19 on a clean HP 15 laptop, from the Internet source ([W106](../work/W106-alpine-accepted)) |
 | **0.8.9** | M10 — Void rootstock | Prove a clean Void Linux install with runit and `xbps`, and review the existing WSLg trial. | [Approved implementation](#m10-implementation) |
-| **0.8.10** | M11 — Gentoo rootstock | Prove a clean Gentoo Linux install with OpenRC and binary packages, from a USB drive written with the minimal installation CD. | Planned (D317) |
+| **0.8.10** | M11 — Gentoo rootstock | Prove a clean Gentoo Linux install with OpenRC and binary packages, from a USB drive written with the minimal installation CD. | [M11 draft for review](#m11-implementation) |
 | **0.8.11** | M12 — Preferred rootstock and acceptance | Measure the four Linux rootstocks on `slowhp` and `macpeggy`, let Fred choose the preferred one, then accept and Release the final candidate with separate stage decisions. | Planned (D317) |
 
 ## M10 implementation
@@ -145,6 +145,47 @@ tags worked. Windows intercepted Meta+number. Disclose measurement
 gaps and review missed targets. Bear Swamp can ship without an
 independent Windows newcomer trial. Fresh setup remains unverified.
 
+## M11 implementation
+
+Draft for review, 2026-12-20. The first hardware trial uses a 2 GiB
+Core 2 Duo MacBook with a USB root and software rendering. Use the same
+public product revision and component pins for the VM and hardware.
+
+1. Verify the official minimal ISO and OpenRC stage3. Resolve the standard
+   amd64 desktop profile against the official binary repository. Check CPU
+   compatibility, USE flags and source builds. Reuse verified distribution
+   inputs through a configurable mirror. Keep public Git fetch independent.
+   With a local mirror selected, report missing files before proceeding and
+   leave replenishment to the mirror operator.
+2. Check stock Lua 5.5 first. If necessary, ship a small pinned Portage
+   ebuild with a verified source digest, versioned executable, headers and
+   libraries. Bootstrap it before the bud without replacing the system Lua.
+   Test coexistence, upgrade, removal and loading ffi and bit with Lua 5.5
+   and tam-moon. Retire the recipe when the native package passes these checks.
+3. Build every pinned component under a two-core, 2 GiB limit with swap.
+   Bound make parallelism, measure resource use and isolate build caches
+   by rootstock. Declare verified Portage groups and keep gentoo-openrc
+   planned until acceptance.
+4. In tam-bud detect Gentoo with OpenRC, resolve dependencies with Portage
+   and query the target's installed packages and file ownership. Test live
+   and staged roots, missing metadata, collisions and direct Portage changes.
+   Stop before writing if ownership is uncertain. Reject unsupported source
+   and removal routes, including stump cuts, before making changes.
+5. Share the OpenRC session code in tam-stem and tam-twig. Separate apk
+   checks from init checks. Exercise PAM, elogind, D-Bus, PipeWire, portals,
+   logout and power actions. Keep network handover reversible. Run regression
+   checks for Arch, Alpine and Void.
+6. Exercise guided preview, cancel, install, interrupted update, recovery,
+   rollback and uninstall. Provide plain bootstrap instructions and
+   `tam grow help gentoo` covering media, firmware, memory, Lua and recovery.
+   Check help disconnected. Repeat from empty client caches with distribution
+   traffic confined to the local mirror and public Git still reachable.
+7. Prove removal in a booted VM. Reboot and check native login, services,
+   networking, package ownership and user files. On hardware boot the
+   installed USB independently and leave Tamlinux installed. Record build
+   time, verify the desktop and check Wi-Fi. Repeat affected checks after
+   corrections and reconcile both sets of pins before accepting M11.
+
 ## Acceptance gates
 
 Each milestone is gated by explicit **Measured** (command/test output), **Observed** (recorded physical trial with journal boot IDs), and **Fred** (explicit approval) checks:
@@ -160,7 +201,7 @@ Each milestone is gated by explicit **Measured** (command/test output), **Observ
 - **0.8.7 (M8):** Complete the Arch trials by each source path and the Try Tamlinux trials, using only the provided instructions. Review any unsupported hardware separately. All pinned component suites, installed verification, and physical workflows pass across the approved fleet's Arch hosts. Final acceptance moves to 0.8.11 (D309, D317).
 - **0.8.8 (M9):** A clean Alpine Linux target obtains the bud and inputs by Internet, local link or removable media, and `tam grow verify` and `tam-desktop-test` pass with `apk` ecosystem packages and OpenRC service ownership. Offline help explains the Alpine blockers found. Fred approves each destructive step and its rollback point (D309).
 - **0.8.9 (M10):** A clean Void Linux target proves one of the same source routes with `xbps` and runit, comparing musl and glibc where available and checking return to plain Void. Review the existing WSLg trial and its limits.
-- **0.8.10 (M11):** A clean Gentoo Linux target, installed from a USB drive written with the official minimal installation CD (signature and digest checked), with the OpenRC stage3, the official binary package host and `gentoo-kernel-bin`, obtains the bud and inputs over the Internet. `tam grow verify` and `tam-desktop-test` pass with Portage ecosystem packages and OpenRC service ownership. Build time is recorded, return to plain Gentoo is checked, and offline help explains the Gentoo blockers found, from the live USB to the bud. Fred approves each destructive step and its rollback point (D317).
+- **0.8.10 (M11):** A clean Gentoo Linux target, installed from a USB drive written with the official minimal installation CD (signature and digest checked), with the OpenRC stage3, the official binary package host and `gentoo-kernel-bin`, fetches public Git sources over the Internet and uses verified distribution files from the configured mirror. `tam grow verify` and `tam-desktop-test` pass with Portage ecosystem packages and OpenRC service ownership. Build time is recorded, return to plain Gentoo is checked in a booted VM at the same pins, and offline help explains the Gentoo blockers found, from the live USB to the bud. Fred approves each destructive step and its rollback point (D317).
 - **0.8.11 (M12):** Arch, Alpine, Void and Gentoo are each installed, one at a time on the same drive, on `slowhp` and `macpeggy` with the same delivery, and measured as described [above](#six-rootstocks-and-the-preferred-one-d317-2026-12-19). One comparison report records the results, and Fred chooses the preferred rootstock. Then complete an installation by each source path on the full accepted fleet, using only the provided instructions; all pinned component suites, installed verification, and physical workflows pass. Fred issues separate Test, Run, and Release words for the exact final `0.8.11` candidate (D317).
 
 ## Blockers to cover in 0.8.5

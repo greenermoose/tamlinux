@@ -1,0 +1,31 @@
+W114 GENTOO IMPLEMENTATION PLAN
+
+Date: 2026-12-20
+AI harness: Codex CLI 0.179.0
+AI model: gpt-6.3-astra
+Transcript: Retained privately by the author.
+
+GUIDANCE
+
+  Fred: "Claude is finishing up Tamlinux 0.8.9. Create a work plan for
+  Tamlinux 0.8.10. Think through every work slice and be ready to start
+  on that when Tamlinux 0.8.9 is done."
+  "Prove removal and reboot in a booted VM at the same pins, then leave
+  Tamlinux on the hardware as in the Void trial."
+  "Provide a small, pinned Portage ebuild for stock Lua 5.5 alongside
+  Gentoo’s Lua, retiring it when Gentoo supplies a compatible package."
+  "Commit the public draft"
+
+DONE
+
+  Codex drafted P34 M11 for Fred. It covers the USB installation,
+  reuse of verified distribution downloads, Portage, OpenRC and
+  matching VM and hardware trials. Checked the section link and diff.
+
+FAILED
+
+  Nothing. No Gentoo installation or build was attempted.
+
+HANDOFF
+
+  Finish M10 before starting Gentoo development.

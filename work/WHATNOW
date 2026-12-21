@@ -1,8 +1,10 @@
 WHATNOW
 
-Updated: 2026-12-20, with W113
+Updated: 2026-12-20, with W114
 
 STATE
+  W114 records the M11 implementation draft in P34. Gentoo trials
+  follow Void. Reuse verified distribution inputs across trials.
 
   W112 on dev. Declared the void-runit XBPS package groups for Bear
   Swamp in dependencies.json (including diffutils, versioned lua55,
@@ -48,10 +50,9 @@ STATE
 
 NEXT
 
-  1. Review the Void Grow transaction in tam-bud before offline help
-     and desktop rehearsal. Package mapping and comparative builds
-     are complete. Keep void-runit planned pending hardware proof.
-  2. Review the existing WSLg trial limits at M10 acceptance.
+  1. Complete the Void hardware trial using locally mirrored packages.
+     Keep void-runit planned pending hardware acceptance.
+  2. After M10, check the Gentoo profile and binary package coverage.
 
 WAITING FOR FRED
 
