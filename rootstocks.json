@@ -93,6 +93,16 @@
         "x86_64"
       ],
       "status": "supported"
+    },
+    "gentoo-openrc": {
+      "name": "Gentoo Linux (OpenRC)",
+      "os_release_id": "gentoo",
+      "init": "openrc",
+      "package_manager": "portage",
+      "architectures": [
+        "x86_64"
+      ],
+      "status": "planned"
     }
   },
   "cultivars": {

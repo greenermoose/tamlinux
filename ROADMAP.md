@@ -19,7 +19,7 @@ repository, developed in public on branch `dev`.
 | **PH05** | 0.9 | Newport Beauty: full Craftsbury Flats program set, session locking and voice | [0.9 Full program set, locking and voice](#09--full-program-set-locking-and-voice) | Planned |
 | **PH06** | 0.10 | Nash Pendula: GitLab migration, website and public beta announcement | [0.10 Migration, website and beta](#010--migration-website-and-beta) | Planned |
 | **PH07** | 1.0.0 | Craftsbury Flats: bug squash and public distribution | [1.0 Distribution](#10--distribution) | Planned |
-| **PH08** | 1.1–1.3 | Additional systemd distribution, Void/runit, and minimal-base proofs | [P03-base-operating-system.md](plans/P03-base-operating-system.md) | Planned |
+| **PH08** | 1.1–1.3 | Additional systemd distribution, native Void packaging pilot, and minimal-base proofs | [P03-base-operating-system.md](plans/P03-base-operating-system.md) | Planned |
 
 ## Phases and milestones
 
