@@ -33,3 +33,13 @@ IN THIS REPOSITORY
   cultivar-pinning-and-delivery.md   how a version is pinned, built with
                                      Grow, installed and rolled back
   development.md                     local development and testing notes
+  runtime-map.md                     which processes start and talk to
+                                     each other in a running desktop
+  repo-map.md                        the 21 pinned repos by layer and
+                                     what each builds on
+  delivery-map.md                    pins to Grow to installed host,
+                                     and rollback
+
+  The maps use Mermaid flowcharts, which GitHub and GitLab draw, each
+  followed by a table of the same facts for text readers. Every arrow
+  carries a label; dashed means planned or optional.
