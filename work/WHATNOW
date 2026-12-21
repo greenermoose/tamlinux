@@ -6,7 +6,8 @@ STATE
   0.8.9 (M10, Void with runit) is in Test (delivery 3689682, product
   6331cba, pins from rehearsal/0.8.9-void 138cfaf; W116). Installed
   verification passed (tam grow verify, tam start --check 20/20,
-  tam grow help void); live desktop battery pending.
+  tam grow help void); desktop battery passed 7/7 on packaged
+  tam-pane 0.8.47.
 
   Fred accepted M10 and approved M11 in P34 for development on
   2026-12-21. W115 records the handoff. Reuse verified distribution
@@ -67,7 +68,6 @@ NEXT
 
 WAITING FOR FRED
 
-  Normal-use feedback and the Run word for 0.8.9 (after the live
-  desktop battery).
+  Normal-use feedback and the Run word for 0.8.9.
   The USB-Ethernet trial needs the adapter. Mac carries are in P03.
   Future stage decisions and privileged steps need separate approval.
