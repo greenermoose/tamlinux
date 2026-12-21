@@ -22,3 +22,6 @@ NEXT
   Rehearsal found null DMI board vendor. Pin tam-bud 0.94.2 (fcb527d).
 
   Pair tam-keys and tam-math with the shared Compose matcher in Ta.
+
+  The desktop battery passed 7/7 and plain Void rebooted after removal.
+  Pin corrected offline help (e56aa48) for the final verification.
