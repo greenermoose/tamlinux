@@ -1,0 +1,51 @@
+W117 DECLARE GENTOO PORTAGE DEPENDENCIES FOR BEAR SWAMP
+
+Date: 2026-12-21
+AI harness: agy 1.6.1
+AI model: Gemini Helium (High)
+
+GUIDANCE
+
+  Fred: "/plan Do the next work slice toward Tamlinux 0.8.10."
+  Fred: "/plan 1 keep plain category/package atoms
+  2 keep gentoo-openrc strictly to package_manager + groups
+
+  Update plan."
+  Fred: "[Approved] implementation_plan.md"
+
+DONE
+
+  - Added the gentoo-openrc Portage package groups (build_tools,
+    build_libraries, runtime, desktop_defaults) for Bear Swamp in
+    dependencies.json (57 unique plain category/package atoms):
+    - build_tools (13), including temporary overlay
+      dev-lang/tamlinux-lua;
+    - build_libraries (18), including sys-auth/elogind and
+      media-video/pipewire;
+    - runtime (21), including sys-apps/openrc, net-misc/networkmanager,
+      x11-libs/libxkbcommon, and temporary overlay
+      app-misc/brightnessctl;
+    - desktop_defaults (5), including media-fonts/noto,
+      media-fonts/jetbrains-mono, media-fonts/symbols-nerd-font, and
+      temporary overlay www-client/tamlinux-chromium-bin.
+  - Kept gentoo-openrc strictly to package_manager + groups to match
+    alpine-openrc and void-runit.
+  - Kept gentoo-openrc at status "planned" in rootstocks.json (already
+    added in 03d6361) and out of Bear Swamp's rootstocks list until
+    acceptance.
+  - Omitted base/boot/firmware packages and Gentoo's Lua 5.4 packages
+    (tamlinux-lua 5.5.1 does not depend on Lua 5.4).
+  - Non-base Portage USE overrides carried for upcoming Grow work:
+    - media-video/pipewire: sound-server pipewire-alsa
+    - media-libs/mesa: llvm wayland opengl
+    - net-misc/networkmanager: wifi
+    - x11-libs/libxkbcommon: tools
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  - Keep gentoo-openrc planned in rootstocks.json until acceptance.
+  - Next: detect Gentoo/OpenRC and inspect Portage ownership in tam-bud.

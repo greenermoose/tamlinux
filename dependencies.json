@@ -170,6 +170,76 @@
             ]
           }
         },
+        "gentoo-openrc": {
+          "package_manager": "portage",
+          "groups": {
+            "build_tools": [
+              "sys-devel/gcc",
+              "sys-devel/binutils",
+              "sys-kernel/linux-headers",
+              "sys-apps/file",
+              "dev-vcs/git",
+              "dev-lang/tamlinux-lua",
+              "dev-build/make",
+              "virtual/pkgconfig",
+              "sys-libs/ncurses",
+              "sys-apps/coreutils",
+              "sys-apps/diffutils",
+              "app-arch/tar",
+              "app-shells/bash"
+            ],
+            "build_libraries": [
+              "sys-apps/dbus",
+              "sys-auth/elogind",
+              "virtual/libudev",
+              "x11-libs/libdrm",
+              "dev-libs/wayland",
+              "dev-libs/libffi",
+              "media-video/pipewire",
+              "media-libs/libpng",
+              "sys-libs/zlib",
+              "media-libs/mesa",
+              "media-libs/libglvnd",
+              "dev-libs/libinput",
+              "dev-libs/glib",
+              "x11-libs/gdk-pixbuf",
+              "x11-libs/cairo",
+              "x11-libs/pango",
+              "app-crypt/argon2",
+              "sys-libs/pam"
+            ],
+            "runtime": [
+              "sys-apps/openrc",
+              "sys-auth/polkit",
+              "sys-apps/util-linux",
+              "net-misc/networkmanager",
+              "net-wireless/wpa_supplicant",
+              "virtual/udev",
+              "sys-apps/iproute2",
+              "net-misc/curl",
+              "sys-apps/pciutils",
+              "x11-libs/libxkbcommon",
+              "net-firewall/nftables",
+              "app-misc/jq",
+              "sys-apps/man-db",
+              "sys-apps/findutils",
+              "sys-apps/grep",
+              "app-misc/brightnessctl",
+              "media-video/wireplumber",
+              "sys-apps/xdg-desktop-portal",
+              "sys-apps/xdg-desktop-portal-gtk",
+              "gui-apps/grim",
+              "gui-apps/slurp"
+            ],
+            "desktop_defaults": [
+              "x11-themes/adwaita-icon-theme",
+              "media-fonts/noto",
+              "media-fonts/jetbrains-mono",
+              "media-fonts/symbols-nerd-font",
+              "www-client/tamlinux-chromium-bin"
+            ]
+          }
+        },
         "void-runit": {
           "package_manager": "xbps",
           "groups": {

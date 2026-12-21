@@ -1,6 +1,6 @@
 WHATNOW
 
-Updated: 2026-12-21, with W116 and 0.8.9 Test install
+Updated: 2026-12-21, with W117 (gentoo-openrc Portage dependencies)
 
 STATE
   0.8.9 (M10, Void with runit) is in Test (delivery 3689682, product
@@ -19,6 +19,13 @@ STATE
   adds tam-atom eaf35c2 and tam-bud a6b6379. Open defects are the
   doubled boot welcome and missing regulatory.db. The final
   rehearsal lock advances 12 component pins relative to dev.
+
+  W117 on dev. Declared the gentoo-openrc Portage package groups
+  (build_tools, build_libraries, runtime, desktop_defaults; 57 plain
+  category/package atoms including temporary overlay packages
+  dev-lang/tamlinux-lua, app-misc/brightnessctl, and
+  www-client/tamlinux-chromium-bin) for Bear Swamp in dependencies.json.
+  Kept gentoo-openrc planned in rootstocks.json until acceptance.
 
   W112 on dev. Declared the void-runit XBPS package groups for Bear
   Swamp in dependencies.json (including diffutils, versioned lua55,
@@ -61,10 +68,10 @@ STATE
 
 NEXT
 
-  1. Verify Gentoo's official minimal ISO and OpenRC stage3, the
-     amd64 desktop profile, binary repository and Core 2 Duo support.
-  2. Resolve Portage dependencies and carry the accepted Void
-     component fixes into subsequent development pin selection.
+  1. Implement Gentoo/OpenRC detection and Portage ownership checks in
+     tam-bud Grow preflight and transaction guards.
+  2. Separate apk from OpenRC session checks and wire Gentoo mirror,
+     build, verification, and offline help in tam-bud.
 
 WAITING FOR FRED
 
