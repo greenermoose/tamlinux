@@ -1,8 +1,10 @@
 WHATNOW
 
-Updated: 2026-12-20, with W113
+Updated: 2026-12-20, with W114
 
 STATE
+  This rehearsal ref selects the Void development pins (W114).
+  Guest installation and removal evidence is pending.
 
   W112 on dev. Declared the void-runit XBPS package groups for Bear
   Swamp in dependencies.json (including diffutils, versioned lua55,

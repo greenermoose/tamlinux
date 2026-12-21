@@ -1,0 +1,20 @@
+W114 VOID DEVELOPMENT REHEARSAL
+
+Date: 2026-12-20
+AI harness: Codex CLI 0.179.0
+AI model: GPT-6
+
+GUIDANCE
+
+  Fred: "Implement the plan."
+  Fred approved a separate public development rehearsal ref for 0.8.9.
+
+DONE
+
+  Select the reviewed Void component revisions for an Internet-source
+  development rehearsal. The ref is separate from the candidate stages.
+  The 0.8.8 delivery record retains its original pins and identity.
+
+NEXT
+
+  Run the guided installation and removal on a disposable Void guest.
