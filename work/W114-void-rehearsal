@@ -20,3 +20,5 @@ NEXT
   Run the guided installation and removal on a disposable Void guest.
 
   Rehearsal found null DMI board vendor. Pin tam-bud 0.94.2 (fcb527d).
+
+  Pair tam-keys and tam-math with the shared Compose matcher in Ta.
