@@ -58,7 +58,8 @@ Windows and macOS apps, built from source in tam-zest, that will make
 Tamlinux easy to try.
 The roadmap then sequences session locking and voice, additional rootstocks,
 GitLab migration, and distribution; see <ROADMAP.md> for the current order.
-Void is a later rootstock pilot, not the current base.
+Bear Swamp proves Arch, Alpine, Void and Gentoo rootstocks and chooses
+the preferred Linux rootstock at 0.8.11 (D317).
 
 Simplifying and minimizing resource use not merely accommodates older
 computers: it is a virtue. Removing bloat, resident daemons, and polling loops
@@ -108,15 +109,16 @@ PROJECT GOALS
   testing. Circa-2006 machines are useful validation examples. Select a
   graphical or terminal profile by capability rather than excluding a machine
   by age alone.
-- Arch Linux first. Northern Torch and Bear Swamp target Arch. Later roadmap
-  milestones assess other rootstocks, including a Void/runit pilot; Btrfs is
-  the preferred pilot filesystem.
+- Arch Linux first. Northern Torch targets Arch. Bear Swamp adds Alpine
+  (OpenRC), Void (runit) and Gentoo (OpenRC), measures all four on the
+  weakest machines, and chooses the preferred Linux rootstock at 0.8.11;
+  Btrfs is the preferred pilot filesystem.
 - tam-pane plus seatd. Provide a keyboard-driven tiling Wayland desktop
   inspired by the UI Omarchy provides, in Tamlinux's own compositor. Test its
   rendering paths on representative older graphics hardware.
-- Rootstock-specific service management. Northern Torch and Bear Swamp use
-  Arch's systemd session; the later Void pilot evaluates runit and native
-  services without systemd.
+- Rootstock-specific service management. On Arch the session runs under
+  the systemd user manager; on OpenRC and runit the session owner
+  supervises the session services itself on a private D-Bus.
 - One workstation package, two deliveries. On existing distributions, a
   locked Make-based source installation with native dependencies. On Void,
   pilot native xbps-src packages built from the same sources.

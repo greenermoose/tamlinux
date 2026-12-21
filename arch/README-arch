@@ -29,10 +29,11 @@ KEEPING IT TRUE
 
 IN THIS REPOSITORY
 
-  botanical-system-architecture.md   rootstock, scion, and cultivar model
   cultivar-pinning-and-delivery.md   how a version is pinned, built with
                                      Grow, installed and rolled back
   development.md                     local development and testing notes
+  keyboard-input.md                  which component handles a keystroke
+                                     and owns Compose
   runtime-map.md                     which processes start and talk to
                                      each other in a running desktop
   repo-map.md                        the 21 pinned repos by layer and

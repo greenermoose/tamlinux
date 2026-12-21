@@ -25,19 +25,21 @@ make clean
 
 Native commands: `tam-boot`, `tam-file-select`, `tam-journal`,
 `tam-launch-journal`, `tam-meter`, `tam-monitor`, `tam-open`,
-`tam-sleep-watch`, `tam-vt-screenshot`.
+`tam-vt-screenshot`.
 
 ## Build tam-twig
 
 ```sh
 cd tam-twig
-make                       # build tam-dock
+make                       # build tam-dock and the clipboard tools
 make test
 make install PREFIX=$HOME/.local
 ```
 
 Requires `libtam` and `tam-atom` (set `LIBTAM_PREFIX`/`ATOM_PREFIX` or
 use sibling checkouts).
+`make install` also builds and installs the session helpers: the
+capture portal, the native input method and `tam-sleep-watch`.
 
 ## Try one component
 

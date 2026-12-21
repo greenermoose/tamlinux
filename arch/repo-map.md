@@ -114,6 +114,8 @@ full per-rootstock list is `dependencies.json`.
 
 - **tam-idol**: the repository standard every README cites ("Follows
   the tam-idol 1.8.1 standard"). No program in it.
-- **tam-zest**: Windows and macOS try-it apps (P36); not in a cultivar.
+- **tam-zest**: builds and runs Tamlinux from source on Windows (WSL)
+  and macOS (a small Linux virtual machine) so people can try it
+  (D312, D317); not pinned in `components.lock`.
 - **tam-dock** is a program, not a repository. It is built from
   tam-twig, which took the graphical session from tam-stem in D303.
