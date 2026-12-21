@@ -1,7 +1,7 @@
 # P34 — Guided installation across computers
 
 - **Phase:** PH04
-- **Status:** Active. 0.8.7 is in Run and 0.8.8 is in Test. Fred approved the M10 plan on 2026-12-20.
+- **Status:** Active. 0.8.7 is in Run and 0.8.8 is in Test. Fred accepted M10 and approved M11 for development on 2026-12-21.
 - **Versions:** 0.8.0 to 0.8.11 (final accepted candidate: 0.8.11; D317).
 
 ## Goal approved 2026-12-14
@@ -103,8 +103,8 @@ installation on working hardware.
 | **0.8.6** | M7 — Try Tamlinux apps | Inside WSL on Windows, build the [tam-zest](https://github.com/greenermoose/tam-zest) app and see the desktop, as easily as possible ([P36](P36-try-tamlinux-apps.md)). The Mac app follows. | Windows feasibility accepted (2026-12-17); Mac slice 7 done (M1); delivery `e976326` (Lua 5.5 and tam-moon) in Test on `bosgame` since 2026-12-18 |
 | **0.8.7** | M8 — Arch and Try Tamlinux integration | Complete the Arch and Try Tamlinux trials; final acceptance moved to 0.8.11 (D309, D317). | In Run since 2026-12-19. Source trials remain open. |
 | **0.8.8** | M9 — Alpine rootstock | Prove a clean Alpine Linux install with OpenRC, `apk` ecosystem packages and offline help. | In Test. Accepted 2026-12-19 on a clean HP 15 laptop, from the Internet source ([W106](../work/W106-alpine-accepted)) |
-| **0.8.9** | M10 — Void rootstock | Prove a clean Void Linux install with runit and `xbps`, and review the existing WSLg trial. | [Approved implementation](#m10-implementation) |
-| **0.8.10** | M11 — Gentoo rootstock | Prove a clean Gentoo Linux install with OpenRC and binary packages, from a USB drive written with the minimal installation CD. | [M11 draft for review](#m11-implementation) |
+| **0.8.9** | M10 — Void rootstock | Prove a clean Void Linux install with runit and `xbps`, and review the existing WSLg trial. | Accepted 2026-12-21 ([rehearsal](https://github.com/greenermoose/tamlinux/commit/138cfafb11b45b8ae8dcb52e39d37dc1fce0e3bb)) |
+| **0.8.10** | M11 — Gentoo rootstock | Prove a clean Gentoo Linux install with OpenRC and binary packages, from a USB drive written with the minimal installation CD. | [Approved implementation](#m11-implementation) |
 | **0.8.11** | M12 — Preferred rootstock and acceptance | Measure the four Linux rootstocks on `slowhp` and `macpeggy`, let Fred choose the preferred one, then accept and Release the final candidate with separate stage decisions. | Planned (D317) |
 
 ## M10 implementation
@@ -147,7 +147,7 @@ independent Windows newcomer trial. Fresh setup remains unverified.
 
 ## M11 implementation
 
-Draft for review, 2026-12-20. The first hardware trial uses a 2 GiB
+Approved for development on 2026-12-21. The first hardware trial uses a 2 GiB
 Core 2 Duo MacBook with a USB root and software rendering. Use the same
 public product revision and component pins for the VM and hardware.
 

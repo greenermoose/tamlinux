@@ -1,0 +1,29 @@
+W115 GENTOO DEVELOPMENT HANDOFF
+
+Date: 2026-12-21
+AI harness: Codex CLI 0.179.0
+AI model: gpt-6.2-sol
+Continues: W114
+
+GUIDANCE
+
+  Fred: "Do the next work slice of Tamlinux 0.8.10."
+  "Approve M11 for development"
+
+DONE
+
+  Recorded M10 acceptance and M11 approval in P34.
+  Checked the final Void rehearsal 138cfaf and all 21 component
+  revisions against local origin/dev refs. Compared the lock with
+  69ba097 and dev; the two final fixes are tam-atom eaf35c2 and
+  tam-bud a6b6379. The retained Void mirror passed all 1055 hashes.
+
+FAILED
+
+  Nothing in the handoff. The Void trial has two open defects:
+  the doubled boot welcome and missing regulatory.db.
+
+HANDOFF
+
+  Verify the official Gentoo installation media, OpenRC stage3 and
+  binary profile for the first hardware trial.

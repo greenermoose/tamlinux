@@ -1,18 +1,23 @@
 WHATNOW
 
-Updated: 2026-12-20, with W114
+Updated: 2026-12-21, with W115
 
 STATE
-  W114 records the M11 implementation draft in P34. Gentoo trials
-  follow Void. Reuse verified distribution inputs across trials.
+  Fred accepted M10 and approved M11 in P34 for development on
+  2026-12-21. W115 records the handoff. Reuse verified distribution
+  inputs across trials.
+
+  The Void hardware trial passed on rehearsal/0.8.9-void, product
+  138cfaf, with desktop verification 7/7, glyphs and Wi-Fi. The
+  booted VM passed removal and reboot at 69ba097. The final lock
+  adds tam-atom eaf35c2 and tam-bud a6b6379. Open defects are the
+  doubled boot welcome and missing regulatory.db. The final
+  rehearsal lock advances 12 component pins relative to dev.
 
   W112 on dev. Declared the void-runit XBPS package groups for Bear
   Swamp in dependencies.json (including diffutils, versioned lua55,
   DejaVu/Noto and Void Nerd Font symbols, and desktop portals) while
   keeping void-runit planned in rootstocks.json.
-
-  W110 on dev. Fred approved the M10 implementation plan in P34.
-  The Void trial remains open.
 
   Separate work on Compose, keyboard layout and clean Arch desktops
   is tracked in P35 and P37 through P39.
@@ -50,9 +55,10 @@ STATE
 
 NEXT
 
-  1. Complete the Void hardware trial using locally mirrored packages.
-     Keep void-runit planned pending hardware acceptance.
-  2. After M10, check the Gentoo profile and binary package coverage.
+  1. Verify Gentoo's official minimal ISO and OpenRC stage3, the
+     amd64 desktop profile, binary repository and Core 2 Duo support.
+  2. Resolve Portage dependencies and carry the accepted Void
+     component fixes into subsequent development pin selection.
 
 WAITING FOR FRED
 
