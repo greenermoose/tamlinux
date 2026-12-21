@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.8.9]
+
+- Development rehearsal of guided Void Linux installation, runit desktop sessions, native XBPS dependencies, verification and removal.
+- Add offline Void installation help and the reviewed component revisions for the rehearsal.
+
 ## [0.8.8]
 
 - Update `tam-bud` (`0.91.10 / 0.166.4`, `ff7642c`): install, verify, roll back and uninstall on Alpine Linux with OpenRC, with a guided `make install` from the Internet source and the Tamlinux welcome at the login prompt. On every rootstock, `tam grow rollback` undoes an interrupted installation, `tam grow resume` finishes one, an undone first installation can be repeated, copies left by killed installations are removed, and an update finds a newer cultivar when source clones already exist. `tam grow help` reads the installation help without a network. `hi`, `hello` and `start` work in every login shell. A greeting after console and SSH logins remembers the last one, and replaces an unedited Alpine `/etc/motd`.
