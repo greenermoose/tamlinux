@@ -1,8 +1,10 @@
 WHATNOW
 
-Updated: 2026-12-22, with W122
+Updated: 2026-12-22, with W123
 
 STATE
+
+  W123 on dev. Removed the Chromium package from the Gentoo dependencies.
 
   W122 on dev, not VM tested. Gentoo dependencies no longer list xdg-desktop-portal-gtk.
   Fred chose a musl Gentoo rootstock the same day.

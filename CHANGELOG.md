@@ -8,6 +8,8 @@ as defined in [`VERSIONING.md`](VERSIONING.md).
 
 ## [0.8.10] (development)
 
+- Gentoo (musl) base: no browser is declared for now.
+
 - Development rehearsal for Bear Swamp on Gentoo Linux with OpenRC (not a recorded delivery or release).
 - Drop `xdg-desktop-portal-gtk` from the Gentoo dependency groups; Tamlinux's own portal serves file selection.
 - Declare Gentoo Portage dependency groups in `dependencies.json`, keep `gentoo-openrc` at `planned` in `rootstocks.json`, and drop `mirror` from `tamlinux-chromium-bin` `RESTRICT` so Portage fetches from local `GENTOO_MIRRORS`.

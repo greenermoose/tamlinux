@@ -234,8 +234,7 @@
               "x11-themes/adwaita-icon-theme",
               "media-fonts/noto",
               "media-fonts/jetbrains-mono",
-              "media-fonts/symbols-nerd-font",
-              "www-client/tamlinux-chromium-bin"
+              "media-fonts/symbols-nerd-font"
             ]
           }
         },
