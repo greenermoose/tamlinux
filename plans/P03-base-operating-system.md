@@ -14,24 +14,21 @@ not a universal age cutoff.
 
 **Decided:** 2026-10-03. **State:** pilot target; installation and hardware validation pending.
 
-## Target and fallback
+## Target
 
 The Arch workstation remains the working development system. Bear Swamp
 proves Alpine with OpenRC at 0.8.8, Void with runit at 0.8.9 and Gentoo with
 OpenRC at 0.8.10, and at 0.8.11 Fred chooses a preferred Linux rootstock from
 measurements on `slowhp` and `macpeggy` (D317). That choice may lead Fred to
-revise the milestones below. This phase
-then tests a second systemd rootstock before the native **Void Linux** pilot, which
+revise the milestones below. Tamlinux stays at four Linux rootstocks: Alpine,
+Arch, Gentoo and Void (D330). This phase pilots native **Void Linux**, which
 uses **runit** for init and service supervision and **Btrfs** as the preferred
-filesystem. If Void presents a showstopper, **antiX Linux Core with runit**
-remains the later fallback. Build on the
+filesystem. Build on the
 [guided installation](P34-bear-swamp.md) from 0.8.
 
 ## Milestones
 
-1. **1.1 · Postus.** Install and run the source-delivered workstation
-   on a second systemd distribution. Verify native dependency ownership,
-   the console and graphical profiles, and upgrade and rollback.
+1. **1.1 · Postus.** Goals to be determined at a later date.
 2. **1.2 · Deborah Waxman.** Pilot Void with runit, seatd, Btrfs, and
    native `xbps-src` packages. Compare glibc and musl, prove update and
    recovery, and return to plain Void with user documents intact.
@@ -47,7 +44,7 @@ A showstopper means an essential hardware, application, installation, update,
 or recovery requirement cannot be met at acceptable maintenance cost. Investigate
 configuration and supported kernel/firmware choices before attributing a failure
 to the distribution. A musl-only incompatibility calls for testing Void glibc
-before switching the base to antiX.
+before treating it as a showstopper.
 
 Void's independent minimal base and native runit design may fit the project
 better than a Debian-derived base adapted to exclude systemd. XBPS and
@@ -57,10 +54,6 @@ and compatibility. These are reasons to run the pilot; they do not establish
 better security, smaller complete workloads, or higher hardware reliability.
 [Void overview](https://voidlinux.org/),
 [Void libc options](https://docs.voidlinux.org/installation/musl.html).
-
-antiX Core remains the fallback for its minimal, Debian-derived foundation,
-runit default, and older-hardware focus.
-[antiX release](https://antixlinux.com/antix-26-1-released/).
 
 ## Package and service ownership
 

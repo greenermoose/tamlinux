@@ -130,7 +130,7 @@ preferred rootstock is chosen at 0.8.11 (D309, D317).
 
 | Version | Milestone | Status |
 | --- | --- | --- |
-| **1.1** | Postus verifies installation and operation on a second systemd distribution. | Planned |
+| **1.1** | Postus: goals to be determined at a later date. | Planned |
 | **1.2** | Deborah Waxman pilots Void with runit, seatd, Btrfs, native `xbps-src` packages, and tested recovery. Compare glibc and musl. | Planned |
 | **1.3** | Stubby proves repeatable live-media installation, one-command activation, and a terminal-only profile for constrained hardware. | Planned |
 
