@@ -227,7 +227,6 @@
               "app-misc/brightnessctl",
               "media-video/wireplumber",
               "sys-apps/xdg-desktop-portal",
-              "sys-apps/xdg-desktop-portal-gtk",
               "gui-apps/grim",
               "gui-apps/slurp"
             ],
