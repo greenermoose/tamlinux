@@ -134,11 +134,11 @@ preferred rootstock is chosen at 0.8.11 (D309, D317).
 | **1.2** | Deborah Waxman pilots Void with runit, seatd, Btrfs, native `xbps-src` packages, and tested recovery. Compare glibc and musl. | Planned |
 | **1.3** | Stubby proves repeatable live-media installation, one-command activation, and a terminal-only profile for constrained hardware. | Planned |
 
-## Proposed keyboard work · [P40](plans/P40-keyboard-actions.md)
+## Keyboard work · [P40](plans/P40-keyboard-actions.md)
 
-Define a keyboard action once. First reconcile the [Compose defaults](plans/P37-keyboard-composition.md)
-and preserve startup macros. Then compare the shared catalog before
-switching dispatch, text delivery or the [layout adapters](plans/P39-session-keyboard-layout.md). No version assigned to this proposal.
+Side work with component versions in seven milestones. P40 holds the order
+and each component plan holds its slices. No Tamlinux release waits for it.
+Say "Do the next work slice for <repo>" to continue.
 
 ## How a milestone is done
 

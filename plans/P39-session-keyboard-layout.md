@@ -1,6 +1,7 @@
 # P39 — Follow the session's keyboard layout in Ta
 
-**Status** — Not started, 2026-12-20. Supporting plan for Bear Swamp. No
+**Status** — Planned as KB16 (libtam 0.34.0), KB18 (tam-atom 0.6.5) and
+KB19 (tam-last 0.3.23) in [P40](P40-keyboard-actions.md#slice-order). No
 product version assigned.
 
 ## Goal
@@ -16,7 +17,7 @@ German letters, and Compose, apostrophe, e gives one é.
 - The compositor sends its keymap to every client as XKB text in
   `wl_keyboard.keymap`. Ta does not use it.
 - Ta needs the session's actual Compose trigger. The current default
-  is `compose:caps`. [P40](P40-keyboard-actions.md) tracks the switch to
+  is `compose:caps`. KB01 in [P40](P40-keyboard-actions.md) switches it to
   `compose:menu` so the composer can synthesize Compose from a Caps mark.
   Share the bounded keymap reader below with the native input method.
 - tam-last takes its layout from `--layout` or its configuration file,
@@ -47,7 +48,7 @@ Assign component versions when each change is ready.
 
 - For every built-in layout, each key and level gives the same symbol in
   Ta and tam-last as in libtam-keymap.
-- With the engine off, Caps Lock, apostrophe, e types one é in a Ta entry
+- With the engine off, Menu, apostrophe, e types one é in a Ta entry
   and in tam-last. This check moved here from [P37](P37-keyboard-composition.md).
 - Switching between two layouts changes the next key typed. No pending
   accent survives the switch.

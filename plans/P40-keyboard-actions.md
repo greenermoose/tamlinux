@@ -1,7 +1,7 @@
 # P40 — Define a keyboard action once and find it several ways
 
-**Status** — Planned, 2026-12-21. No release assigned. The first
-step fixes the current session independently of the proposed format and UI.
+**Status** — Planned, with component versions, 2026-12-21. Side work: no
+Tamlinux release waits for it. Next: KB01, KB02 and KB03, in any order.
 
 ## Goal
 
@@ -19,11 +19,10 @@ invoke a macro, a desktop action or an application command.
 
 Today the composer lists Lua bindings, including generated macro bindings.
 The explorer also reads `macros.json`. The [Compose table](P37-keyboard-composition.md)
-is already shared. Keep that table and the applications' command definitions
-at their owners. Give them a common representation in libtam so a single
-validator can produce matching dispatch tables and a searchable catalog.
+is already shared. Actions move to one line-based file that every program
+reads through libtam. There are no generated copies (D329).
 
-Example after migration, shown as data rather than a proposed file syntax.
+Example after migration. tam-idol P05 owns the file syntax.
 
 | Field | Example |
 | --- | --- |
@@ -40,13 +39,15 @@ Do not turn application records into global grabs.
 
 | Owner | What it receives and does |
 | --- | --- |
-| tam-idol P05 and libtam P03 | Specify the vocabulary and shared fixtures. Normalize keys, check conflicts and compile deterministic views without a display. |
-| tam-pane P09 | Match desktop chords and explicit sequences, show next keys and route one request by ID. Keep ordinary forwarding, grabs, lock, emergency and VT handling independent of the input method. |
-| tam-twig P13 | Manage saves, migration and session reload. The native input method owns Compose, abbreviations, template fields, preedit and commit for an active editor. |
-| tam-keys P02/P03 | Show the same actions, scope, conflicts and reachability as the composer. Edit through the same writer as the CLI. |
+| tam-idol P05 | Specify the terms, file format, gestures and shared fixtures. |
+| libtam P10 | Parse, check, write and look up actions without a display. Read our own keymaps. |
+| tam-pane P09 | Match desktop chords and sequences, show next keys, run one action by ID and insert the text of a chosen macro. Keep grabs, lock, emergency and VT keys independent of actions and of the input method. |
+| tam-twig P13 | Provide `tam-macro`, import and the session. `tam-input` owns Compose, abbreviations, template fields and preedit. |
+| tam-keys P03 | Show the same actions, contexts, conflicts and reasons. Save through the libtam writer. |
 | tam-atom P09 and tam-last P08 | Consume a commit once. Keep local Compose with the engine off and follow [P39](P39-session-keyboard-layout.md) for layout changes. |
-| tam-clam P07 and tam-clif P06 | Resolve actions locally at the prompt or in an application context. Preserve console keys and application guards. |
-| Tam Guide, tam-alot P15 | Teach the gestures from tested defaults. Point to the local explorer for personal entries. |
+| tam-clam P07 and tam-clif P06 | Resolve actions locally at the prompt or in an application context. Preserve console keys and guards. |
+| tam-stem P02 and tam-bud P04 | Retire unused helpers and check the build order. |
+| tam-alot P15 | Teach the gestures from tested defaults. Point to tam-keys for personal entries. |
 
 ## Dispatch and failure rules
 
@@ -54,63 +55,119 @@ Do not turn application records into global grabs.
   active desktop bindings, overlapping scopes, duplicates and ambiguous
   prefixes before activation. Name both sources and a possible fix.
   Expose existing overrides during migration. Never silently drop one.
-- Send a text request with the active table generation and original focus
-  identity to the selected native engine. Verify the same editor activation
-  and input serial before commit. Reject stale requests, including a field
-  change in the same window. Deliver a string once, without the clipboard.
-  Discard pending state on focus, lock, layout, engine or generation change.
+- tam-pane inserts the text of a chosen macro into the focused editor
+  (D329). It checks the window, editor, sensitivity and pending Compose
+  state in the same step, so no focus token has to travel between programs.
+  It never reads typed text. Deliver a string once, without the clipboard.
+- Multiline text in a terminal is a paste, bracketed when the program asks.
 - No abbreviation watcher outside an eligible editor. Locked or sensitive
   contexts allow no expansion or fallback. With no text protocol, keep
   explicit legacy paste only for eligible focused targets, visibly marked
   as replacing the clipboard. A missing target, refusal, timeout or uncertain
   delivery cancels. Never retry a commit as a paste.
-- Stage complete views under one generation. Validate and prepare active
-  consumers before switching. Reject mixed generations during the switch.
-  If a consumer fails, restore the last working set on disk and in memory.
-  On restart load only a complete generation. With IBus, Fcitx5 or input
-  disabled, desktop actions still work and unsupported text actions say why.
+- Each program keeps its last good file and reports a content hash, so a
+  program running an older file is visible. A bad edit changes nothing. With
+  IBus, Fcitx5 or input disabled, desktop actions and direct text still work,
+  and unsupported actions say why.
 - Keep text literal. Templates allow only listed variables. Commands have a
   distinct label and a named handler or explicit argument vector. Imported
   commands stay disabled pending review. Never evaluate a user file as code
   or expose text bodies in desktop events, logs or published help.
 
-## Work order and acceptance
+## Slice order
 
-Each step needs its own evidence. Keep the preceding path available until
-the replacement passes. Assign versions at implementation.
+This is the only cross-repository list. It has no status column on purpose:
+each slice's status is in its own plan, under the same KB number. KT rows
+are Fred's trials, and their status is kept here.
 
-1. **Repair the baseline.** Follow tam-twig P13 step 0 and tam-pane P09.
-   Pair `compose:menu` with matching builds. Remove the Hyprland macro
-   backend. Prove startup without a socket, live rollback, identical
-   generated bindings and the P37 physical checks. Leave Escape and the
-   clipboard behavior unchanged.
-2. **Compare without dispatching.** Agree on the data contract. Import
-   existing macros into a preview, compare normalized keys and effective
-   actions, including release bindings and `code:N`. Reject bad inputs with
-   no live changes. Compare the explorer, CLI and compositor on one fixture.
-3. **Switch the writer and catalog together.** Preserve the CLI and
-   stale-edit checks. Keep a read-only original and a tested reverse export
-   for representable edits. Report any loss before rollback. Test failure
-   at each reload boundary and rebuild identical views from source.
-4. **Add discovery.** Offer a visible Sequences choice in the composer.
-   Try unmodified Enter only at the untouched opener, currently inert.
-   Keep `Caps, m` for regular Caps Lock, the mark shortcuts, menu filtering
-   and `Ctrl+Esc`. No timeout. Show continuations, Backspace and a clear
-   exit. Test every letter and both openers before choosing a default.
-5. **Deliver strings.** Prove a multi-code-point emoji and a longer Compose
-   sequence in Chromium, GTK, a Ta entry, a layer surface and tam-last with
-   an editor running. Check clipboard preservation, engine switching and
-   cancellation at every boundary. Retain the mark adapter until native,
-   external and engine-off paths agree or have documented limits.
-6. **Expand text.** Prove the signature example by every route. A typed
-   abbreviation needs fresh surrounding text and safe deletion. Test
-   word boundaries, Unicode, stale state and password fields. Complete a
-   template with defaults, mirrored fields, choices and final cursor by
-   keyboard. Verify prompt insertion on a VT and over SSH without Meta.
-7. **Extend only after parity.** Consider visible one-shot layers, user
-   Compose import/export, optional QuickPhrase or Espanso imports and shared
-   packs separately. Require round trips and disable unsupported actions.
-   Keep foreign formats out of the runtime.
+### Milestone 1 — Repair today's keys
+
+| Slice | Repository and plan | Version | Work | Needs |
+| --- | --- | --- | --- | --- |
+| KB01 | tam-twig `plans/P13-keyboard-input.md` | 0.4.33 | Use Menu as Compose everywhere | none |
+| KB02 | tam-twig `plans/P13-keyboard-input.md` | 0.4.34 | Remove Hyprland from tam-macro | none |
+| KB03 | tam-pane `plans/P09-composer.md` | 0.8.48 | Run the same macro by held, built and menu chord | none |
+
+- **KT1**, Fred, todo, after KB01, KB02, KB03. Type é from Caps in
+  Chromium, a Ta entry and tam-last. Run one macro held, built and from the
+  menu.
+
+### Milestone 2 — Macros without the clipboard
+
+| Slice | Repository and plan | Version | Work | Needs |
+| --- | --- | --- | --- | --- |
+| KB04 | tam-pane `plans/P09-composer.md` | 0.9.0 | Insert text into the focused editor | KB03 |
+| KB05 | tam-last `plans/P08-keyboard-input.md` | 0.3.22 | Treat inserted multiline text as a paste | none |
+| KB06 | tam-twig `plans/P13-keyboard-input.md` | 0.4.35 | Deliver macros without the clipboard | KB02, KB04, KB05 |
+
+- **KT2**, Fred, todo, after KB06. Run a macro in an editor and confirm that
+  the clipboard keeps its old text. Run a multiline macro at the tam-clam
+  prompt.
+
+### Milestone 3 — One definition
+
+| Slice | Repository and plan | Version | Work | Needs |
+| --- | --- | --- | --- | --- |
+| KB07 | tam-idol `plans/P05-keyboard-actions.md` | 1.9.0 | Specify actions and their file format | none |
+| KB08 | libtam `plans/P10-keyboard-actions.md` | 0.33.0 | Parse, check and write action files | KB07 |
+| KB09 | tam-pane `plans/P09-composer.md` | 0.9.1 | Load action files and run by ID | KB04, KB08 |
+| KB10 | tam-twig `plans/P13-keyboard-input.md` | 0.4.36 | Rewrite tam-macro in C and add import | KB06, KB08, KB09 |
+| KB11 | tam-keys `plans/P03-app-keymaps-and-rebinding.md` | 0.3.0 | Search and edit actions in one place | KB08, KB10 |
+
+- **KT3**, Fred, todo, after KB11. Preview the import of your macros, accept
+  it, and edit one signature in tam-keys.
+
+### Milestone 4 — Discovery
+
+| Slice | Repository and plan | Version | Work | Needs |
+| --- | --- | --- | --- | --- |
+| KB12 | tam-idol `plans/P05-keyboard-actions.md` | 1.10.0 | Specify sequences and cancelling | KB07 |
+| KB13 | tam-pane `plans/P09-composer.md` | 0.9.2 | Show and run sequences in the composer | KB09, KB12 |
+| KB14 | tam-keys `plans/P03-app-keymaps-and-rebinding.md` | 0.3.1 | Preview the composer live | KB11, KB13 |
+| KB15 | tam-clam `plans/P07-prompt-actions.md` | 0.5.0 | Search and insert actions at the prompt | KB08, KB12 |
+
+- **KT4**, Fred, todo, after KB13, KB14, KB15. Use sequences one-handed.
+  Decide Enter to open, Escape to cancel, and the name tam-keys. An agent
+  then records your choice as tam-idol 1.10.1.
+
+### Milestone 5 — Layouts and longer Compose results
+
+| Slice | Repository and plan | Version | Work | Needs |
+| --- | --- | --- | --- | --- |
+| KB16 | libtam `plans/P10-keyboard-actions.md` | 0.34.0 | Read back the keymaps we write | none |
+| KB17 | libtam `plans/P10-keyboard-actions.md` | 0.35.0 | Let Compose produce whole strings | KB08 |
+| KB18 | tam-atom `plans/P09-one-stack.md` | 0.6.5 | Follow the session keyboard layout | KB16 |
+| KB19 | tam-last `plans/P08-keyboard-input.md` | 0.3.23 | Follow the session keyboard layout | KB16 |
+| KB20 | tam-twig `plans/P13-keyboard-input.md` | 0.4.37 | Follow layout changes and show pending keys | KB01, KB16, KB17 |
+
+- **KT5**, Fred, todo, after KB18, KB19, KB20. Switch between two layouts
+  while typing in three programs.
+
+### Milestone 6 — Typed text
+
+| Slice | Repository and plan | Version | Work | Needs |
+| --- | --- | --- | --- | --- |
+| KB21 | libtam `plans/P10-keyboard-actions.md` | 0.36.0 | Match typed tokens and expand templates | KB08 |
+| KB22 | tam-twig `plans/P13-keyboard-input.md` | 0.4.38 | Expand typed abbreviations | KB10, KB20, KB21 |
+| KB23 | tam-twig `plans/P13-keyboard-input.md` | 0.4.39 | Fill in template fields | KB22 |
+
+- **KT6**, Fred, todo, after KB22, KB23. Expand :sig and fill in one
+  template in an editor and in Chromium.
+
+### Milestone 7 — Applications and teaching
+
+| Slice | Repository and plan | Version | Work | Needs |
+| --- | --- | --- | --- | --- |
+| KB24 | tam-keys `plans/P03-app-keymaps-and-rebinding.md` | 0.3.2 | Browse application keys | KB14 |
+| KB25 | tam-keys `plans/P03-app-keymaps-and-rebinding.md` | 0.3.3 | Change key bindings | KB24 |
+| KB26 | tam-clif `plans/P06-async-and-commands.md` | 0.6.1 | Use the shared binding format | KB08, and this repo's own 0.6.0 |
+| KB27 | tam-stem `plans/P02-keyboard-helpers.md` | 0.3.16 | Retire or keep the XCompose helper | KB20 |
+| KB28 | tam-bud `plans/P04-keyboard-builds.md` | set when it lands | Check the keyboard libraries in builds | KB10, KB20 |
+| KB29 | tam-alot `plans/P15-accessibility-input-locale.md` | set when it lands | Teach the keyboard lesson | KB13, KB15, KB22, KT4 |
+
+KB01 to KB05, KB07 and KB16 can start at once. A trial does not hold back
+later agent slices, except that KB29 waits for KT4. tam-clif, tam-bud and
+tam-alot carry on with their own work until their keyboard slice is ready.
 
 ## Dependencies and risks
 
@@ -126,9 +183,14 @@ case, then compare catalog and dispatch. A new text entry should need only
 data. Keep test evidence in the owning plan and record integrated pins and
 remaining physical checks here.
 
+## Decisions
+
+- 2026-12-21, Fred (D329): tam-pane inserts the text of a chosen macro, all
+  programs read one line-based file, and the slices follow the order above.
+
 ## Open points
 
-Review the first step independently. Before changing defaults, settle the
-file syntax, sequence entry gesture, Escape behavior and UI name. Before
-widening paste or enabling clipboard and selection variables, agree on how
-to handle destinations whose sensitivity cannot be established.
+- KT4 settles Enter to open sequences, Escape to cancel them and the name
+  `tam-keys`. Until then they are trial defaults.
+- Before templates read the clipboard or selection, agree on destinations
+  whose sensitivity cannot be known.

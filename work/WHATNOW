@@ -1,11 +1,12 @@
 WHATNOW
 
-Updated: 2026-12-21, with W120
+Updated: 2026-12-21, with W121
 
 STATE
 
-  W120. P40 links shared actions to the Compose and layout plans.
-  Keyboard work remains unscheduled.
+  W121 (documents only). Keyboard slices are in
+  plans/P40-keyboard-actions.md.
+  P40 holds the order for every repository.
 
   W119 on dev. Advanced VERSION to 0.8.10 and added a development
   ## [0.8.10] CHANGELOG.md section (no delivery record or stage move)
