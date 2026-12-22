@@ -8,7 +8,7 @@ as defined in [`VERSIONING.md`](VERSIONING.md).
 
 ## [0.8.10] (development)
 
-- Gentoo (musl) base: no browser is declared for now.
+- The Gentoo base is glibc and declares Chromium from the temporary overlay again.
 
 - Development rehearsal for Bear Swamp on Gentoo Linux with OpenRC (not a recorded delivery or release).
 - Drop `xdg-desktop-portal-gtk` from the Gentoo dependency groups; Tamlinux's own portal serves file selection.

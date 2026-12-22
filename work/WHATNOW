@@ -1,13 +1,12 @@
 WHATNOW
 
-Updated: 2026-12-22, with W123
+Updated: 2026-12-22, with W124
 
 STATE
 
-  W123 on dev. Removed the Chromium package from the Gentoo dependencies.
+  W124 on dev. Gentoo is glibc again and declares Chromium again.
 
   W122 on dev, not VM tested. Gentoo dependencies no longer list xdg-desktop-portal-gtk.
-  Fred chose a musl Gentoo rootstock the same day.
 
   W121 (documents only). Keyboard slices are in
   plans/P40-keyboard-actions.md.
