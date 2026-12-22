@@ -898,3 +898,5 @@ Candidate 0.6.30: [source selection](work/history/0.6.30-candidate-selection.md)
 2026-12-19: Claude Code `2.1.353` (`claude-opus-5-5`) moves the Compose rules to libtam-keymap across seven repositories. [Record](work/W108-p37-shared-compose).
 
 2026-12-20: Claude Code `2.1.353` (`claude-opus-5-5`) records the P37 answers and plans the session keyboard layout. [Record](work/W109-p39-layout-plan).
+
+2026-12-21: Antigravity (`agy 1.6.1`, `Gemini Helium (High)`) updates `components.lock` for the Gentoo OpenRC rehearsal and drops `mirror` from `tamlinux-chromium-bin` `RESTRICT`. [Record](work/W118-gentoo-rehearsal-pins).

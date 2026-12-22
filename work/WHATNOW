@@ -1,8 +1,15 @@
 WHATNOW
 
-Updated: 2026-12-21, with W117 (gentoo-openrc Portage dependencies)
+Updated: 2026-12-21, with W118 (Gentoo rehearsal pins and Chromium RESTRICT)
 
 STATE
+  W118 on dev. Updated components.lock to Gentoo-ready pins (including
+  tam-bud 51ec932, libtam 4835d8f, tam-stem d147e90, tam-twig 844b0d2,
+  tam-hide c102b02, tam-last 605ce22, tam-clam 56c5835, tam-knox 046c72b,
+  tam-ring cb0f839; tam-alot stays at a244186 per tam-bud/source-build.json)
+  and dropped mirror from tamlinux-chromium-bin RESTRICT so Portage fetches
+  from local GENTOO_MIRRORS. Ready for Gentoo VM Grow rehearsal.
+
   0.8.9 (M10, Void with runit) is in Test (delivery 3689682, product
   6331cba, pins from rehearsal/0.8.9-void 138cfaf; W116). Installed
   verification passed (tam grow verify, tam start --check 20/20,

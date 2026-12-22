@@ -15,7 +15,7 @@ S="${WORKDIR}/${MY_P}"
 LICENSE="BSD"
 SLOT="0"
 KEYWORDS="amd64"
-RESTRICT="mirror strip"
+RESTRICT="strip"
 
 RDEPEND="
 	app-accessibility/at-spi2-core

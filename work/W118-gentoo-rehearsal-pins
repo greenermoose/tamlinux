@@ -1,0 +1,26 @@
+W118 — Update components.lock for Gentoo rehearsal; drop mirror RESTRICT
+
+Date: 2026-12-21
+Tool: agy 1.6.1
+Model: Gemini Helium (High)
+Branch: dev
+
+Prompts:
+  "Do the next work slice toward Tamlinux 0.8.10"
+  "1 update components.lock on dev
+   2 drop mirror so it fetches from our local mirror
+   3 Explain why for gentoo you need to download Arch package archives
+   Update the plan"
+  "[Approved] implementation_plan.md"
+
+Changes:
+  - components.lock: advance Gentoo-ready and 0.8.10-included pins on dev:
+    libtam 4835d8f, tam-bud 51ec932 (0.96.1), tam-stem d147e90 (0.3.15),
+    tam-last 605ce22 (0.3.21), tam-clam 56c5835 (0.4.14), tam-knox 046c72b,
+    tam-hide c102b02 (0.3.7), tam-twig 844b0d2 (0.4.32), and tam-ring
+    cb0f839; keep tam-alot at a244186 to match tam-bud/source-build.json.
+  - packaging/gentoo/www-client/tamlinux-chromium-bin/
+    tamlinux-chromium-bin-159.0.8154.112_p1.ebuild: drop mirror from
+    RESTRICT so Portage fetches the BSD-licensed distfile from local
+    GENTOO_MIRRORS with an empty distfiles cache.
+  - Update AI-BLAME.md and work/WHATNOW.
