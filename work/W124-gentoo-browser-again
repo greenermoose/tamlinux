@@ -15,3 +15,5 @@ DONE
   - dependencies.json lists www-client/tamlinux-chromium-bin again.
   - It parses, and Portage in a VM resolves the whole set: 198
     packages, 187 of them prebuilt.
+  - components.lock moves tam-bud to 8fdc7e9 (0.98.0), whose verify
+    matches the Gentoo package list.

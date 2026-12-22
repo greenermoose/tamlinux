@@ -13,7 +13,7 @@ as defined in [`VERSIONING.md`](VERSIONING.md).
 - Development rehearsal for Bear Swamp on Gentoo Linux with OpenRC (not a recorded delivery or release).
 - Drop `xdg-desktop-portal-gtk` from the Gentoo dependency groups; Tamlinux's own portal serves file selection.
 - Declare Gentoo Portage dependency groups in `dependencies.json`, keep `gentoo-openrc` at `planned` in `rootstocks.json`, and drop `mirror` from `tamlinux-chromium-bin` `RESTRICT` so Portage fetches from local `GENTOO_MIRRORS`.
-- Advance Gentoo-ready and 0.8.10-included component pins in `components.lock` (`libtam` `4835d8f`, `tam-bud` `51ec932` / `0.96.1`, `tam-stem` `d147e90` / `0.3.15`, `tam-last` `605ce22` / `0.3.21`, `tam-clam` `56c5835` / `0.4.14`, `tam-knox` `046c72b`, `tam-hide` `c102b02` / `0.3.7`, `tam-twig` `844b0d2` / `0.4.32`, `tam-ring` `cb0f839`; `tam-alot` stays at `a244186` to match `tam-bud/source-build.json`).
+- Advance Gentoo-ready and 0.8.10-included component pins in `components.lock` (`libtam` `4835d8f`, `tam-bud` `8fdc7e9` / `0.98.0`, `tam-stem` `d147e90` / `0.3.15`, `tam-last` `605ce22` / `0.3.21`, `tam-clam` `56c5835` / `0.4.14`, `tam-knox` `046c72b`, `tam-hide` `c102b02` / `0.3.7`, `tam-twig` `844b0d2` / `0.4.32`, `tam-ring` `cb0f839`; `tam-alot` stays at `a244186` to match `tam-bud/source-build.json`).
 
 ## [0.8.9]
 
