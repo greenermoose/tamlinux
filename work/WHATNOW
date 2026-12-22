@@ -1,8 +1,12 @@
 WHATNOW
 
-Updated: 2026-12-21, with W119 (0.8.10 dev VERSION and CHANGELOG)
+Updated: 2026-12-21, with W120
 
 STATE
+
+  W120. P40 links shared actions to the Compose and layout plans.
+  Keyboard work remains unscheduled.
+
   W119 on dev. Advanced VERSION to 0.8.10 and added a development
   ## [0.8.10] CHANGELOG.md section (no delivery record or stage move)
   so check-sources does not compare updated components.lock against

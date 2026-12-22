@@ -15,8 +15,10 @@ German letters, and Compose, apostrophe, e gives one é.
   no window calls it.
 - The compositor sends its keymap to every client as XKB text in
   `wl_keyboard.keymap`. Ta does not use it.
-- No key is Ta's Compose trigger. The session makes Caps Lock the
-  Compose key (`compose:caps`), and Ta does not know that.
+- Ta needs the session's actual Compose trigger. The current default
+  is `compose:caps`. [P40](P40-keyboard-actions.md) tracks the switch to
+  `compose:menu` so the composer can synthesize Compose from a Caps mark.
+  Share the bounded keymap reader below with the native input method.
 - tam-last takes its layout from `--layout` or its configuration file,
   with US as the default. It treats Caps Lock as a lock, not Compose.
 - The seven layout files are identical in libtam, tam-atom and tam-last.

@@ -62,8 +62,11 @@ Unused, or used for headers only:
   tam-hide (session-lock, idle-notify), tam-twig (data-control),
   tam-twig's capture portal (four XMLs, missed at first) and tam-pane
   (xdg-shell). tam-pane already vendors 27 XMLs in `protocols/`.
-- **libxkbcommon:** only tam-hide (`src/wl_lock.c`) and tam-pane test
-  code. Production tam-pane already uses libtam-keymap.
+- **libxkbcommon:** step 5 covered tam-hide and tam-pane builds. The
+  2026-12-21 review also found a runtime lookup in tam-twig's
+  `src/commands/tam-macro/tam-macro` (`load_xkb`). [P40](P40-keyboard-actions.md)
+  tracks switching key validation to libtam and exercising the CLI with
+  the library absent. Build and link checks alone miss Lua FFI loads.
 - **libcpuid:** only `tam-bud/src/look_hw.c`. Nothing else on the system
   needs it, and it is x86-only.
 

@@ -109,9 +109,10 @@ feed its own returned keys back into the grab.
 
 ## Open points
 
-- The session defaults in tam-twig set `compose:caps` and also make Caps
-  Lock the chord key. The chord composer cannot open then. Should the
-  default become `compose:menu`?
+- The matcher is shared. The session and bare `tam-input` still use
+  `compose:caps`, conflicting with the chord key. [P40](P40-keyboard-actions.md)
+  tracks applying the 2026-12-20 Menu decision and testing matching builds.
+  Its later string work is independent of these outstanding checks.
 - Fred's checks: é in Chromium, a Ta entry and tam-last with the engine
   on, and in tam-last with it off. Then focus change, lock, password field, AltGr and repeat.
   With the engine on, use tam-pane 0.8.44 or later, which forwards
