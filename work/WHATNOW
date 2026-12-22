@@ -1,8 +1,11 @@
 WHATNOW
 
-Updated: 2026-12-21, with W121
+Updated: 2026-12-22, with W122
 
 STATE
+
+  W122 on dev, not VM tested. Gentoo dependencies no longer list xdg-desktop-portal-gtk.
+  Fred chose a musl Gentoo rootstock the same day.
 
   W121 (documents only). Keyboard slices are in
   plans/P40-keyboard-actions.md.
