@@ -1,0 +1,18 @@
+W119 — Advance dev VERSION to 0.8.10 and add development CHANGELOG section
+
+Date: 2026-12-21
+Tool: agy 1.6.1
+Model: Gemini Helium (High)
+Branch: dev
+
+Prompts:
+  "Do the next work slice toward Tamlinux 0.8.10"
+  "[Approved] implementation_plan.md"
+
+Changes:
+  - VERSION: 0.8.9 -> 0.8.10 on dev (no delivery record, no tag, no
+    stage move) so tam-bud check-sources does not reject updated
+    components.lock against the immutable deliveries/tamlinux-0.8.9.json.
+  - CHANGELOG.md: add ## [0.8.10] (development) section describing the
+    Gentoo rehearsal changes (no release or delivery implied).
+  - Update AI-BLAME.md and work/WHATNOW.

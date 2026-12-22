@@ -1,8 +1,13 @@
 WHATNOW
 
-Updated: 2026-12-21, with W118 (Gentoo rehearsal pins and Chromium RESTRICT)
+Updated: 2026-12-21, with W119 (0.8.10 dev VERSION and CHANGELOG)
 
 STATE
+  W119 on dev. Advanced VERSION to 0.8.10 and added a development
+  ## [0.8.10] CHANGELOG.md section (no delivery record or stage move)
+  so check-sources does not compare updated components.lock against
+  deliveries/tamlinux-0.8.9.json.
+
   W118 on dev. Updated components.lock to Gentoo-ready pins (including
   tam-bud 51ec932, libtam 4835d8f, tam-stem d147e90, tam-twig 844b0d2,
   tam-hide c102b02, tam-last 605ce22, tam-clam 56c5835, tam-knox 046c72b,
