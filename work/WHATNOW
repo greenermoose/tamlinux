@@ -1,8 +1,11 @@
 WHATNOW
 
-Updated: 2026-12-22, with W124
+Updated: 2026-12-22, with W125
 
 STATE
+
+  W125 on dev. components.lock has the new 0.8.10 pins, including the
+  0.188.0 corpus. They build on Arch; the Gentoo VM run is next.
 
   W124 on dev. Gentoo is glibc again and declares Chromium again.
 
