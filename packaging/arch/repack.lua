@@ -38,12 +38,12 @@ local f = assert(io.open("PKGBUILD","w"))
 f:write(([[
 pkgname=chromium-tamlinux
 pkgver=%s
-pkgrel=%s.1
+pkgrel=%s.2
 pkgdesc='Arch Chromium for the native Tamlinux portal'
 arch=(x86_64)
 license=(BSD-3-Clause)
 url=https://www.chromium.org/
-depends=(%s lua libsecret oo7 xdg-desktop-portal)
+depends=(%s lua libsecret xdg-desktop-portal)
 provides=('chromium=%s')
 conflicts=(chromium)
 options=(!strip !debug)

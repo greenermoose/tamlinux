@@ -14,6 +14,8 @@ Work is handed from session to session in `work/`, as
   `AI-Model:` trailers.
 - Transcripts are kept privately by the author.
 
+2026-12-23: Claude Code `2.1.357` (`claude-opus-5-6`) stops the Arch Chromium recipe requiring `oo7`. [Record](work/W134-arch-chromium-no-oo7).
+
 2026-12-23: Codex CLI `0.180.0` (`gpt-6.3-astra`) recorded the reviewed [M12 implementation](plans/P34-bear-swamp.md#m12-implementation). [Record](work/W129-bear-swamp-m12).
 
 2026-12-21: Antigravity CLI (`agy`) `1.6.1` (Gemini Helium High) declares the four verified `gentoo-openrc` Portage dependency groups (57 plain `category/package` atoms) for Bear Swamp in `dependencies.json`, keeping `gentoo-openrc` at `planned` in `rootstocks.json`. [Record](work/W117-gentoo-dependencies).

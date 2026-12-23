@@ -12,6 +12,8 @@ Each input needs its adjacent detached signature ending in `.sig`.
 * `repack.lua` takes the signed Arch chromium package. It compiles a
   launcher, keeps the browser and sandbox helper, removes the Qt shims
   and replaces the gtk3 requirement with native integration dependencies.
+  It requires no password store. Chromium uses one if it is running, and
+  otherwise saves logins without real encryption.
 * `ibus.lua` takes ibus and ibus-hangul in that order. It keeps the
   daemon, Wayland client and engines. Use the matching Arch libibus.
   The GTK setup applications and panel are omitted.

@@ -1,8 +1,11 @@
 WHATNOW
 
-Updated: 2026-12-23, with W133
+Updated: 2026-12-23, with W134
 
 STATE
+
+  W134 on dev. The Arch Chromium recipe no longer requires oo7. The
+  Arch and Alpine images leave it out too.
 
   W133 on dev. packaging/ keeps Chromium's graphics sandbox working on
   Alpine and Void. Not in a booted image yet.

@@ -1,0 +1,38 @@
+W134 ARCH CHROMIUM NO LONGER REQUIRES OO7
+
+Date: 2026-12-23
+AI harness: Claude Code 2.1.357
+AI model: claude-opus-5-6
+
+GUIDANCE
+
+  Fred: "Yes, drop oo7 and stop our Arch Chromium package from requiring
+  it. We have our own solution, tam-ring."
+
+WHY
+
+  Nothing in Tamlinux started oo7, so it protected nothing. Void and
+  Gentoo do not package it. dependencies.json never named it.
+
+DONE
+
+  - packaging/arch/repack.lua: oo7 removed from depends, pkgrel .2.
+  - The browser still asks for a password store and uses one if it runs.
+
+TESTED
+
+  - Built offline from Arch's signed 159.0.8154.58-1.
+  - Clean Arch root, offline: 337 packages, no oo7, no missing
+    dependency, audit.lua passed.
+  - The packaged browser, headless, kept a cookie across a restart with
+    no store. It was marked v10: scrambled with a publicly known key.
+
+NOT DONE
+
+  tam-ring 0.3.4 is not a password store for other programs, so Chromium
+  cannot use it. Its planned Secret Service support (0.5.1) reads from a
+  store through secret-tool; it does not provide one.
+
+NOT TESTED
+
+  An image or a boot.
