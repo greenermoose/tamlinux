@@ -80,7 +80,6 @@
               "pipewire-alsa",
               "wireplumber",
               "xdg-desktop-portal",
-              "xdg-desktop-portal-gtk",
               "grim",
               "slurp"
             ],
@@ -309,7 +308,6 @@
               "alsa-pipewire",
               "wireplumber",
               "xdg-desktop-portal",
-              "xdg-desktop-portal-gtk",
               "grim",
               "slurp"
             ],

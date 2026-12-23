@@ -1,0 +1,19 @@
+W135 ALPINE AND VOID WITHOUT THE GTK PORTAL
+
+Date: 2026-12-23
+AI harness: Claude Code 2.1.357
+AI model: claude-sonnet-5-6
+
+GUIDANCE
+
+  Fred asked for an available 0.8.11 work slice and approved this one.
+
+DONE
+
+  - xdg-desktop-portal-gtk left the Bear Swamp Alpine and Void lists.
+  - Both lists installed offline into empty roots with no GTK or Qt
+    package or library. Alpine used chromium-tamlinux for chromium.
+
+NOT TESTED
+
+  No image, boot or live file picker. Pin with tam-bud 0.102.3 or later.
