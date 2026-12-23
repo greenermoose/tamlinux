@@ -1,5 +1,6 @@
 -- SPDX-License-Identifier: GPL-3.0-or-later
--- Repack the signed Alpine Chromium package without its GTK requirement.
+-- Repack the signed Alpine Chromium package without its GTK requirement, and
+-- preload pwrite.c into it so that the graphics sandbox survives musl.
 local function read(cmd)
     local pipe = assert(io.popen(cmd))
     local text = pipe:read("a")
@@ -11,6 +12,18 @@ assert(path and not path:find("'"), "expected a path without single quotes")
 assert(os.execute('test -z "$(ls -A)"'), "use an empty build directory")
 assert(os.execute("cp -- '" .. path .. "' chromium.apk"))
 assert(os.execute("apk verify chromium.apk"), "signature check failed: " .. path)
+
+local here = arg[0]:match("^(.*)/") or "."
+assert(not here:find("'"), "expected a recipe path without single quotes")
+for _, source in ipairs({ "pwrite.c", "pwrite-probe.c" }) do
+    assert(os.execute("cp -- '" .. here .. "/" .. source .. "' ."))
+end
+assert(os.execute("cc -O2 -Wall -Werror -o pwrite-probe pwrite-probe.c"))
+assert(os.execute("./pwrite-probe"), "musl no longer needs pwrite.c, or the check failed: retire it")
+
+local conf = assert(io.open("pwrite.conf", "w"))
+conf:write('export LD_PRELOAD="/usr/lib/chromium-tamlinux/pwrite.so${LD_PRELOAD:+:$LD_PRELOAD}"\n')
+assert(conf:close())
 
 -- The repack copies files only, so an install script would be lost.
 for entry in read("tar -tzf chromium.apk"):gmatch("[^\n]+") do
@@ -56,12 +69,18 @@ depends="%s"
 provides="%s"
 replaces=chromium
 options="!strip !check !tracedeps !fhs suid"
-source=chromium.apk
+source="chromium.apk pwrite.c pwrite.conf"
+build() {
+	cc $CFLAGS -shared -fPIC -Wall -Werror -o "$srcdir"/pwrite.so "$srcdir"/pwrite.c
+}
 package() {
 	mkdir -p "$pkgdir"
 	tar -xpzf "$srcdir"/chromium.apk -C "$pkgdir" --exclude='.*'
 	test -u "$pkgdir"/usr/lib/chromium/chrome-sandbox
 	test -x "$pkgdir"/usr/lib/chromium/chromium
+	grep -q '/etc/chromium/\*\.conf' "$pkgdir"/usr/lib/chromium/chromium-launcher.sh
+	install -Dm755 "$srcdir"/pwrite.so "$pkgdir"/usr/lib/chromium-tamlinux/pwrite.so
+	install -Dm644 "$srcdir"/pwrite.conf "$pkgdir"/etc/chromium/tamlinux-pwrite.conf
 }
 ]]):format(version, release, table.concat(depends, " "), table.concat(provides, " ")))
 assert(f:close())

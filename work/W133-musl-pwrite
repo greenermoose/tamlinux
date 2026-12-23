@@ -1,0 +1,32 @@
+W133 CHROMIUM GRAPHICS CRASH ON MUSL
+
+Date: 2026-12-23
+AI harness: claude
+AI model: claude-sonnet-5-6
+
+GUIDANCE
+
+  Fred: "Do an available work slice that takes us toward Tamlinux
+  0.8.11."
+  Fred: "Start the plan"
+
+DONE
+
+  Plan 78 slice 32c. packaging/alpine/pwrite.c replaces musl's
+  pwritev2 call with pwrite64 except on O_APPEND files. The Alpine
+  repack carries it; packaging/void/chromium-pwrite.lua builds an
+  add-on for Void's stock Chromium. In containers on bosgame with no
+  network: 60 headless runs each with no crash, against 30 of 30 runs
+  crashing without it; held-open and forced-sandbox windows stayed up;
+  pwrite behaved the same with and without it on eight cases.
+
+FAILED
+
+  No booted image or real screen. With the sandbox forced on, the
+  graphics process still exits three times and Chromium falls back to
+  no WebGL, as glibc Void did; that is not this crash.
+
+HANDOFF
+
+  Rows 31 and 32 install these. Grow still asks for the GTK portal on
+  Alpine and Void.

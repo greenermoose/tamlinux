@@ -1,8 +1,11 @@
 WHATNOW
 
-Updated: 2026-12-23, with W131
+Updated: 2026-12-23, with W133
 
 STATE
+
+  W133 on dev. packaging/ keeps Chromium's graphics sandbox working on
+  Alpine and Void. Not in a booted image yet.
 
   W131 on dev. Void's dependency list is shorter. tam-bud needs the
   matching check before the Void image is built.

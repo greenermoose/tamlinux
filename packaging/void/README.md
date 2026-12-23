@@ -19,3 +19,21 @@ have been reviewed.
 
 `libibus` still lists the GTK emoji extension, which this package does not
 have. Start the daemon with `--emoji-extension=disable`, or it exits.
+
+# Chromium's graphics sandbox on Void
+
+Void's stock `chromium` package needs no GTK change, but on musl its graphics
+process is killed wherever its sandbox is on. `chromium-pwrite.lua` builds
+`chromium-tamlinux-pwrite`, which preloads `../alpine/pwrite.c`; see the
+[Alpine notes](../alpine/README.md). Its launcher is `/usr/local/bin/chromium`,
+which comes before the stock `/usr/bin/chromium` on the path, so the command
+and the desktop entry use it. A caller of `/usr/bin/chromium` by full path
+does not.
+
+Build on Void with `gcc`, `musl-devel`, `kernel-libc-headers`, `xbps` and
+Lua 5.5, in an empty directory, with the whole `packaging` folder at hand:
+
+    lua5.5 /absolute/path/packaging/void/chromium-pwrite.lua
+
+Index and install the result as for IBus, after `chromium`. Raise the version
+in the recipe when `pwrite.c` or the launcher changes.

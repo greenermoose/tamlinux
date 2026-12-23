@@ -10,6 +10,7 @@ as defined in [`VERSIONING.md`](VERSIONING.md).
 
 - Void needs fewer packages: `libgbm-devel` replaces `MesaLib-devel`, `binutils`, `gcc`, `make`, `patch`, `xz` and `groff` replace `base-devel`, and `linux-headers` and `dejavu-fonts-ttf` are gone. Text in fixed-width type uses Noto Sans Mono there.
 - `packaging/alpine/chromium.lua` builds Alpine Chromium without the GTK requirement.
+- On Alpine and Void, Chromium's graphics process no longer crashes under its sandbox: `packaging/alpine/pwrite.c` is preloaded by the Alpine repack and by the new Void package `chromium-tamlinux-pwrite`.
 
 ## [0.8.10]
 
