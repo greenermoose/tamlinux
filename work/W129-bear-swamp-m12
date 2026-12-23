@@ -1,0 +1,45 @@
+W129 BEAR SWAMP IMAGE AND COMPARISON PLAN
+
+Date: 2026-12-23
+AI harness: Codex CLI 0.180.0
+AI model: gpt-6.3-astra
+Transcript: Retained privately by the author.
+
+GUIDANCE
+
+  Fred: "Carefully and thoughtfully review all the plans for Tamlinux
+  0.8.11. Is the goal clear? Have we correctly identified all the issues?
+  Are there any problems with the way we are planning to proceed? Ask me
+  about anything that is not clear. Suggest ideas for improvement. Make
+  sure that the work slices are obvious and the guidance for AI agents is
+  sufficient so that we can get good results with prompts that simply say,
+  "Do the next work slice toward Tamlinux 0.8.11.""
+
+  Fred: "Rehearse Gentoo on the new USB before freezing 0.8.11, then
+  write and measure the final images."
+  Fred: "Prove each source path once on suitable hardware, then verify
+  the same delivery across all supported hosts."
+  Fred: "All four in VMs and on [redacted: personal detail]. Try
+  [redacted: personal detail] and keep its existing hardware exception
+  if reproduced."
+  Fred: "Time the local USB write and the [redacted: personal detail]
+  network install. Leave the broader install-party features for later."
+  Fred: "Save this plan. Looks good."
+
+DONE
+
+  - Checked P34 against the installer, delivery format and Arch browser
+    profile. Added the reviewed build, restore and acceptance sequence.
+  - Removed a private ledger path found in W116 during the public
+    record check.
+  - Separated local USB and network timings and clarified where the
+    browser workflow must pass. No candidate was built.
+
+FAILED
+
+  The first viewer launch lacked the display setting. Opening the
+  plan on the active display succeeded.
+
+HANDOFF
+
+  Start with the offline inputs. Retain the public installation path.

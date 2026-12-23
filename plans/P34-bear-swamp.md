@@ -1,7 +1,7 @@
 # P34 — Guided installation across computers
 
 - **Phase:** PH04
-- **Status:** Active. 0.8.7 is in Run and 0.8.9 is in Test. Fred accepted M10 and approved M11 for development on 2026-12-21.
+- **Status:** Active. 0.8.7 is in Run and [0.8.10](../deliveries/tamlinux-0.8.10.json) is in Test. M11 awaits acceptance. Fred reviewed M12 on 2026-12-23.
 - **Versions:** 0.8.0 to 0.8.11 (final accepted candidate: 0.8.11; D317).
 
 ## Goal approved 2026-12-14
@@ -104,9 +104,9 @@ installation on working hardware.
 | **0.8.6** | M7 — Try Tamlinux apps | Inside WSL on Windows, build the [tam-zest](https://github.com/greenermoose/tam-zest) app and see the desktop, as easily as possible ([P36](P36-try-tamlinux-apps.md)). The Mac app follows. | Windows feasibility accepted (2026-12-17); Mac slice 7 done (M1); delivery `e976326` (Lua 5.5 and tam-moon) in Test on `bosgame` since 2026-12-18 |
 | **0.8.7** | M8 — Arch and Try Tamlinux integration | Complete the Arch and Try Tamlinux trials; final acceptance moved to 0.8.11 (D309, D317). | In Run since 2026-12-19. Source trials remain open. |
 | **0.8.8** | M9 — Alpine rootstock | Prove a clean Alpine Linux install with OpenRC, `apk` ecosystem packages and offline help. | Tested 2026-12-19; superseded in Test by 0.8.9. Accepted 2026-12-19 on a clean HP 15 laptop, from the Internet source ([W106](../work/W106-alpine-accepted)) |
-| **0.8.9** | M10 — Void rootstock | Prove a clean Void Linux install with runit and `xbps`, and review the existing WSLg trial. | Accepted 2026-12-21 ([rehearsal](https://github.com/greenermoose/tamlinux/commit/138cfafb11b45b8ae8dcb52e39d37dc1fce0e3bb)); [delivery 3689682](../deliveries/tamlinux-0.8.9.json) in Test since 2026-12-21 (desktop battery 7/7 passed on packaged `tam-pane 0.8.47`) |
+| **0.8.9** | M10 — Void rootstock | Prove a clean Void Linux install with runit and `xbps`, and review the existing WSLg trial. | Accepted 2026-12-21 ([rehearsal](https://github.com/greenermoose/tamlinux/commit/138cfafb11b45b8ae8dcb52e39d37dc1fce0e3bb)); [delivery 3689682](../deliveries/tamlinux-0.8.9.json) tested on 2026-12-21 (desktop battery 7/7 passed on packaged `tam-pane 0.8.47`) |
 | **0.8.10** | M11 — Gentoo rootstock | Prove a clean Gentoo Linux install with OpenRC and binary packages, from a USB drive written with the minimal installation CD. | [Approved implementation](#m11-implementation) |
-| **0.8.11** | M12 — Preferred rootstock and acceptance | Measure the four Linux rootstocks on `slowhp` and `macpeggy`, let Fred choose the preferred one, then accept and Release the final candidate with separate stage decisions. | Planned (D317) |
+| **0.8.11** | M12 — Preferred rootstock and acceptance | Measure the four Linux rootstocks on both comparison machines, let Fred choose the preferred one, then complete fleet acceptance and Release. | [Reviewed implementation](#m12-implementation) |
 
 ## M10 implementation
 
@@ -187,6 +187,60 @@ public product revision and component pins for the VM and hardware.
    time, verify the desktop and check Wi-Fi. Repeat affected checks after
    corrections and reconcile both sets of pins before accepting M11.
 
+## M12 implementation
+
+**Fred approved this plan on 2026-12-23.** Building once on a fast computer
+should save hours of small writes on older machines. Keep the independent
+Internet install working. Time the build, transfer, write, verification
+and first login separately for a local USB write and a network install.
+Reuse images only while their inputs match. Discovery and concurrent
+installs can wait.
+
+1. **Sources.** Give `tam-bud` separate package and Git locations, including
+   bootstrap. Resolve the pinned product and every component from empty
+   caches with upstream access blocked. Reject missing or damaged inputs
+   before writing. Keep package verification on. Test the public defaults
+   independently.
+2. **Build.** Use a disposable target and the existing Grow build and
+   install steps. Make one compressed, checksummed image at a time for
+   Gentoo (plain OpenRC, glibc), Arch (systemd, glibc), Alpine (OpenRC,
+   musl) and Void (runit, musl). Use native package managers. Keep boot
+   files separate from each root's contents. Preserve file metadata and
+   package ownership. Exclude credentials, identity, caches and user data.
+   Check room before building and before writing.
+3. **Restore.** Preview the target and refuse an in-use or changed drive.
+   On explicit confirmation create a FAT boot partition with Limine and
+   separate kernel directories, then one unencrypted Btrfs file system
+   with four root subvolumes and separate shared swap. Assign fresh disk
+   identifiers and configure each installed system before enabling access.
+   Match its root subvolume in the menu and mount table. Keep the installer
+   usable after failure. Rehearse an interrupted transfer and retry.
+4. **Prove each root.** Boot it alone with 2 GiB and test Core 2
+   compatibility. Check networking, logins, SSH, swap, services, installed
+   verification and the desktop battery. Test Chromium with its sandbox
+   enabled and no installed, bundled or loaded GTK, including the portal.
+   Exercise open, upload, download and Save as PDF. Reopen the result.
+   Require all four in VMs and on the HP laptop. Try each on the older
+   MacBook and document any reproduced graphics limit from M6.
+   Investigate the musl Void graphics crash in a visible window. Use the
+   [Arch experiment](P38-native-arch-desktop.md) as a starting point.
+   Its full input-engine and distribution programme remains separate.
+5. **Combine.** Boot each menu entry in a VM. Check the actual mounted
+   root and boot paths. Update one kernel at a time and boot all four
+   again. Exercise two distinct restores and reject duplicate identities.
+   Cover the offline path in the Guide and plain bootstrap help. Preparing
+   disks from the Arch, Alpine and Void ISOs and offering encryption in
+   the installer are outside M12.
+6. **Compare and accept.** Rehearse Gentoo on the new USB and
+   close M11 before freezing the candidate. Rewrite with final images.
+   [Delivery records](../arch/cultivar-pinning-and-delivery.md) currently
+   name Arch. Prove how each installed manifest maps to the exact same
+   product and component commits while keeping its actual rootstock and
+   native package list. A mismatch blocks comparison. Repeat the offline
+   build and VM checks at those pins. Separate the eight physical results
+   from the installation route and fleet checks below. Record exceptions
+   explicitly and leave the preferred rootstock to Fred.
+
 ## Acceptance gates
 
 Each milestone is gated by explicit **Measured** (command/test output), **Observed** (recorded physical trial with journal boot IDs), and **Fred** (explicit approval) checks:
@@ -203,7 +257,7 @@ Each milestone is gated by explicit **Measured** (command/test output), **Observ
 - **0.8.8 (M9):** A clean Alpine Linux target obtains the bud and inputs by Internet, local link or removable media, and `tam grow verify` and `tam-desktop-test` pass with `apk` ecosystem packages and OpenRC service ownership. Offline help explains the Alpine blockers found. Fred approves each destructive step and its rollback point (D309).
 - **0.8.9 (M10):** A clean Void Linux target proves one of the same source routes with `xbps` and runit, comparing musl and glibc where available and checking return to plain Void. Review the existing WSLg trial and its limits.
 - **0.8.10 (M11):** A clean Gentoo Linux target, installed from a USB drive written with the official minimal installation CD (signature and digest checked), with the OpenRC stage3, the official binary package host and `gentoo-kernel-bin`, fetches public Git sources over the Internet and uses verified distribution files from the configured mirror. `tam grow verify` and `tam-desktop-test` pass with Portage ecosystem packages and OpenRC service ownership. Build time is recorded, return to plain Gentoo is checked in a booted VM at the same pins, and offline help explains the Gentoo blockers found, from the live USB to the bud. Fred approves each destructive step and its rollback point (D317).
-- **0.8.11 (M12):** Arch, Alpine, Void and Gentoo are installed together on one drive in each of `slowhp` and `macpeggy` with the same delivery (D340), and measured as described [above](#six-rootstocks-and-the-preferred-one-d317-2026-12-19). One comparison report records the results, and Fred chooses the preferred rootstock. Then complete an installation by each source path on the full accepted fleet, using only the provided instructions; all pinned component suites, installed verification, and physical workflows pass. Fred issues separate Test, Run, and Release words for the exact final `0.8.11` candidate (D317).
+- **0.8.11 (M12):** Arch, Alpine, Void and Gentoo are installed together on one drive per comparison machine with the same delivery (D340), and measured as described [above](#six-rootstocks-and-the-preferred-one-d317-2026-12-19). One comparison report records the results, and Fred chooses the preferred rootstock. Prove each source path once on suitable hardware using only supplied instructions. Pass all pinned suites and verify the same delivery and physical workflows on every supported fleet member. Fred issues separate Test, Run, and Release words for the exact final `0.8.11` candidate (D317).
 
 ## Blockers to cover in 0.8.5
 

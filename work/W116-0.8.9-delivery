@@ -21,7 +21,7 @@ DONE
 FAILED
 
   - Nothing in pinning. Private blame ledger update deferred while
-    another session holds tamlinux-private/blame/tamlinux.tsv.
+    another session holds the file.
 
 HANDOFF
 

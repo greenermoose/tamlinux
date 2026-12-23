@@ -1,8 +1,11 @@
 WHATNOW
 
-Updated: 2026-12-22, with W128
+Updated: 2026-12-23, with W129
 
 STATE
+
+  W129. Fred reviewed P34 M12. 0.8.10 is in Test on Arch. Gentoo
+  remains planned until the USB checks and removal proof are accepted.
 
   W128 on dev. The 0.8.10 delivery is recorded for Test on Arch. The
   tam-pane pointer fix (0.8.50) waits for a later candidate.
@@ -38,7 +41,7 @@ STATE
   and dropped mirror from tamlinux-chromium-bin RESTRICT so Portage fetches
   from local GENTOO_MIRRORS. Ready for Gentoo VM Grow rehearsal.
 
-  0.8.9 (M10, Void with runit) is in Test (delivery 3689682, product
+  0.8.9 (M10, Void with runit) was in Test (delivery 3689682, product
   6331cba, pins from rehearsal/0.8.9-void 138cfaf; W116). Installed
   verification passed (tam grow verify, tam start --check 20/20,
   tam grow help void); desktop battery passed 7/7 on packaged
@@ -103,13 +106,13 @@ STATE
 
 NEXT
 
-  1. Implement Gentoo/OpenRC detection and Portage ownership checks in
-     tam-bud Grow preflight and transaction guards.
-  2. Separate apk from OpenRC session checks and wire Gentoo mirror,
-     build, verification, and offline help in tam-bud.
+  1. Follow P34 M12. Check retained inputs first. Prove each package
+     set and the locked Git sources offline before building images.
+  2. Establish how to verify the same component pins on all four
+     rootstocks. Current delivery records name Arch.
 
 WAITING FOR FRED
 
-  Normal-use feedback and the Run word for 0.8.9.
+  Normal-use feedback on 0.8.10 and the intermittent tam-view test.
   The USB-Ethernet trial needs the adapter. Mac carries are in P03.
   Future stage decisions and privileged steps need separate approval.
