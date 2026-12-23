@@ -31,19 +31,20 @@ Windows, and in a small Linux virtual machine (Apple's Virtualization
 framework) on macOS.
 
 At 0.8.11 Fred chooses one of the four Linux rootstocks as the preferred
-rootstock. Install each of them, one at a time on the same drive, on
-`slowhp` and `macpeggy`, the two weakest machines, with the same Tamlinux
-delivery, and measure:
+rootstock. Install all four on one drive in each of `slowhp` and
+`macpeggy`, the two weakest machines, with the same Tamlinux delivery and a
+Limine menu to choose. The drives are written from images built on
+`bosgame`, and use one unencrypted Btrfs file system (D340). Then measure:
 
 | Measure | Method | Report |
 | --- | --- | --- |
-| Cold start to login prompt | From pressing the power button (machine fully off, on AC power) to the text login prompt, timed by stopwatch or video. Boot-time tools only as supporting data. Five cold starts. | Median and spread, in seconds |
+| Cold start to login prompt | Five automatic restarts, timed by the computer from the start of the kernel to the text login prompt. Then one filmed cold start from the power button (machine fully off, on AC power), which also shows the firmware and Limine (D340). | Median and spread of the five, and the filmed time, in seconds |
 | RAM while running Tamlinux | `free -m` "used" after logging in to the Tamlinux desktop and idling 5 minutes with no applications open, plus the peak while `tam-desktop-test` runs. | MiB at idle and at peak |
 | Faults | Distinct problems found during installation and a fixed trial session (desktop test, terminal, Go menu, network, audio, suspend and shutdown), each with a bug or blocker entry. Accepted hardware limits are listed but not counted. | Count, with links |
 
 Keep firmware settings the same, record a boot ID for each run, and put the
-results in one comparison report. Each wipe between rootstocks needs Fred's
-approval and a rollback point (D156).
+results in one comparison report. Each wipe needs Fred's approval and a
+rollback point (D156).
 
 ## Installing Gentoo
 
@@ -202,7 +203,7 @@ Each milestone is gated by explicit **Measured** (command/test output), **Observ
 - **0.8.8 (M9):** A clean Alpine Linux target obtains the bud and inputs by Internet, local link or removable media, and `tam grow verify` and `tam-desktop-test` pass with `apk` ecosystem packages and OpenRC service ownership. Offline help explains the Alpine blockers found. Fred approves each destructive step and its rollback point (D309).
 - **0.8.9 (M10):** A clean Void Linux target proves one of the same source routes with `xbps` and runit, comparing musl and glibc where available and checking return to plain Void. Review the existing WSLg trial and its limits.
 - **0.8.10 (M11):** A clean Gentoo Linux target, installed from a USB drive written with the official minimal installation CD (signature and digest checked), with the OpenRC stage3, the official binary package host and `gentoo-kernel-bin`, fetches public Git sources over the Internet and uses verified distribution files from the configured mirror. `tam grow verify` and `tam-desktop-test` pass with Portage ecosystem packages and OpenRC service ownership. Build time is recorded, return to plain Gentoo is checked in a booted VM at the same pins, and offline help explains the Gentoo blockers found, from the live USB to the bud. Fred approves each destructive step and its rollback point (D317).
-- **0.8.11 (M12):** Arch, Alpine, Void and Gentoo are each installed, one at a time on the same drive, on `slowhp` and `macpeggy` with the same delivery, and measured as described [above](#six-rootstocks-and-the-preferred-one-d317-2026-12-19). One comparison report records the results, and Fred chooses the preferred rootstock. Then complete an installation by each source path on the full accepted fleet, using only the provided instructions; all pinned component suites, installed verification, and physical workflows pass. Fred issues separate Test, Run, and Release words for the exact final `0.8.11` candidate (D317).
+- **0.8.11 (M12):** Arch, Alpine, Void and Gentoo are installed together on one drive in each of `slowhp` and `macpeggy` with the same delivery (D340), and measured as described [above](#six-rootstocks-and-the-preferred-one-d317-2026-12-19). One comparison report records the results, and Fred chooses the preferred rootstock. Then complete an installation by each source path on the full accepted fleet, using only the provided instructions; all pinned component suites, installed verification, and physical workflows pass. Fred issues separate Test, Run, and Release words for the exact final `0.8.11` candidate (D317).
 
 ## Blockers to cover in 0.8.5
 
@@ -241,7 +242,7 @@ non-Mac hosts.
 - **Thermal throttling during source builds:** Older MacBooks run hot under `make` without fan control. Mitigation: enable `applesmc` + `mbpfan` before heavy builds.
 - **Gentoo build time on weak hardware:** a Celeron N3060 and a 2 GiB Core 2 Duo compile slowly. Mitigation: the binary package host and `gentoo-kernel-bin` first; build any remaining heavy packages on the idol host.
 - **Networking from the Gentoo minimal CD:** `macpeggy` needs `forcedeth.msi=0 forcedeth.msix=0` for Ethernet and firmware for its Broadcom Wi-Fi. Mitigation: wired Ethernet with the known kernel options, and a help entry as soon as a blocker is found.
-- **An unfair rootstock comparison:** a different drive, firmware setting or Tamlinux delivery would skew the results. Mitigation: one rootstock at a time on the same drive, the same delivery and recorded boot IDs.
+- **An unfair rootstock comparison:** a different drive, firmware setting or Tamlinux delivery would skew the results. Mitigation: all four share one drive and one file system on each machine, with the same delivery and recorded boot IDs (D340).
 
 ## Open points
 

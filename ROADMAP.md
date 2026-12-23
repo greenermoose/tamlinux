@@ -79,8 +79,8 @@ Grow from Arch with a minimal bud. Support independent Internet installs
 and install fests with a local connection or removable media. Verify on
 PCs and Intel Macs, and prove Alpine with OpenRC at 0.8.8, Void with
 runit at 0.8.9 and Gentoo with OpenRC at 0.8.10. At 0.8.11 install the four
-Linux rootstocks on `slowhp` and `macpeggy`, the two weakest machines,
-measure them and choose the preferred one (D317). Windows and macOS, where
+Linux rootstocks on one drive in each of `slowhp` and `macpeggy`, the two
+weakest machines, measure them and choose the preferred one (D317, D340). Windows and macOS, where
 `tam-zest` runs Tamlinux in WSL or a small Linux virtual machine, are the
 other two rootstocks. Document every blocker offline from the first trial. An
 accepted hardware stop leaves that computer unsupported.
