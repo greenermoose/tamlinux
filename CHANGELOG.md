@@ -9,6 +9,7 @@ as defined in [`VERSIONING.md`](VERSIONING.md).
 ## [0.8.11] (development)
 
 - Void needs fewer packages: `libgbm-devel` replaces `MesaLib-devel`, `binutils`, `gcc`, `make`, `patch`, `xz` and `groff` replace `base-devel`, and `linux-headers` and `dejavu-fonts-ttf` are gone. Text in fixed-width type uses Noto Sans Mono there.
+- `packaging/alpine/chromium.lua` builds Alpine Chromium without the GTK requirement.
 
 ## [0.8.10]
 
