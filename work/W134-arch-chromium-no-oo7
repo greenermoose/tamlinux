@@ -29,7 +29,7 @@ TESTED
 
 NOT DONE
 
-  tam-ring 0.3.4 is not a password store for other programs, so Chromium
+  tam-ring 0.4.4 is not a password store for other programs, so Chromium
   cannot use it. Its planned Secret Service support (0.5.1) reads from a
   store through secret-tool; it does not provide one.
 
