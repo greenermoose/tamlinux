@@ -1,11 +1,15 @@
 WHATNOW
 
-Updated: 2026-12-22, with W125
+Updated: 2026-12-22, with W126
 
 STATE
 
+  W126 on dev. components.lock adds the Gentoo icon font fix (tam-atom
+  0.6.6, tam-last 0.3.22, tam-bud 0.98.4). A fresh Gentoo VM run is next.
+
   W125 on dev. components.lock has the new 0.8.10 pins, including the
-  0.188.0 corpus. They build on Arch; the Gentoo VM run is next.
+  0.188.0 corpus. The Gentoo VM run passed,
+  but every bar icon was an empty box.
 
   W124 on dev. Gentoo is glibc again and declares Chromium again.
 

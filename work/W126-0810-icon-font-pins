@@ -1,0 +1,32 @@
+W126 PIN THE GENTOO ICON FONT FIX FOR 0.8.10
+
+Date: 2026-12-22
+AI harness: Claude Code 2.1.356
+AI model: claude-opus-5-6
+
+GUIDANCE
+
+  The Gentoo VM run at the W125 pins passed, but every bar icon was an
+  empty box. Fred: "yes, make the icon fix and update the 0.8.10 pins".
+
+DONE
+
+  - components.lock moves tam-atom to 7cd6960 (0.6.6), tam-last to
+    4dd50b1 (0.3.22) and tam-bud to da3f1fc (0.98.4).
+  - tam-atom and tam-last look for the icon font in Gentoo's folder.
+    Grow's Gentoo preflight and verify report the font if it is missing.
+  - tam-twig stays at 0.4.37. Its 0.4.38 only adds a test mode.
+  - Development pins only: no delivery record and no stage move.
+
+VERIFIED
+
+  On Arch, Grow checked and built every component at these pins.
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  Not yet installed on Gentoo. Use a fresh VM install and look at the
+  bar and terminal icons: the test VM has a link that hides the fault.

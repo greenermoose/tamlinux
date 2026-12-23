@@ -904,3 +904,5 @@ Candidate 0.6.30: [source selection](work/history/0.6.30-candidate-selection.md)
 2026-12-21: Antigravity (`agy 1.6.1`, `Gemini Helium (High)`) advances `VERSION` to `0.8.10` and adds a development `CHANGELOG.md` entry so `check-sources` validates `dev` independently of `deliveries/tamlinux-0.8.9.json`. [Record](work/W119-gentoo-dev-version).
 
 2026-12-22: Claude Code `2.1.356` (Claude Opus 5.6) updates the 0.8.10 pins in `components.lock`. [Record](work/W125-0810-pins).
+
+2026-12-22: Claude Code `2.1.356` (Claude Opus 5.6) pins the Gentoo icon font fix for 0.8.10. [Record](work/W126-0810-icon-font-pins).
