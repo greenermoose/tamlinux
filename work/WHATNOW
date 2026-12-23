@@ -1,8 +1,11 @@
 WHATNOW
 
-Updated: 2026-12-23, with W130
+Updated: 2026-12-23, with W131
 
 STATE
+
+  W131 on dev. Void's dependency list is shorter. tam-bud needs the
+  matching check before the Void image is built.
 
   W130 on dev. packaging/alpine and packaging/void build IBus without
   GTK. On Void the daemon also needs --emoji-extension=disable.

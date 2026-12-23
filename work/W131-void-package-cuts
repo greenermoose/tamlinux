@@ -1,0 +1,39 @@
+W131 FEWER PACKAGES ON VOID AND ARCH
+
+Date: 2026-12-23
+AI harness: claude 2.1.357
+AI model: claude-opus-5-6
+
+GUIDANCE
+
+  Fred: "look for other unneeded dependencies in the rootstocks"
+  Fred: "yes, make the five easy cuts for 0.8.11"
+
+DONE
+
+  dependencies.json, Void only:
+  - MesaLib-devel became libgbm-devel. The first also installs OpenCL
+    and Clang (133 MiB). libglvnd-devel already has the EGL headers.
+  - linux-headers is gone (61 MiB). On Void it is for building kernel
+    modules. The headers we use come from kernel-libc-headers.
+  - base-devel became binutils, gcc, make, patch, xz and groff
+    (33 MiB). tam renders manual pages with groff.
+  - dejavu-fonts-ttf is gone (10 MiB). Noto Sans Mono takes over.
+  Arch: the list here never named base-devel. The image list did, and
+  will leave it out (192 MiB).
+
+  Proof: from the local mirrors, with no network, clean roots of musl
+  Void (370 packages) and Arch (309) without the dropped packages.
+  Grow built every component in both. Its check then named only
+  Chromium and the GTK portal, left out on purpose with the kernel and
+  firmware.
+
+NOT TESTED
+
+  No image, boot or desktop. How the terminal looks in Noto Sans Mono.
+  Glibc Void: the package names are in its index, nothing installed.
+
+HANDOFF
+
+  tam-bud needs the matching change: its Void check still asks for the
+  DejaVu file. Pin that tam-bud together with this list for 0.8.11.

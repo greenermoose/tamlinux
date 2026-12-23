@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.8.11] (development)
+
+- Void needs fewer packages: `libgbm-devel` replaces `MesaLib-devel`, `binutils`, `gcc`, `make`, `patch`, `xz` and `groff` replace `base-devel`, and `linux-headers` and `dejavu-fonts-ttf` are gone. Text in fixed-width type uses Noto Sans Mono there.
+
 ## [0.8.10]
 
 - The Gentoo base is glibc and declares Chromium from the temporary overlay again.

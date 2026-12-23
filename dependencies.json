@@ -243,8 +243,11 @@
           "package_manager": "xbps",
           "groups": {
             "build_tools": [
-              "base-devel",
-              "linux-headers",
+              "binutils",
+              "gcc",
+              "make",
+              "patch",
+              "xz",
               "file",
               "git",
               "lua55",
@@ -267,7 +270,7 @@
               "libpng-devel",
               "ncurses-devel",
               "zlib-devel",
-              "MesaLib-devel",
+              "libgbm-devel",
               "libglvnd-devel",
               "libinput-devel",
               "glib-devel",
@@ -298,6 +301,7 @@
               "nftables",
               "jq",
               "man-db",
+              "groff",
               "findutils",
               "grep",
               "brightnessctl",
@@ -312,7 +316,6 @@
             "desktop_defaults": [
               "adwaita-icon-theme",
               "noto-fonts-ttf",
-              "dejavu-fonts-ttf",
               "nerd-fonts-symbols-ttf",
               "chromium"
             ]
