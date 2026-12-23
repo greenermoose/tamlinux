@@ -906,3 +906,5 @@ Candidate 0.6.30: [source selection](work/history/0.6.30-candidate-selection.md)
 2026-12-22: Claude Code `2.1.356` (Claude Opus 5.6) updates the 0.8.10 pins in `components.lock`. [Record](work/W125-0810-pins).
 
 2026-12-22: Claude Code `2.1.356` (Claude Opus 5.6) pins the Gentoo icon font fix for 0.8.10. [Record](work/W126-0810-icon-font-pins).
+
+2026-12-22: Claude Code `2.1.357` (Claude Opus 5.6) pins `tam-bud` 0.98.5 for 0.8.10. [Record](work/W127-0810-tam-bud-0985).

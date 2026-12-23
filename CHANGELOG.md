@@ -14,7 +14,7 @@ as defined in [`VERSIONING.md`](VERSIONING.md).
 - Find the icon font in Gentoo's folder, so bar and terminal icons are drawn, and report the font if it is missing.
 - Drop `xdg-desktop-portal-gtk` from the Gentoo dependency groups; Tamlinux's own portal serves file selection.
 - Declare Gentoo Portage dependency groups in `dependencies.json`, keep `gentoo-openrc` at `planned` in `rootstocks.json`, and drop `mirror` from `tamlinux-chromium-bin` `RESTRICT` so Portage fetches from local `GENTOO_MIRRORS`.
-- Advance Gentoo-ready and 0.8.10-included component pins in `components.lock` (`libtam` `fc9adb1` / `0.32.3`, `tam-bud` `da3f1fc` / `0.98.4`, `tam-alot` `962ec07` / corpus `0.188.0`, `tam-edit` `f8f802a` / `1.3.4`, `tam-stem` `d147e90` / `0.3.15`, `tam-last` `4dd50b1` / `0.3.22`, `tam-atom` `7cd6960` / `0.6.6`, `tam-clam` `56c5835` / `0.4.14`, `tam-knox` `046c72b`, `tam-hide` `c102b02` / `0.3.7`, `tam-twig` `dba7c67` / `0.4.37`, `tam-ring` `cb0f839`). `tam-bud/source-build.json` names the same `tam-alot` revision.
+- Advance Gentoo-ready and 0.8.10-included component pins in `components.lock` (`libtam` `fc9adb1` / `0.32.3`, `tam-bud` `e7c50b8` / `0.98.5`, `tam-alot` `962ec07` / corpus `0.188.0`, `tam-edit` `f8f802a` / `1.3.4`, `tam-stem` `d147e90` / `0.3.15`, `tam-last` `4dd50b1` / `0.3.22`, `tam-atom` `7cd6960` / `0.6.6`, `tam-clam` `56c5835` / `0.4.14`, `tam-knox` `046c72b`, `tam-hide` `c102b02` / `0.3.7`, `tam-twig` `dba7c67` / `0.4.37`, `tam-ring` `cb0f839`). `tam-bud/source-build.json` names the same `tam-alot` revision.
 
 ## [0.8.9]
 
