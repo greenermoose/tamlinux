@@ -1,0 +1,29 @@
+W130 IBUS WITHOUT GTK ON ALPINE AND VOID
+
+Date: 2026-12-23
+AI harness: claude 2.1.357
+AI model: claude-sonnet-5-6
+
+GUIDANCE
+
+  Fred: "Do an available work slice that takes us toward Tamlinux
+  0.8.11."
+  Fred: "Start the plan"
+
+DONE
+
+  Added packaging/alpine/ibus.lua and packaging/void/ibus.lua. Each
+  takes the signed ibus and ibus-hangul packages and builds
+  ibus-tamlinux without GTK. In clean musl roots with no network,
+  altered input was refused, no GTK or Qt package or library was
+  installed, and the daemon selected Hangul with no display.
+
+FAILED
+
+  On Void the daemon exits as the desktop starts it, because libibus
+  lists the GTK emoji extension. No image, window or typing test.
+
+HANDOFF
+
+  Before the Void image can use IBus, the desktop session in tam-twig
+  must pass --emoji-extension=disable.

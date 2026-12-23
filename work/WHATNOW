@@ -1,8 +1,11 @@
 WHATNOW
 
-Updated: 2026-12-23, with W129
+Updated: 2026-12-23, with W130
 
 STATE
+
+  W130 on dev. packaging/alpine and packaging/void build IBus without
+  GTK. On Void the daemon also needs --emoji-extension=disable.
 
   W129. Fred reviewed P34 M12. 0.8.10 is in Test on Arch. Gentoo
   remains planned until the USB checks and removal proof are accepted.
