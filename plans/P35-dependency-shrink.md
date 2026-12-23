@@ -38,6 +38,8 @@ own code, close the gap in a repository we already have.
 - 2026-12-14, Fred: keep listing the packages that the rootstock seeds
   also guarantee (git, nftables, and bash, coreutils, glibc, systemd and
   file from `base`). `dependencies.json` records what our code needs.
+- 2026-12-23, Fred: add step 12a, our own copy of the mouse pointers in
+  place of the icon theme, before the gdk-pixbuf step and after 0.8.11.
 
 ## Audit (2026-12-14)
 
@@ -103,7 +105,7 @@ it anyway), pam, argon2 (keep crypto off our hands), ncurses (`tic`
 builds tam-last's terminfo), pipewire, wireplumber, libpipewire,
 xdg-desktop-portal, man-db (tam-bud runs `man -w` and groff), bash,
 coreutils, glibc, systemd, git, file, nftables, the fonts, the cursor
-theme and chromium.
+theme (until step 12a) and chromium.
 
 Drift found: `tam-bud/grow/arch-packages` and the `preflight.lua` table
 copy the list by hand. tam-twig's gdk-pixbuf is not declared.
@@ -159,6 +161,31 @@ copy the list by hand. tam-twig's gdk-pixbuf is not declared.
     D317).
 12. FileChooser in tam-twig's tamlinux portal backend, on tam-atom.
     Drops **xdg-desktop-portal-gtk**.
+
+**12a. Ship only the mouse pointers** (after 0.8.11, before step 13).
+Tamlinux uses the Adwaita icon theme only for its pointers; a source
+search on 2026-12-23 found no use of its icons.
+
+- Ship one copy of the Adwaita pointers for all rootstocks, under our own
+  theme name so the files do not clash with a distribution's Adwaita.
+  Keep the upstream credit and license (CC-BY-SA-3.0 or LGPL-3.0).
+- Change `cursor_theme` in tam-twig `src/desktop/session/tam-pane.lua`
+  and `XCURSOR_THEME` in `tam-pane-session` beside it.
+- Change Grow's pointer checks (`preflight.lua`, `verify.lua`), its Arch
+  package list and `dependencies.json`. Remove the early librsvg install
+  from `tam_rootstock/gentoo.lua`, which only keeps the theme from
+  choosing GTK 4.
+- Drops **adwaita-icon-theme** on Alpine, Void and Gentoo and
+  **adwaita-cursors** on Arch. **librsvg** goes with it on Void and
+  Gentoo. On Arch and Alpine gdk-pixbuf still brings it in through
+  glycin, so it stays until step 13.
+- Expect fewer packages, not much disk: the pointers are most of the
+  theme's size. SVG notification images will probably stop showing where
+  librsvg goes; check, and say so in the version notes.
+- Accept when a clean root of each rootstock lacks the dropped packages,
+  and the pointer looks right on the desktop, in Chromium and while
+  resizing windows.
+
 13. glib out of tam-twig: first replace gdk-pixbuf thumbnails with a
     libtam image decoder (stb_image), then port file by file onto
     libtam. Drops **glib2**.
