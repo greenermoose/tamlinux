@@ -1,0 +1,32 @@
+W128 PACKAGE TAMLINUX 0.8.10 SOURCE DELIVERY
+
+Date: 2026-12-22
+AI harness: Claude Code 2.1.357
+AI model: claude-opus-5-6
+
+GUIDANCE
+
+  Fred: "yes, package 0.8.10 and leave the pointer fix out"
+
+DONE
+
+  - Kept the W127 pins, with tam-pane at 0.8.47. The pointer fix is
+    tam-pane 0.8.50 and waits for a later candidate.
+  - Wrote notes/tamlinux-0.8.10.txt and updated CHANGELOG.md and
+    ROADMAP.md.
+  - gentoo-openrc stays planned in rootstocks.json. Fred has not
+    accepted the Gentoo install yet.
+  - Recorded deliveries/tamlinux-0.8.10.json, bound to the pin commit.
+
+VERIFIED
+
+  See W127 for the suites and the build at these pins.
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  Stage it with fred-stage package-test 0.8.10 on Fred's exact words.
+  Each privileged install step needs his approval.

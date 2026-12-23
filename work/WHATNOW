@@ -1,11 +1,14 @@
 WHATNOW
 
-Updated: 2026-12-22, with W127
+Updated: 2026-12-22, with W128
 
 STATE
 
+  W128 on dev. The 0.8.10 delivery is recorded for Test on Arch. The
+  tam-pane pointer fix (0.8.50) waits for a later candidate.
+
   W127 on dev. components.lock moves tam-bud to 0.98.5. Everything builds
-  on Arch and tam-bud's suites pass. No candidate is packaged.
+  on Arch and tam-bud's suites pass.
 
   W126 on dev. components.lock adds the Gentoo icon font fix (tam-atom
   0.6.6, tam-last 0.3.22, tam-bud 0.98.4). The fresh Gentoo VM

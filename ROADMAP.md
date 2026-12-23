@@ -3,8 +3,8 @@
 `tamlinux` is the Tamlinux workstation environment and desktop product
 repository, developed in public on branch `dev`.
 
-- **Current version:** Bear Swamp `0.8.9` (Test; `0.8.7` in Run) · latest release [Northern Torch `0.7.27`](https://github.com/greenermoose/tamlinux/releases/tag/v0.7.27)
-- **Progress:** M1–M10 are complete or in Test. The [0.8.9 delivery](deliveries/tamlinux-0.8.9.json) is in Test (Void with runit, `libtam-keymap`, `tam-pane 0.8.47`, `tam-atom 0.6.4`, `tam-bud 0.94.4`). The [0.8.8 delivery](deliveries/tamlinux-0.8.8.json) was tested previously, and [0.8.7](deliveries/tamlinux-0.8.7.json) remains in Run. Windows feasibility passed for M7. The Mac trial continues in [tam-zest](https://github.com/greenermoose/tam-zest).
+- **Current version:** Bear Swamp `0.8.10` candidate packaged (pending Test; `0.8.9` in Test; `0.8.7` in Run) · latest release [Northern Torch `0.7.27`](https://github.com/greenermoose/tamlinux/releases/tag/v0.7.27)
+- **Progress:** M1–M10 are complete or in Test. The [0.8.10 delivery](deliveries/tamlinux-0.8.10.json) is packaged for Test on Arch, while its Gentoo work (M11) continues. The [0.8.9 delivery](deliveries/tamlinux-0.8.9.json) is in Test (Void with runit, `libtam-keymap`, `tam-pane 0.8.47`, `tam-atom 0.6.4`, `tam-bud 0.94.4`). The [0.8.8 delivery](deliveries/tamlinux-0.8.8.json) was tested previously, and [0.8.7](deliveries/tamlinux-0.8.7.json) remains in Run. Windows feasibility passed for M7. The Mac trial continues in [tam-zest](https://github.com/greenermoose/tam-zest).
 - **Versioning:** Cultivars name minor workstation releases. Phase IDs
   follow milestone order and plan IDs are independent. See [VERSIONING.md](VERSIONING.md).
 
@@ -15,7 +15,7 @@ repository, developed in public on branch `dev`.
 | **PH01** | 0.4.8–0.5.12 | Standalone Tamlinux and the Blue Sparkler input and appearance baseline | [P32-early-releases.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P32-early-releases.md) | Done (2026-11-01) |
 | **PH02** | 0.6.42 | KBN WB dependable Arch/Hyprland baseline and locked source installs across the fleet | [P01-kbn-wb-baseline.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P01-kbn-wb-baseline.md) | Done (2026-11-27) |
 | **PH03** | 0.7.x | Northern Torch: native desktop, Arch dependency closure, fleet acceptance and Release | [P33-northern-torch.md](plans/P33-northern-torch.md) | Released at 0.7.27 |
-| **PH04** | 0.8.0–0.8.11 | Bear Swamp: guided installation across computers, a desktop demo for Windows, then macOS, Arch/Alpine/Void/Gentoo rootstocks, and a measured choice of the preferred Linux rootstock | [P34-bear-swamp.md](plans/P34-bear-swamp.md) | Active (`0.8.0`–`0.8.7` done, with `0.8.7` in Run; Alpine `0.8.8` tested; Void `0.8.9` in Test; Gentoo `0.8.10` and the rootstock comparison `0.8.11` planned) |
+| **PH04** | 0.8.0–0.8.11 | Bear Swamp: guided installation across computers, a desktop demo for Windows, then macOS, Arch/Alpine/Void/Gentoo rootstocks, and a measured choice of the preferred Linux rootstock | [P34-bear-swamp.md](plans/P34-bear-swamp.md) | Active (`0.8.0`–`0.8.7` done, with `0.8.7` in Run; Alpine `0.8.8` tested; Void `0.8.9` in Test; `0.8.10` packaged, with Gentoo in development; the rootstock comparison `0.8.11` planned) |
 | **PH05** | 0.9 | Newport Beauty: full Craftsbury Flats program set, session locking and voice | [0.9 Full program set, locking and voice](#09--full-program-set-locking-and-voice) | Planned |
 | **PH06** | 0.10 | Nash Pendula: GitLab migration, website and public beta announcement | [0.10 Migration, website and beta](#010--migration-website-and-beta) | Planned |
 | **PH07** | 1.0.0 | Craftsbury Flats: bug squash and public distribution | [1.0 Distribution](#10--distribution) | Planned |
@@ -97,7 +97,7 @@ accepted hardware stop leaves that computer unsupported.
 | **0.8.7** | M8 — Arch and Try Tamlinux integration candidate; final acceptance moved to 0.8.11 (D309, D317). | [In Run](deliveries/tamlinux-0.8.7.json) since 2026-12-19 |
 | **0.8.8** | M9 — Prove an Alpine Linux rootstock with OpenRC (D309). | Tested 2026-12-19 ([delivery](deliveries/tamlinux-0.8.8.json); `tam grow verify`, `tam start --check` 20/20, and desktop battery 7/7 passed on default workspace 9; [W106](work/W106-alpine-accepted); superseded in Test by 0.8.9) |
 | **0.8.9** | M10 — Prove a Void Linux rootstock with runit, and review the existing Windows WSLg trial. | Void accepted; [0.8.9 delivery](deliveries/tamlinux-0.8.9.json) in Test since 2026-12-21 (`tam grow verify`, `tam start --check` 20/20, and desktop battery 7/7 passed on packaged `tam-pane 0.8.47`) |
-| **0.8.10** | M11 — Prove a Gentoo Linux rootstock with OpenRC and binary packages, installed from a USB drive written with Gentoo's minimal installation CD (D317). | Planned |
+| **0.8.10** | M11 — Prove a Gentoo Linux rootstock with OpenRC and binary packages, installed from a USB drive written with Gentoo's minimal installation CD (D317). | In development. [0.8.10 delivery](deliveries/tamlinux-0.8.10.json) packaged for Arch, pending Test |
 | **0.8.11** | M12 — Install Arch, Alpine, Void and Gentoo on `slowhp` and `macpeggy`, measure cold start to login prompt, RAM used while running Tamlinux and faults found, and choose the preferred rootstock; then accept and Release the final candidate with separate stage decisions (D317). | Planned |
 
 <a id="09--full-program-set-locking-and-voice"></a>

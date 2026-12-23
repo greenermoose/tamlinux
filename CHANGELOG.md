@@ -6,15 +6,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
-## [0.8.10] (development)
+## [0.8.10]
 
 - The Gentoo base is glibc and declares Chromium from the temporary overlay again.
 
-- Development rehearsal for Bear Swamp on Gentoo Linux with OpenRC (not a recorded delivery or release).
+- Package Bear Swamp `0.8.10` (`deliveries/tamlinux-0.8.10.json`) for Test on Arch. Gentoo Linux with OpenRC is still in development.
+- `tam-twig` `0.4.37` serves desktop notifications with history and Do Not Disturb, draws the volume and brightness display, uses Menu as Compose and sends file dialogs to the Tamlinux portal. `tam-clam` `0.4.14` fixes Tab completion and shows key hints, which `tam-last` `0.3.22` draws in a footer row. `tam-edit` `1.3.4` fails a save that would substitute letters.
 - Find the icon font in Gentoo's folder, so bar and terminal icons are drawn, and report the font if it is missing.
 - Drop `xdg-desktop-portal-gtk` from the Gentoo dependency groups; Tamlinux's own portal serves file selection.
 - Declare Gentoo Portage dependency groups in `dependencies.json`, keep `gentoo-openrc` at `planned` in `rootstocks.json`, and drop `mirror` from `tamlinux-chromium-bin` `RESTRICT` so Portage fetches from local `GENTOO_MIRRORS`.
 - Advance Gentoo-ready and 0.8.10-included component pins in `components.lock` (`libtam` `fc9adb1` / `0.32.3`, `tam-bud` `e7c50b8` / `0.98.5`, `tam-alot` `962ec07` / corpus `0.188.0`, `tam-edit` `f8f802a` / `1.3.4`, `tam-stem` `d147e90` / `0.3.15`, `tam-last` `4dd50b1` / `0.3.22`, `tam-atom` `7cd6960` / `0.6.6`, `tam-clam` `56c5835` / `0.4.14`, `tam-knox` `046c72b`, `tam-hide` `c102b02` / `0.3.7`, `tam-twig` `dba7c67` / `0.4.37`, `tam-ring` `cb0f839`). `tam-bud/source-build.json` names the same `tam-alot` revision.
+- Other components, including `tam-pane` (`0.8.47`), remain at their `0.8.9` pins.
 
 ## [0.8.9]
 
