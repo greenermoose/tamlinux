@@ -1,0 +1,29 @@
+W132 CHROMIUM WITHOUT GTK ON ALPINE
+
+Date: 2026-12-23
+AI harness: claude
+AI model: claude-sonnet-5-6
+
+GUIDANCE
+
+  Fred: "Do an available work slice that takes us toward Tamlinux
+  0.8.11."
+  Fred: "Start the plan"
+
+DONE
+
+  Added packaging/alpine/chromium.lua (Plan 78 slice 31e). It takes the
+  signed chromium package and builds chromium-tamlinux without gtk4.0.
+  In alpine:3.25 with no network, altered input was refused, files,
+  links, modes and owners matched the signed package, and a clean root
+  held no GTK or Qt package or library. Changed toolkit requirements
+  and an install script were refused on made-up packages.
+
+FAILED
+
+  No image, boot, window, file picker or PDF test.
+
+HANDOFF
+
+  Row 31 builds this with the image's signing key and installs it in
+  place of chromium. Grow still asks for the GTK portal on Alpine.

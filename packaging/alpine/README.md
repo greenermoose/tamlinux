@@ -14,3 +14,22 @@ directory:
 The package conflicts with the stock two. It gets no security updates from
 Alpine: rebuild it for each `ibus` or `ibus-hangul` update. Keep builds
 local until redistribution terms have been reviewed.
+
+# Chromium without GTK on Alpine
+
+Alpine's `chromium` package requires `gtk4.0`. `chromium.lua` takes the signed
+`chromium` package and builds `chromium-tamlinux` without that one requirement.
+The files are unchanged, including the setuid `chrome-sandbox` helper.
+
+Build as for IBus above, in another empty directory:
+
+    lua5.5 /absolute/path/chromium.lua CHROMIUM.apk
+
+The key that signs the result must be trusted where the package is installed.
+Install `chromium-tamlinux` before running Grow, together with the matching
+`chromium-common`. The recipe stops if the signature is bad, if the toolkit
+requirements change or if the package gains an install script.
+
+The package gets no updates from Alpine: rebuild it for each `chromium`
+update. Its release number is Alpine's plus one. Keep builds local until
+redistribution terms have been reviewed.
