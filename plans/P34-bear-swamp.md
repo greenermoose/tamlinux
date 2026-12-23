@@ -40,11 +40,11 @@ Limine menu to choose. The drives are written from images built on
 | --- | --- | --- |
 | Cold start to login prompt | Five automatic restarts, timed by the computer from the start of the kernel to the text login prompt. Then one filmed cold start from the power button (machine fully off, on AC power), which also shows the firmware and Limine (D340). | Median and spread of the five, and the filmed time, in seconds |
 | RAM while running Tamlinux | `free -m` "used" after logging in to the Tamlinux desktop and idling 5 minutes with no applications open, plus the peak while `tam-desktop-test` runs. | MiB at idle and at peak |
-| Faults | Distinct problems found during installation and a fixed trial session (desktop test, terminal, Go menu, network, audio, suspend and shutdown), each with a bug or blocker entry. Accepted hardware limits are listed but not counted. | Count, with links |
+| Faults | Distinct problems found while building the images, during installation and in a fixed trial session (desktop test, terminal, Go menu, network, audio, suspend and shutdown), each with a bug or blocker entry. Accepted hardware limits are listed but not counted. | Count, with links |
 
 Keep firmware settings the same, record a boot ID for each run, and put the
-results in one comparison report. Each wipe needs Fred's approval and a
-rollback point (D156).
+results in one comparison report. Save unpublished work before each erase,
+which needs Fred's approval.
 
 ## Installing Gentoo
 
@@ -189,11 +189,13 @@ public product revision and component pins for the VM and hardware.
 
 ## M12 implementation
 
-**Fred approved this plan on 2026-12-23.** Building once on a fast computer
+**Fred approved this plan on 2026-12-23**, and its order and cuts later that
+day. Building once on a fast computer
 should save hours of small writes on older machines. Keep the independent
 Internet install working. Time the build, transfer, write, verification
 and first login separately for a local USB write and a network install.
-Reuse images only while their inputs match. Discovery and concurrent
+Time a long write to the comparison USB drive early, because the plan
+depends on it. Reuse images and passed checks while their inputs match. Discovery and concurrent
 installs can wait.
 
 1. **Sources.** Give `tam-bud` separate package and Git locations, including
@@ -225,19 +227,20 @@ installs can wait.
    Investigate the musl Void graphics crash in a visible window. Use the
    [Arch experiment](P38-native-arch-desktop.md) as a starting point.
    Its full input-engine and distribution programme remains separate.
+   Start one table of faults per rootstock with the first image.
 5. **Combine.** Boot each menu entry in a VM. Check the actual mounted
    root and boot paths. Update one kernel at a time and boot all four
    again. Exercise two distinct restores and reject duplicate identities.
    Cover the offline path in the Guide and plain bootstrap help. Preparing
    disks from the Arch, Alpine and Void ISOs and offering encryption in
    the installer are outside M12.
-6. **Compare and accept.** Rehearse Gentoo on the new USB and
-   close M11 before freezing the candidate. Rewrite with final images.
-   [Delivery records](../arch/cultivar-pinning-and-delivery.md) currently
-   name Arch. Prove how each installed manifest maps to the exact same
-   product and component commits while keeping its actual rootstock and
-   native package list. A mismatch blocks comparison. Repeat the offline
-   build and VM checks at those pins. Separate the eight physical results
+6. **Compare and accept.** Start all four images on the older MacBook
+   from the new USB and close M11 before freezing the candidate, so that
+   hardware faults are found while they are cheap to fix. Then rebuild
+   what changed and write the final images. Each install receipt records
+   the product and component commits; compare the four directly. A
+   mismatch blocks comparison. Measure the MacBook before its drive is
+   used to start the HP laptop. Separate the eight physical results
    from the installation route and fleet checks below. Record exceptions
    explicitly and leave the preferred rootstock to Fred.
 
