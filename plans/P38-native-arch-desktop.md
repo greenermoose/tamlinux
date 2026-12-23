@@ -1,8 +1,9 @@
 # P38 — A clean Arch desktop without GTK or Qt
 
-**Status** — In progress in Develop, 2026-12-19. Supporting plan for
-Bear Swamp. Clean installation and end-to-end acceptance are pending.
-No product version or distribution channel is assigned.
+**Status** — Active in Develop, updated 2026-12-23. Supporting plan for
+Bear Swamp. Clean GTK/Qt-free Chromium images now build across all four
+0.8.11 rootstocks (D341, D345); the wider Arch input-engine and
+distribution trials remain open. No distribution channel is assigned.
 
 ## Goal and scope
 
@@ -20,7 +21,8 @@ without a new language library.
 
 | Develop baseline | What has been checked |
 | --- | --- |
-| tamlinux c3b4dc2 | Repacked signed Arch Chromium 159.0.8154.58-1 and .112-1 locally. The first reached about:blank in an isolated library tree with sandboxing enabled. |
+| tamlinux `4ab1816` / `a9c6b1c` | Arch `chromium-tamlinux` recipe no longer requires `oo7`; Alpine and Void GTK-free Chromium, IBus, and `pwrite` sandbox recipes live in `packaging/`. Clean GTK/Qt-free Arch, Alpine, Void and Gentoo images passed 0.8.11 VM checks with renderer sandboxing enabled (unsandboxed graphics process on Mesa accepted for 0.8.11, D345). |
+| tamlinux `c3b4dc2` | Repacked signed Arch Chromium 159.0.8154.58-1 and .112-1 locally. The first reached about:blank in an isolated library tree with sandboxing enabled. |
 | ibus-tamlinux 1.5.35-1.1 | Built the subset with Hangul and inspected direct library dependencies. Live input is pending. |
 | tam-pane 0.8.44 and tam-twig 0.4.28 | Tested a composed character and ordinary key forwarding across processes. The picker built. Portal tests used a substitute picker. |
 | tam-bud 0.92.0 | Targeted Grow preflight and verification tests passed. |

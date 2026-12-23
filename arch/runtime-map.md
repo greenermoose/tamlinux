@@ -19,7 +19,8 @@ Conventions for every map in `arch/`:
 
 ```text
 ┌────────────────────────────────────────────────────────────┐
-│ ROOTSTOCK  Arch (systemd), Alpine (OpenRC) or Void (runit)  │
+│ ROOTSTOCK  Arch (systemd), Alpine/Gentoo (OpenRC) or       │
+│            Void (runit)                                    │
 │   kernel VT text login, logind or elogind, D-Bus, polkitd   │
 │   tam-hided (root, tam-hide): lock VT and passcode store    │
 └─────────────────────────────┬──────────────────────────────┘
@@ -134,7 +135,7 @@ itself on a private bus. The picture is otherwise the same.
 | tam-dock | tam-twig | tamlinux-dock.service via dock_start.lua | tam-pane | Wayland layer surfaces; `tam-pane msg` |
 | tam-ring-polkit | tam-ring | tam-ring-polkit.service | polkitd, tam-pane | system D-Bus; Wayland overlay |
 | tam-sleep-watch | tam-twig | tam-sleep-watch.service | tam-hide | runs the locker before sleep |
-| tam-crash-watch | tam-twig | tam-crash-watch.service | tam-dock | session D-Bus org.freedesktop.Notifications (tam-dock owns it) |
+| tam-crash-watch | tam-twig | tam-crash-watch.service | tam-dock | session D-Bus org.freedesktop.Notifications (tam-dock owns it from tam-twig 0.4.33 on dev) |
 | tam-hide | tam-hide | tam-pane on idle; tam-sleep-watch | tam-pane, tam-hided | ext-session-lock-v1; `/run/tam-hide/auth.sock` |
 | tam-hided | tam-hide | tam-hided.service (root) | tam-hide, login manager | auth.sock with SO_PEERCRED; sd-login |
 | tam-last | tam-last | Meta+Return | tam-pane, tam-clam | Wayland; pty |

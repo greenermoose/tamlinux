@@ -80,8 +80,10 @@ BUGS IN OTHER PROJECTS
 
 IN THIS REPOSITORY
 
-  B1-native-qt-launch-environment.md   native Qt launch environment defect
-  B2-test-install-replaces-background.md   install replacing chosen background
+  No open bugs. B1 (retired Quickshell Qt launch), B2 (retired 0.6
+  bundle/Python theme engine), and B3 (start CWD lookup, fixed after
+  start moved to tam-bud) were removed on 2026-12-23; Git keeps them.
+  Next free bug number: B4.
 
   Host investigations own physical/runtime evidence; this tracker owns
   software defects and source fixes. Do not duplicate a defect in two

@@ -33,8 +33,7 @@ own code, close the gap in a repository we already have.
 ## Decisions
 
 - 2026-12-14, Fred: do phases 1 and 2. Phase 3 stays future work,
-  tied to the Alpine, Void and Gentoo ports now planned in Bear Swamp
-  0.8.8 to 0.8.10 (D299, D309, D317).
+  waiting until after Bear Swamp's rootstock work (D299, D309, D317).
 - 2026-12-14, Fred: keep listing the packages that the rootstock seeds
   also guarantee (git, nftables, and bash, coreutils, glibc, systemd and
   file from `base`). `dependencies.json` records what our code needs.
@@ -99,13 +98,13 @@ Large work (phase 3, future):
 - **xdg-desktop-portal-gtk:** used only for FileChooser and as the
   portal `default=`.
 
-Kept, with good reason: binutils, gcc, make, pkgconf, luajit, mesa,
-libglvnd, libinput, wayland (libwayland-client in tam-twig; mesa needs
-it anyway), pam, argon2 (keep crypto off our hands), ncurses (`tic`
-builds tam-last's terminfo), pipewire, wireplumber, libpipewire,
-xdg-desktop-portal, man-db (tam-bud runs `man -w` and groff), bash,
-coreutils, glibc, systemd, git, file, nftables, the fonts, the cursor
-theme (until step 12a) and chromium.
+Kept, with good reason: binutils, gcc, make, pkgconf, lua (Lua 5.5;
+LuaJIT retired in 0.8.6), mesa, libglvnd, libinput, wayland
+(libwayland-client in tam-twig; mesa needs it anyway), pam, argon2
+(keep crypto off our hands), ncurses (`tic` builds tam-last's terminfo),
+pipewire, wireplumber, libpipewire, xdg-desktop-portal, man-db (tam-bud
+runs `man -w` and groff), bash, coreutils, glibc, systemd, git, file,
+nftables, the fonts, the cursor theme (until step 12a) and chromium.
 
 Drift found: `tam-bud/grow/arch-packages` and the `preflight.lua` table
 copy the list by hand. tam-twig's gdk-pixbuf is not declared.
@@ -152,7 +151,7 @@ copy the list by hand. tam-twig's gdk-pixbuf is not declared.
    Switch `tam-capture-screenshot`, `-text`, `-color` and `-region`.
    Drops **grim** and **slurp**.
 
-## Phase 3: future work, tied to Bear Swamp 0.8.8 to 0.8.10 (33 to about 28)
+## Phase 3: future work, after Bear Swamp 0.8.11 (33 to about 28)
 
 10. Native D-Bus transport in libtam on top of `tam_session_dbus.c`,
     keeping the `tam_dbus.h` API. Drops the **dbus** build library.
@@ -193,9 +192,10 @@ search on 2026-12-23 found no use of its icons.
     complex scripts. Delete dead `hyprctl | jq` code in
     `tam-launch-about`. Drops **jq**.
 
-Chromium depends on gtk3, so glib, cairo and pango stay installed while
-it is the default browser. Phase 3 is about our code's independence and
-the Bear Swamp rootstock ports, not disk space.
+Stock distro Chromium packages depend on GTK, which pulls glib, cairo and
+pango unless a GTK-free Chromium build is used (as in 0.8.11, D341, and
+[P38](P38-native-arch-desktop.md)). Phase 3 is about our own code's
+independence across rootstocks, not disk space.
 
 ## Related: tam-pane test retirement (D308)
 
@@ -247,4 +247,4 @@ deleted its in-process wlroots test servers and compat headers in
 
 ## Open points
 
-- None. Phase 3 waits for the Bear Swamp rootstock work (D309).
+- None. Phase 3 waits until after Bear Swamp 0.8.11 (D309, D317).

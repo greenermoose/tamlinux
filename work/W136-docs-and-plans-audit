@@ -1,0 +1,44 @@
+W136 PLANS AND DOCUMENTATION AUDIT
+
+Date: 2026-12-23
+AI harness: agy 1.6.3
+AI model: gemini-neon-high
+
+GUIDANCE
+
+  Fred: "Review the plans in both tamlinux and [redacted: private-repo].
+  Compare them against what actually has been done. Remove any outdated
+  sections or completed plans. When you are done, the documentation in
+  both repos should be accurate and contain nothing confusing or out of
+  date."
+
+  Fred approved removing P36 and bugs B1-B3 alongside the completed
+  plans P10, P21, and P33.
+
+DONE
+
+  - Removed completed plans P10-desktop-test-battery.md,
+    P21-source-install.md, P33-northern-torch.md, and
+    P36-try-tamlinux-apps.md (Git keeps them; ROADMAP.md links P33's
+    final revision).
+  - Removed obsolete/fixed bugs B1 (retired Quickshell Qt shell), B2
+    (retired 0.6 bundle/Python theme engine), and B3 (start CWD lookup,
+    fixed in tam-bud) and updated bugs/README-bugs (next free: B4).
+  - Updated plans/README-plans, P02 (added tam-moon), P03 (replaced P21
+    link and dropped Nix reference), P34 (condensed finished M10,
+    updated M11/M12 status, D344/D345, and open points), P35 (Lua 5.5
+    and GTK-free Chromium notes), P37, and P38.
+  - Updated ROADMAP.md (fixed 0.7.26/0.7.27 order, fixed PH08 summary
+    for D330, refreshed PH04 statuses), README, VERSIONING.md,
+    arch/cultivar-pinning-and-delivery.md, arch/delivery-map.md,
+    arch/runtime-map.md, and work/WHATNOW.
+  - Verified zero broken links and zero dangling references to removed
+    plans or bugs.
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  - Continue Bear Swamp 0.8.11 M12 image joining and comparison per P34.

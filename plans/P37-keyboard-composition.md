@@ -1,8 +1,9 @@
 # P37 — Centralize keyboard composition
 
-**Status** — Code done on `dev`, 2026-12-19. Fred's keyboard checks remain.
-Supporting plan for Bear Swamp. No product version assigned. Use these
-together, or later: libtam 0.31.1, tam-atom 0.6.3, tam-last 0.3.18,
+**Status** — Code done on `dev`, 2026-12-19; 0.8.10 pins already include
+newer revisions of every affected component. Fred's physical keyboard
+checks remain (also covered by [P40](P40-keyboard-actions.md) KT1).
+Minimum matching versions: libtam 0.31.1, tam-atom 0.6.3, tam-last 0.3.18,
 tam-twig 0.4.29, tam-keys 0.2.9, tam-math 0.1.3, tam-ring 0.4.2.
 
 ## Goal

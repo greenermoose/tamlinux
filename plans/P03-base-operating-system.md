@@ -17,13 +17,13 @@ not a universal age cutoff.
 ## Target
 
 The Arch workstation remains the working development system. Bear Swamp
-proves Alpine with OpenRC at 0.8.8, Void with runit at 0.8.9 and Gentoo with
-OpenRC at 0.8.10, and at 0.8.11 Fred chooses a preferred Linux rootstock from
-measurements on `slowhp` and `macpeggy` (D317). That choice may lead Fred to
-revise the milestones below. Tamlinux stays at four Linux rootstocks: Alpine,
-Arch, Gentoo and Void (D330). This phase pilots native **Void Linux**, which
-uses **runit** for init and service supervision and **Btrfs** as the preferred
-filesystem. Build on the
+proved Alpine with OpenRC at 0.8.8 and Void with runit at 0.8.9, proves
+Gentoo with OpenRC at 0.8.10, and at 0.8.11 Fred chooses a preferred Linux
+rootstock from measurements on `slowhp` and `macpeggy` (D317). That choice
+may lead Fred to revise the milestones below. Tamlinux stays at four Linux
+rootstocks: Alpine, Arch, Gentoo and Void (D330). This phase pilots native
+**Void Linux**, which uses **runit** for init and service supervision and
+**Btrfs** as the preferred filesystem. Build on the
 [guided installation](P34-bear-swamp.md) from 0.8.
 
 ## Milestones
@@ -92,9 +92,9 @@ better security or lower application memory consumption.
 Google Chrome and VS Code remain graphical workstation requirements. Test their
 actual supported execution paths. Proprietary NVIDIA drivers do not support
 musl; glibc-only software may require a compatibility environment whose costs
-must count in the measurements. Keep separate libc test roots/images, rather
-than replacing libc under an installed system. A musl host does not rebuild
-vendor binaries or glibc-based Nix packages against musl.
+must count in the measurements. keep separate libc test roots/images, rather than replacing libc under an
+installed system. A musl host does not rebuild glibc-only vendor binaries
+against musl.
 [Void musl compatibility](https://docs.voidlinux.org/installation/musl.html).
 
 ## Recovery and acceptance
@@ -122,5 +122,5 @@ failed kernel/userspace update. Test older BIOS hardware from the circa-2006
 validation cohort and modern UEFI hardware. Measure terminal-only and graphical profiles.
 The fallback decision follows this evidence, not a first configuration error.
 
-Use the [locked source-install plan](P21-source-install.md) for the
+Use the [delivery contract](../arch/cultivar-pinning-and-delivery.md) for the
 existing-distribution path. Native Void packaging serves the pilot base.

@@ -1,8 +1,15 @@
 WHATNOW
 
-Updated: 2026-12-23, with W134
+Updated: 2026-12-23, with W136
 
 STATE
+
+  W136 on dev. Audited plans and documentation across tamlinux: removed
+  completed plans (P10, P21, P33, P36) and obsolete/fixed bugs (B1-B3),
+  and reconciled P02, P03, P34, P35, P37, P38, ROADMAP, README,
+  VERSIONING, and arch/ maps with current Bear Swamp state.
+
+  W135 on dev. Alpine and Void ask for no GTK portal.
 
   W134 on dev. The Arch Chromium recipe no longer requires oo7. The
   Arch and Alpine images leave it out too.
@@ -112,19 +119,21 @@ STATE
   full desktop test passed.
 
   Northern Torch 0.7.27 remains the latest release. See P34 for Bear
-  Swamp progress, P36 for the desktop demo and W91 for terminal research.
-  Windows feasibility passed. The WSLg retest is recorded in P34.
-  The M1 trial closed at tam-zest 0.3.4 with four items for 0.8.11.
+  Swamp progress, tam-zest for the desktop demo and W91 for terminal
+  research. Windows feasibility passed and the WSLg retest passed in
+  0.8.9 (D320). The M1 trial closed at tam-zest 0.3.4; remaining Mac
+  items moved past 0.8 (D344).
 
 NEXT
 
-  1. Follow P34 M12. Check retained inputs first. Prove each package
-     set and the locked Git sources offline before building images.
+  1. Follow P34 M12: join the four built images (Gentoo, Arch, Alpine
+     and Void) offline in a VM, rehearse restore and help, start all
+     four on the comparison MacBook, and close M11 before freeze.
   2. Establish how to verify the same component pins on all four
      rootstocks. Current delivery records name Arch.
 
 WAITING FOR FRED
 
-  Normal-use feedback on 0.8.10 and the intermittent tam-view test.
-  The USB-Ethernet trial needs the adapter. Mac carries are in P03.
-  Future stage decisions and privileged steps need separate approval.
+  Normal-use feedback on 0.8.10. Future stage decisions and privileged
+  steps need separate approval. The USB-Ethernet adapter has arrived
+  and its direct-link trial runs in 0.8.11 (D344).

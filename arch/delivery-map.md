@@ -14,13 +14,13 @@ flowchart LR
     subgraph pins["tamlinux repo: records only"]
         lock["components.lock<br/>21 revisions"]
         deps["dependencies.json<br/>per-rootstock packages"]
-        roots["rootstocks.json<br/>Arch, Alpine, Void"]
+        roots["rootstocks.json<br/>Arch, Alpine, Void, Gentoo (planned)"]
         delivery["deliveries/tamlinux-V.json<br/>format-1 source-install"]
         notes["VERSION, CHANGELOG.md,<br/>notes/tamlinux-V.txt"]
     end
 
     clones["21 Git clones<br/>at the pinned commits"]
-    rootpm["rootstock package manager<br/>pacman, apk or xbps"]
+    rootpm["rootstock package manager<br/>pacman, apk, xbps or emerge"]
 
     subgraph grow["tam-bud: Grow"]
         preflight["grow-preflight<br/>check prerequisites"]
@@ -71,7 +71,7 @@ flowchart LR
 | Verify | installed version | `tam grow verify` result, desktop test battery | agent, then Fred plays |
 | Roll back | `active.json` | `current` points at the previous manifest; 0.7.27 anchor by digest | Fred, undo script |
 
-All three registered rootstocks are `supported` for Bear Swamp in
-`rootstocks.json`; every recorded delivery through 0.8.9 names
-`arch-systemd`. Future publishing (GitLab, tamlinux.org, AUR at 1.0)
-is dashed because it does not exist yet.
+Arch, Alpine and Void are `supported` for Bear Swamp in `rootstocks.json`,
+and Gentoo is `planned` pending M11 acceptance; every recorded delivery
+through 0.8.10 names `arch-systemd`. Future publishing (GitLab,
+tamlinux.org, AUR at 1.0) is dashed because it does not exist yet.

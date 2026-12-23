@@ -50,12 +50,12 @@ and making. Like the tamarack's needles, Tamlinux sheds old packages to make
 room for new so the project can continually improve.
 
 Northern Torch 0.7 was released at 0.7.27 on Arch Linux. Bear Swamp 0.8
-aims to make installation repeatable across computers, starting with
-existing PCs and Intel Macs. See <plans/P34-bear-swamp.md> for the planned
+makes installation repeatable across computers, starting with
+existing PCs and Intel Macs. See <plans/P34-bear-swamp.md> for the
 guided Make workflow from tam-bud, Internet and install-fest routes,
-offline troubleshooting, and <plans/P36-try-tamlinux-apps.md> for the
-Windows and macOS apps, built from source in tam-zest, that will make
-Tamlinux easy to try.
+offline troubleshooting, and <https://github.com/greenermoose/tam-zest>
+for the Windows and macOS apps, built from source, that make Tamlinux
+easy to try.
 The roadmap then sequences session locking and voice, additional rootstocks,
 GitLab migration, and distribution; see <ROADMAP.md> for the current order.
 Bear Swamp proves Arch, Alpine, Void and Gentoo rootstocks and chooses
@@ -76,19 +76,20 @@ inspired by the Omarchy user experience.
 
 CURRENT BASE AND HISTORY
 
-Northern Torch runs tam-pane and tam-dock on Arch Linux, with a text login
-and an optional graphical session. The current version is in <VERSION> and
-the changelog is in <CHANGELOG.md>.
+Tamlinux runs tam-pane and tam-dock on Arch Linux (with Alpine, Void and
+Gentoo added in Bear Swamp 0.8), with a text login and an optional
+graphical session. The current version is in <VERSION> and the changelog
+is in <CHANGELOG.md>.
 
 The <ROADMAP.md> lists project phases:
 
 1. PH01: Standalone Arch workstation (Blue Sparkler).
 2. PH02: Dependable Arch/Hyprland baseline and locked source installs.
-3. PH03: Hyprland retirement (Northern Torch).
+3. PH03: Hyprland retirement (Northern Torch, released at 0.7.27).
 4. PH04–PH06: Bear Swamp install breadth, Newport Beauty, and Nash Pendula.
 5. PH07–PH08: public distribution and other-rootstock proofs.
 
-The components under trial in Northern Torch include:
+Core desktop and terminal components include:
 
 - tam-pane, the Wayland compositor and window manager
   <https://github.com/greenermoose/tam-pane>
@@ -189,23 +190,26 @@ VALUES
 
 DESKTOP SHELL
 
-Northern Torch develops tam-pane as its Wayland compositor and tam-dock
-as its native bar, menu, and panels. tam-twig supplies tam-dock and the
-whole graphical session around it: the session launcher and user units,
-menus, the capture portal, and the clock, keyboard and monitor helpers
-(D303). tam-stem supplies the workstation commands and the console entry.
-See components.lock for the exact revisions.
+Tamlinux uses tam-pane as its Wayland compositor and tam-dock as its
+native bar, menu, and panels. tam-twig supplies tam-dock and the whole
+graphical session around it: the session launcher and user units, menus,
+the capture portal, and the clock, keyboard and monitor helpers (D303).
+tam-stem supplies the workstation commands and the console entry. See
+components.lock for the exact revisions.
 
 
 WHERE THINGS ARE
 
   arch/             architecture and cultivar delivery documents
   bugs/             defect records (B1, B2, ...)
-  deliveries/       one source-install delivery record per 0.7 candidate
+  deliveries/       one source-install delivery record per candidate
+                    (0.7.27 onward)
   ideas/            ideas from other projects
   keys/             keybinding pointer (tam-idol/keys/keybindings.md)
-  notes/            version notes for each 0.7 candidate, shown on the
+  notes/            version notes for each candidate, shown on the
                     desktop
+  packaging/        local rootstock packaging recipes (GTK-free Chromium,
+                    IBus, etc.)
   plans/            product development plans (P02, P03, ...)
   reviews/          implementation reviews (R1, ...)
   work/             WHATNOW, W<n> session records, ai-blame-standard.md
@@ -215,7 +219,7 @@ WHERE THINGS ARE
   dependencies.json rootstock packages each cultivar needs
   rootstocks.json   rootstocks and their status
   COPYRIGHT         copyright and license notices
-  CULTIVAR          current cultivar name (e.g. Northern Torch)
+  CULTIVAR          current cultivar name (e.g. Bear Swamp)
   LICENSE           GNU General Public License, version 3
   ROADMAP.md        version milestones
   UPSTREAM.md       upstream notes (no third-party code is carried here)
