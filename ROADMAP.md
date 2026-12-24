@@ -4,7 +4,7 @@
 repository, developed in public on branch `dev`.
 
 - **Current version:** Bear Swamp `0.8.10` in Test, `0.8.7` in Run · latest release [Northern Torch `0.7.27`](https://github.com/greenermoose/tamlinux/releases/tag/v0.7.27)
-- **Progress:** M1–M10 are complete. The [0.8.10 delivery](deliveries/tamlinux-0.8.10.json) is in Test on Arch, while M11's final Gentoo USB checks and removal proof finish in M12 before freeze. M12 images for Gentoo, Arch, Alpine and Void are built; joining and comparison follow. [0.8.7](deliveries/tamlinux-0.8.7.json) remains in Run (K89 closed under D344; Mac carries moved past 0.8). Remaining Mac app work continues in [tam-zest](https://github.com/greenermoose/tam-zest).
+- **Progress:** M1–M11 are complete. The [0.8.10 delivery](deliveries/tamlinux-0.8.10.json) is in Test on Arch; Gentoo with OpenRC was accepted on 2026-12-24. M12 images for Gentoo, Arch, Alpine and Void are built; joining and comparison follow. [0.8.7](deliveries/tamlinux-0.8.7.json) remains in Run (K89 closed under D344; Mac carries moved past 0.8). Remaining Mac app work continues in [tam-zest](https://github.com/greenermoose/tam-zest).
 - **Versioning:** Cultivars name minor workstation releases. Phase IDs
   follow milestone order and plan IDs are independent. See [VERSIONING.md](VERSIONING.md).
 
@@ -96,7 +96,7 @@ accepted hardware stop leaves that computer unsupported.
 | **0.8.7** | M8 — Arch and Try Tamlinux integration candidate; final acceptance moved to 0.8.11 (D309, D317). | [In Run](deliveries/tamlinux-0.8.7.json) since 2026-12-19; K89 closed 2026-12-23 (D344) |
 | **0.8.8** | M9 — Prove an Alpine Linux rootstock with OpenRC (D309). | Done (accepted 2026-12-19, [W106](work/W106-alpine-accepted); [delivery](deliveries/tamlinux-0.8.8.json) tested 2026-12-19, superseded) |
 | **0.8.9** | M10 — Prove a Void Linux rootstock with runit, and review the existing Windows WSLg trial. | Done (Void accepted 2026-12-21, Windows WSLg accepted 2026-12-20, D320; [delivery](deliveries/tamlinux-0.8.9.json) tested 2026-12-21) |
-| **0.8.10** | M11 — Prove a Gentoo Linux rootstock with OpenRC and binary packages, installed from a USB drive written with Gentoo's minimal installation CD (D317). | [In Test on Arch](deliveries/tamlinux-0.8.10.json). Gentoo steps 1–6 and initial USB Grow done; final USB checks, removal proof and acceptance finish in M12 before freeze |
+| **0.8.10** | M11 — Prove a Gentoo Linux rootstock with OpenRC and binary packages, installed from a USB drive written with Gentoo's minimal installation CD (D317). | [In Test on Arch](deliveries/tamlinux-0.8.10.json). Gentoo accepted 2026-12-24 |
 | **0.8.11** | M12 — Compare Arch, Alpine, Void and Gentoo on both machines, choose the preferred rootstock, then complete fleet acceptance and Release. | [Active](plans/P34-bear-swamp.md#m12-implementation): Gentoo, Arch, Alpine and Void images built; joining and comparison follow |
 
 <a id="09--full-program-set-locking-and-voice"></a>

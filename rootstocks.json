@@ -102,7 +102,7 @@
       "architectures": [
         "x86_64"
       ],
-      "status": "planned"
+      "status": "supported"
     }
   },
   "cultivars": {
@@ -112,7 +112,8 @@
       "rootstocks": [
         "arch-systemd",
         "alpine-openrc",
-        "void-runit"
+        "void-runit",
+        "gentoo-openrc"
       ]
     },
     "Northern Torch": {

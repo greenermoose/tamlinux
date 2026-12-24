@@ -1,7 +1,7 @@
 # P34 — Guided installation across computers
 
 - **Phase:** PH04
-- **Status:** Active. 0.8.7 is in Run and [0.8.10](../deliveries/tamlinux-0.8.10.json) is in Test on Arch. M11 awaits the final USB checks and removal proof before freeze. M12 images for Gentoo, Arch, Alpine and Void are built; joining and comparison follow.
+- **Status:** Active. 0.8.7 is in Run and [0.8.10](../deliveries/tamlinux-0.8.10.json) is in Test on Arch. M11 is done: Gentoo is a supported rootstock (accepted 2026-12-24). M12 images for Gentoo, Arch, Alpine and Void are built; joining and comparison follow.
 - **Versions:** 0.8.0 to 0.8.11 (final accepted candidate: 0.8.11; D317).
 
 ## Goal approved 2026-12-14
@@ -104,16 +104,16 @@ installation on working hardware.
 | **0.8.7** | M8 — Arch and Try Tamlinux integration | Complete the Arch and Try Tamlinux trials; final acceptance moved to 0.8.11 (D309, D317). | In Run since 2026-12-19. Closed 2026-12-23 (D344): unproved Arch source trials carried to 0.8.11, remaining Mac items past 0.8. |
 | **0.8.8** | M9 — Alpine rootstock | Prove a clean Alpine Linux install with OpenRC, `apk` ecosystem packages and offline help. | Done. Accepted 2026-12-19 on a clean HP 15 laptop from the Internet source ([W106](../work/W106-alpine-accepted)); delivery tested 2026-12-19, superseded. |
 | **0.8.9** | M10 — Void rootstock | Prove a clean Void Linux install with runit and `xbps`, and review the existing WSLg trial. | Done. Void accepted 2026-12-21 and Windows WSLg accepted 2026-12-20 (D320); [delivery 3689682](../deliveries/tamlinux-0.8.9.json) tested 2026-12-21 (desktop battery 7/7 on packaged `tam-pane 0.8.47`). |
-| **0.8.10** | M11 — Gentoo rootstock | Prove a clean Gentoo Linux install with OpenRC and binary packages, from a USB drive written with the minimal installation CD. | [In Test on Arch](../deliveries/tamlinux-0.8.10.json). Gentoo steps 1–6 and initial USB Grow done; final USB checks, VM removal proof and acceptance finish in [M12](#m12-implementation) before freeze. |
+| **0.8.10** | M11 — Gentoo rootstock | Prove a clean Gentoo Linux install with OpenRC and binary packages, from a USB drive written with the minimal installation CD. | [In Test on Arch](../deliveries/tamlinux-0.8.10.json). Done: accepted 2026-12-24. |
 | **0.8.11** | M12 — Preferred rootstock and acceptance | Measure the four Linux rootstocks on both comparison machines, let Fred choose the preferred one, then complete fleet acceptance and Release. | [Active](#m12-implementation): Gentoo, Arch, Alpine and Void images built; joining and comparison follow. |
 
 ## M10 implementation (Done)
 
 Completed in 0.8.9: Void with runit and XBPS passed the booted VM rehearsal, removal back to plain Void, and encrypted hardware installation (accepted 2026-12-21). Windows WSLg passed at `tam-zest 0.3.5` with disclosed limits (Windows intercepts `Meta+number`; fresh setup unmeasured; accepted 2026-12-20, D320). Native `xbps-src` packaging remains part of the later [base pilot](P03-base-operating-system.md).
 
-## M11 implementation (In progress — closing in M12)
+## M11 implementation (Done)
 
-Steps 1–6 (verified minimal ISO and OpenRC stage3, temporary Lua 5.5 ebuild, 2 GiB constrained component builds, `tam-bud` Portage detection and VDB guards, shared OpenRC session support, offline help, and strict mirror-only VM rehearsal with removal) and the initial `MacBook5,1` USB Grow are done. Remaining before the 0.8.11 freeze: verify sound, Wi-Fi (`b43` firmware) and icons after restart on the new USB drive, repeat the VM removal proof at matching pins, and record Fred's acceptance so `gentoo-openrc` moves from `planned` to `supported` in `rootstocks.json`.
+Completed 2026-12-24: the OpenRC and Portage rehearsal, the `MacBook5,1` USB Grow, sound, Wi-Fi and icons on the new USB drive, and a repeated VM removal proof passed. Fred accepted it, and `gentoo-openrc` is `supported` in `rootstocks.json`.
 
 ## M12 implementation
 
