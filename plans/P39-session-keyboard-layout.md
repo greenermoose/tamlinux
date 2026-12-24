@@ -1,6 +1,6 @@
 # P39 — Follow the session's keyboard layout in Ta
 
-**Status** — Planned as KB16 (libtam 0.34.0), KB18 (tam-atom 0.6.5) and
+**Status** — Planned as KB16 (libtam 0.34.0), KB18 (tam-atom, next free 0.6.x) and
 KB19 (tam-last 0.3.23) in [P40](P40-keyboard-actions.md#slice-order). No
 product version assigned.
 

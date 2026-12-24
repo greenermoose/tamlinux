@@ -136,7 +136,7 @@ are Fred's trials, and their status is kept here.
 | --- | --- | --- | --- | --- |
 | KB16 | libtam `plans/P10-keyboard-actions.md` | 0.34.0 | Read back the keymaps we write | none |
 | KB17 | libtam `plans/P10-keyboard-actions.md` | 0.35.0 | Let Compose produce whole strings | KB08 |
-| KB18 | tam-atom `plans/P09-one-stack.md` | 0.6.5 | Follow the session keyboard layout | KB16 |
+| KB18 | tam-atom `plans/P09-one-stack.md` | next free 0.6.x | Follow the session keyboard layout | KB16 |
 | KB19 | tam-last `plans/P08-keyboard-input.md` | 0.3.23 | Follow the session keyboard layout | KB16 |
 | KB20 | tam-twig `plans/P13-keyboard-input.md` | 0.4.37 | Follow layout changes and show pending keys | KB01, KB16, KB17 |
 
