@@ -135,7 +135,7 @@ are Fred's trials, and their status is kept here.
 | Slice | Repository and plan | Version | Work | Needs |
 | --- | --- | --- | --- | --- |
 | KB16 | libtam `plans/P10-keyboard-actions.md` | 0.34.0 | Read back the keymaps we write | none |
-| KB17 | libtam `plans/P10-keyboard-actions.md` | 0.37.0 | Let Compose produce whole strings | KB08 |
+| KB17 | libtam `plans/P10-keyboard-actions.md` | 0.38.0 | Let Compose produce whole strings | KB08 |
 | KB18 | tam-atom `plans/P09-one-stack.md` | next free 0.6.x | Follow the session keyboard layout | KB16 |
 | KB19 | tam-last `plans/P08-keyboard-input.md` | 0.3.26 | Follow the session keyboard layout | KB16 |
 | KB20 | tam-twig `plans/P13-keyboard-input.md` | 0.4.37 | Follow layout changes and show pending keys | KB01, KB16, KB17 |
@@ -147,7 +147,7 @@ are Fred's trials, and their status is kept here.
 
 | Slice | Repository and plan | Version | Work | Needs |
 | --- | --- | --- | --- | --- |
-| KB21 | libtam `plans/P10-keyboard-actions.md` | 0.38.0 | Match typed tokens and expand templates | KB08 |
+| KB21 | libtam `plans/P10-keyboard-actions.md` | 0.39.0 | Match typed tokens and expand templates | KB08 |
 | KB22 | tam-twig `plans/P13-keyboard-input.md` | 0.4.38 | Expand typed abbreviations | KB10, KB20, KB21 |
 | KB23 | tam-twig `plans/P13-keyboard-input.md` | 0.4.39 | Fill in template fields | KB22 |
 
