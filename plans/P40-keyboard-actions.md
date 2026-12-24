@@ -98,7 +98,7 @@ are Fred's trials, and their status is kept here.
 | --- | --- | --- | --- | --- |
 | KB04 | tam-pane `plans/P09-composer.md` | 0.9.0 | Insert text into the focused editor | KB03 |
 | KB05 | tam-last `plans/P08-keyboard-input.md` | 0.3.24 | Treat inserted multiline text as a paste | none |
-| KB06 | tam-twig `plans/P13-keyboard-input.md` | 0.4.35 | Deliver macros without the clipboard | KB02, KB04, KB05 |
+| KB06 | tam-twig `plans/P13-keyboard-input.md` | 0.4.46 | Deliver macros without the clipboard | KB02, KB04, KB05 |
 
 - **KT2**, Fred, todo, after KB06. Run a macro in an editor and confirm that
   the clipboard keeps its old text. Run a multiline macro at the tam-clam
