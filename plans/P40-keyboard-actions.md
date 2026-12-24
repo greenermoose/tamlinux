@@ -111,7 +111,7 @@ are Fred's trials, and their status is kept here.
 | KB07 | tam-idol `plans/P05-keyboard-actions.md` | 1.9.0 | Specify actions and their file format | none |
 | KB08 | libtam `plans/P10-keyboard-actions.md` | 0.35.0 | Parse, check and write action files | KB07 |
 | KB09 | tam-pane `plans/P09-composer.md` | 0.9.1 | Load action files and run by ID | KB04, KB08 |
-| KB10 | tam-twig `plans/P13-keyboard-input.md` | 0.4.36 | Rewrite tam-macro in C and add import | KB06, KB08, KB09 |
+| KB10 | tam-twig `plans/P13-keyboard-input.md` | 0.4.47 | Rewrite tam-macro in C and add import | KB06, KB08, KB09 |
 | KB11 | tam-keys `plans/P03-app-keymaps-and-rebinding.md` | 0.3.0 | Search and edit actions in one place | KB08, KB10 |
 
 - **KT3**, Fred, todo, after KB11. Preview the import of your macros, accept
