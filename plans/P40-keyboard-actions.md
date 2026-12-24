@@ -97,7 +97,7 @@ are Fred's trials, and their status is kept here.
 | Slice | Repository and plan | Version | Work | Needs |
 | --- | --- | --- | --- | --- |
 | KB04 | tam-pane `plans/P09-composer.md` | 0.9.0 | Insert text into the focused editor | KB03 |
-| KB05 | tam-last `plans/P08-keyboard-input.md` | 0.3.22 | Treat inserted multiline text as a paste | none |
+| KB05 | tam-last `plans/P08-keyboard-input.md` | 0.3.24 | Treat inserted multiline text as a paste | none |
 | KB06 | tam-twig `plans/P13-keyboard-input.md` | 0.4.35 | Deliver macros without the clipboard | KB02, KB04, KB05 |
 
 - **KT2**, Fred, todo, after KB06. Run a macro in an editor and confirm that
@@ -137,7 +137,7 @@ are Fred's trials, and their status is kept here.
 | KB16 | libtam `plans/P10-keyboard-actions.md` | 0.34.0 | Read back the keymaps we write | none |
 | KB17 | libtam `plans/P10-keyboard-actions.md` | 0.36.0 | Let Compose produce whole strings | KB08 |
 | KB18 | tam-atom `plans/P09-one-stack.md` | next free 0.6.x | Follow the session keyboard layout | KB16 |
-| KB19 | tam-last `plans/P08-keyboard-input.md` | 0.3.23 | Follow the session keyboard layout | KB16 |
+| KB19 | tam-last `plans/P08-keyboard-input.md` | 0.3.25 | Follow the session keyboard layout | KB16 |
 | KB20 | tam-twig `plans/P13-keyboard-input.md` | 0.4.37 | Follow layout changes and show pending keys | KB01, KB16, KB17 |
 
 - **KT5**, Fred, todo, after KB18, KB19, KB20. Switch between two layouts
