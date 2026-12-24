@@ -85,8 +85,8 @@ are Fred's trials, and their status is kept here.
 | Slice | Repository and plan | Version | Work | Needs |
 | --- | --- | --- | --- | --- |
 | KB01 | tam-twig `plans/P13-keyboard-input.md` | 0.4.44 | Use Menu as Compose everywhere | none |
-| KB02 | tam-twig `plans/P13-keyboard-input.md` | 0.4.34 | Remove Hyprland from tam-macro | none |
-| KB03 | tam-pane `plans/P09-composer.md` | 0.8.48 | Run the same macro by held, built and menu chord | none |
+| KB02 | tam-twig `plans/P13-keyboard-input.md` | 0.4.45 | Remove Hyprland from tam-macro | none |
+| KB03 | tam-pane `plans/P09-composer.md` | 0.8.55 | Run the same macro by held, built and menu chord | none |
 
 - **KT1**, Fred, todo, after KB01, KB02, KB03. Type é from Caps in
   Chromium, a Ta entry and tam-last. Run one macro held, built and from the
