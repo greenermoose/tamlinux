@@ -121,7 +121,8 @@ Steps 1–6 (verified minimal ISO and OpenRC stage3, temporary Lua 5.5 ebuild, 2
 day. Building once on a fast computer
 should save hours of small writes on older machines. Keep the independent
 Internet install working. Time the build, transfer, write, verification
-and first login separately for a local USB write and a network install.
+and first login separately for a local USB write and an install from that
+USB to an internal drive.
 Time a long write to the comparison USB drive early, because the plan
 depends on it. Reuse images and passed checks while their inputs match. Discovery and concurrent
 installs can wait.
@@ -169,8 +170,11 @@ installs can wait.
    hardware faults are found while they are cheap to fix. Then rebuild
    what changed and write the final images. Each install receipt records
    the product and component commits; compare the four directly. A
-   mismatch blocks comparison. Measure the MacBook before its drive is
-   used to start the HP laptop. Separate the eight physical results
+   mismatch blocks comparison. Copy the final image files onto the
+   MacBook's USB drive and measure the MacBook first. Then start the HP
+   laptop from that drive and install the images to its internal drive,
+   with no network. Its own system cannot do this, because it runs from
+   the drive being erased. A network install is the fallback. Separate the eight physical results
    from the installation route and fleet checks below. Record exceptions
    explicitly and leave the preferred rootstock to Fred.
 
