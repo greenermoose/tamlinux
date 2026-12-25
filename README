@@ -54,8 +54,7 @@ makes installation repeatable across computers, starting with
 existing PCs and Intel Macs. See <plans/P34-bear-swamp.md> for the
 guided Make workflow from tam-bud, Internet and install-fest routes,
 offline troubleshooting, and <https://github.com/greenermoose/tam-zest>
-for the Windows and macOS apps, built from source, that make Tamlinux
-easy to try.
+for the browser demo that lets people on Windows and macOS try Tamlinux.
 The roadmap then sequences session locking and voice, additional rootstocks,
 GitLab migration, and distribution; see <ROADMAP.md> for the current order.
 Bear Swamp proves Arch, Alpine, Void and Gentoo rootstocks and chooses

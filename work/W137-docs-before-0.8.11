@@ -1,0 +1,35 @@
+W137 DOCUMENTATION BEFORE 0.8.11
+
+Date: 2026-12-25
+AI harness: Claude Code 2.1.358
+AI model: claude-opus-5-6
+
+GUIDANCE
+
+  Fred: "Review all the repos and all the plans. Update anything in the
+  docs that is out of date. Tell me which versions of which programs
+  should be included in 0.8.11, and what should be the focus of 0.8.12."
+
+DONE
+
+  - P40 and P39: KB01 to KB25 are done on dev; KB26 to KB29 and Fred's
+    trials remain.
+  - P34 and ROADMAP: the four images are joined and were tried on the
+    older MacBook. Fred chose Alpine (D350). Windows and macOS use the
+    browser demo (D347).
+  - README: tam-zest is a browser demo. Repo map: two new libtam
+    archives, and tam-balm as a repository that is not pinned.
+  - The component repositories got matching corrections to their version
+    lines and plan status.
+
+CHECKED, NOTHING PINNED
+
+  The dev heads of all 21 components were built together by Grow on Arch
+  and in Alpine and Void (musl) containers without network. tam-alot
+  stayed at 962ec07. Every component suite passed on Arch; tam-bud and
+  tam-twig each failed once under load and passed alone.
+
+NOT CHECKED
+
+  Gentoo. Nothing was installed, and no desktop was started from these
+  builds.

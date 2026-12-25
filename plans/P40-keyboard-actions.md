@@ -1,7 +1,8 @@
 # P40 — Define a keyboard action once and find it several ways
 
-**Status** — Planned, with component versions, 2026-12-21. Side work: no
-Tamlinux release waits for it. Next: KB01, KB02 and KB03, in any order.
+**Status** — In progress. KB01 to KB25 are done on `dev` (2026-12-24). KB26
+to KB29 remain; KB27 and KB28 can start. None of Fred's trials KT1 to KT6
+has a recorded result. Side work: no Tamlinux release waits for it.
 
 ## Goal
 
@@ -136,7 +137,7 @@ are Fred's trials, and their status is kept here.
 | --- | --- | --- | --- | --- |
 | KB16 | libtam `plans/P10-keyboard-actions.md` | 0.34.0 | Read back the keymaps we write | none |
 | KB17 | libtam `plans/P10-keyboard-actions.md` | 0.38.0 | Let Compose produce whole strings | KB08 |
-| KB18 | tam-atom `plans/P09-one-stack.md` | next free 0.6.x | Follow the session keyboard layout | KB16 |
+| KB18 | tam-atom `plans/P09-one-stack.md` | 0.6.11 | Follow the session keyboard layout | KB16 |
 | KB19 | tam-last `plans/P08-keyboard-input.md` | 0.3.26 | Follow the session keyboard layout | KB16 |
 | KB20 | tam-twig `plans/P13-keyboard-input.md` | 0.4.48 | Follow layout changes and show pending keys | KB01, KB16, KB17 |
 
@@ -165,9 +166,8 @@ are Fred's trials, and their status is kept here.
 | KB28 | tam-bud `plans/P04-keyboard-builds.md` | set when it lands | Check the keyboard libraries in builds | KB10, KB20 |
 | KB29 | tam-alot `plans/P15-accessibility-input-locale.md` | set when it lands | Teach the keyboard lesson | KB13, KB15, KB22, KT4 |
 
-KB01 to KB05, KB07 and KB16 can start at once. A trial does not hold back
-later agent slices, except that KB29 waits for KT4. tam-clif, tam-bud and
-tam-alot carry on with their own work until their keyboard slice is ready.
+KB27 and KB28 can start at once. KB26 waits for tam-clif's own 0.6.0. A trial
+does not hold back later agent slices, except that KB29 waits for KT4.
 
 ## Dependencies and risks
 

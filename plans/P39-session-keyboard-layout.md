@@ -1,8 +1,8 @@
 # P39 — Follow the session's keyboard layout in Ta
 
-**Status** — Planned as KB16 (libtam 0.34.0), KB18 (tam-atom, next free 0.6.x) and
-KB19 (tam-last 0.3.23) in [P40](P40-keyboard-actions.md#slice-order). No
-product version assigned.
+**Status** — Built on `dev`: KB16 (libtam 0.34.0), KB18 (tam-atom 0.6.11) and
+KB19 (tam-last 0.3.26) in [P40](P40-keyboard-actions.md#slice-order). Fred's
+layout-switching trial (KT5) is open. No product version assigned.
 
 ## Goal
 

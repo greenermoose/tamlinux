@@ -88,7 +88,7 @@ full per-rootstock list is `dependencies.json`.
 
 | # | Repo | Layer | What it is | Installs | Builds on (Tamlinux) |
 |---|---|---|---|---|---|
-| 1 | libtam | foundation | C foundation library for packages, daemons and utilities | libtam plus libtam-dbus, -display, -display-session, -keymap, -kms, -portal, -render, -session, -wire; Lua modules | none |
+| 1 | libtam | foundation | C foundation library for packages, daemons and utilities | libtam plus libtam-actions, -dbus, -display, -display-session, -keymap, -kms, -portal, -render, -session, -vte, -wire; Lua modules | none |
 | 2 | tam-moon | foundation | x86-64 JIT and FFI for Lua 5.5.1; runs the same scripts as `lua` | tam-moon | none |
 | 3 | tam-bud | delivery | tam command, Guide Volume 0, Grow scion engine | tam, Guide | libtam (static bootstrap without it); tam-moon optional |
 | 4 | tam-alot | delivery | Guide Volume 1 and curated tldr pages | corpus, built through tam-bud | tam-bud; tam-moon optional |
@@ -114,6 +114,9 @@ full per-rootstock list is `dependencies.json`.
 
 - **tam-idol**: the repository standard every README cites ("Follows
   the tam-idol 1.8.1 standard"). No program in it.
+- **tam-balm**: a full-screen text console that draws on the display
+  itself, without a graphical desktop. In development; no Tamlinux
+  version includes it yet.
 - **tam-zest**: runs Tamlinux in a web browser, from a web server on the
   visitor's own computer, so people can try it on Windows and macOS
   (D347); not pinned in `components.lock`.

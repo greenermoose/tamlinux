@@ -1,8 +1,12 @@
 WHATNOW
 
-Updated: 2026-12-23, with W136
+Updated: 2026-12-24, with W137
 
 STATE
+
+  W137 (documents only). Brought P34, P39, P40, ROADMAP, README and the
+  repo map up to date before 0.8.11 is packaged. components.lock still
+  has the 0.8.10 pins.
 
   W136 on dev. Audited plans and documentation across tamlinux: removed
   completed plans (P10, P21, P33, P36) and obsolete/fixed bugs (B1-B3),
@@ -126,9 +130,9 @@ STATE
 
 NEXT
 
-  1. Follow P34 M12: join the four built images (Gentoo, Arch, Alpine
-     and Void) offline in a VM, rehearse restore and help, start all
-     four on the comparison MacBook, and close M11 before freeze.
+  1. Follow P34 M12. The four images are joined and started on the
+     comparison MacBook, and M11 is closed. Package and Test of 0.8.11
+     come next, on Fred's words. Then build the final images.
   2. Establish how to verify the same component pins on all four
      rootstocks. Current delivery records name Arch.
 
