@@ -34,7 +34,10 @@ rootstock. He chose Alpine on 2026-12-24 (D350), and the measurements below
 are still to be made. Install all four on one drive in each of `slowhp` and
 `macpeggy`, the two weakest machines, with the same Tamlinux delivery and a
 Limine menu to choose. The drives are written from images built on
-`bosgame`, and use one unencrypted Btrfs file system (D340). Then measure:
+`bosgame`, and each holds one Btrfs file system for all four. On `macpeggy`
+it is not encrypted (D340). On `slowhp` it is: one passphrase at each start
+opens it, and its boot partition is not encrypted (D352). Compare times
+between the two with that in mind. Then measure:
 
 | Measure | Method | Report |
 | --- | --- | --- |
@@ -143,8 +146,9 @@ installs can wait.
    Check room before building and before writing.
 3. **Restore.** Preview the target and refuse an in-use or changed drive.
    On explicit confirmation create a FAT boot partition with Limine and
-   separate kernel directories, then one unencrypted Btrfs file system
-   with four root subvolumes and separate shared swap. Assign fresh disk
+   separate kernel directories, then one Btrfs file system with four root
+   subvolumes and separate shared swap. Encrypt it when asked to; `slowhp`
+   is encrypted and `macpeggy` is not (D352). Assign fresh disk
    identifiers and configure each installed system before enabling access.
    Match its root subvolume in the menu and mount table. Keep the installer
    usable after failure. Rehearse an interrupted transfer and retry.
@@ -165,8 +169,8 @@ installs can wait.
    root and boot paths. Update one kernel at a time and boot all four
    again. Exercise two distinct restores and reject duplicate identities.
    Cover the offline path in the Guide and plain bootstrap help. Preparing
-   disks from the Arch, Alpine and Void ISOs and offering encryption in
-   the installer are outside M12.
+   disks from the Arch, Alpine and Void ISOs, and offering encryption
+   there, are outside M12. Restoring an image can encrypt the drive (D352).
 6. **Compare and accept.** Start all four images on the older MacBook
    from the new USB and close M11 before freezing the candidate, so that
    hardware faults are found while they are cheap to fix. Then rebuild
