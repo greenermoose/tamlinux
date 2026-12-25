@@ -15,7 +15,7 @@ repository, developed in public on branch `dev`.
 | **PH01** | 0.4.8–0.5.12 | Standalone Tamlinux and the Blue Sparkler input and appearance baseline | [P32-early-releases.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P32-early-releases.md) | Done (2026-11-01) |
 | **PH02** | 0.6.42 | KBN WB dependable Arch/Hyprland baseline and locked source installs across the fleet | [P01-kbn-wb-baseline.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P01-kbn-wb-baseline.md) | Done (2026-11-27) |
 | **PH03** | 0.7.x | Northern Torch: native desktop, Arch dependency closure, fleet acceptance and Release | [P33-northern-torch.md](https://github.com/greenermoose/tamlinux/blob/a9c6b1ce314ebaf456d32790a0b221876cac638f/plans/P33-northern-torch.md) | Done (Released at 0.7.27, 2026-12-13) |
-| **PH04** | 0.8.0–0.8.11 | Bear Swamp: guided installation across computers, a desktop demo for Windows, then macOS, Arch/Alpine/Void/Gentoo rootstocks, and a measured choice of the preferred Linux rootstock | [P34-bear-swamp.md](plans/P34-bear-swamp.md) | Active (`0.8.0`–`0.8.9` done; `0.8.7` in Run; `0.8.10` in Test on Arch; `0.8.11` packaged for Test on Arch, pending Test) |
+| **PH04** | 0.8.0–0.8.12 | Bear Swamp: guided installation across computers, a desktop demo for Windows, then macOS, Arch/Alpine/Void/Gentoo rootstocks, and a measured choice of the preferred Linux rootstock | [P34-bear-swamp.md](plans/P34-bear-swamp.md) | Active (`0.8.0`–`0.8.9` done; `0.8.7` in Run; `0.8.10` in Test on Arch; `0.8.11` packaged for Test on Arch, pending Test) |
 | **PH05** | 0.9 | Newport Beauty: full Craftsbury Flats program set, session locking and voice | [0.9 Full program set, locking and voice](#09--full-program-set-locking-and-voice) | Planned |
 | **PH06** | 0.10 | Nash Pendula: GitLab migration, website and public beta announcement | [0.10 Migration, website and beta](#010--migration-website-and-beta) | Planned |
 | **PH07** | 1.0.0 | Craftsbury Flats: bug squash and public distribution | [1.0 Distribution](#10--distribution) | Planned |
@@ -73,7 +73,7 @@ repository, developed in public on branch `dev`.
 
 <a id="08--install-breadth"></a>
 
-### Phase PH04: Bear Swamp install breadth (0.8.0–0.8.11) — [P34-bear-swamp.md](plans/P34-bear-swamp.md)
+### Phase PH04: Bear Swamp install breadth (0.8.0–0.8.12) — [P34-bear-swamp.md](plans/P34-bear-swamp.md)
 
 Grow from Arch with a minimal bud. Support independent Internet installs
 and install fests with a local connection or removable media. Verify on
@@ -97,7 +97,8 @@ accepted hardware stop leaves that computer unsupported.
 | **0.8.8** | M9 — Prove an Alpine Linux rootstock with OpenRC (D309). | Done (accepted 2026-12-19, [W106](work/W106-alpine-accepted); [delivery](deliveries/tamlinux-0.8.8.json) tested 2026-12-19, superseded) |
 | **0.8.9** | M10 — Prove a Void Linux rootstock with runit, and review the existing Windows WSLg trial. | Done (Void accepted 2026-12-21, Windows WSLg accepted 2026-12-20, D320; [delivery](deliveries/tamlinux-0.8.9.json) tested 2026-12-21) |
 | **0.8.10** | M11 — Prove a Gentoo Linux rootstock with OpenRC and binary packages, installed from a USB drive written with Gentoo's minimal installation CD (D317). | [In Test on Arch](deliveries/tamlinux-0.8.10.json). Gentoo accepted 2026-12-24 |
-| **0.8.11** | M12 — Compare Arch, Alpine, Void and Gentoo on both machines, choose the preferred rootstock, then complete fleet acceptance and Release. | [Active](plans/P34-bear-swamp.md#m12-implementation): Gentoo, Arch, Alpine and Void images built, joined and tried on the older MacBook; Package and Test, final images and measurements follow |
+| **0.8.11** | M12 — Compare Arch, Alpine, Void and Gentoo on both machines, choose the preferred rootstock, then complete fleet acceptance and Release. | [Active](plans/P34-bear-swamp.md#m12-implementation): Gentoo, Arch, Alpine and Void images built, joined and tried on the older MacBook; in Test on Arch since 2026-12-25 |
+| **0.8.12** | M12 — Fix the faults found in 0.8.11, then the final images, measurements, fleet acceptance and Release (D351). | Collecting faults |
 
 <a id="09--full-program-set-locking-and-voice"></a>
 

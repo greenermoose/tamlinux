@@ -1,8 +1,8 @@
 # P34 — Guided installation across computers
 
 - **Phase:** PH04
-- **Status:** Active. 0.8.7 is in Run and [0.8.10](../deliveries/tamlinux-0.8.10.json) is in Test on Arch. M11 is done: Gentoo is a supported rootstock (accepted 2026-12-24). M12 images for Gentoo, Arch, Alpine and Void are built, joined on one USB drive and tried on the older MacBook. Fred chose Alpine as the recommended rootstock on 2026-12-24, ahead of the final measurements. Package and Test come next.
-- **Versions:** 0.8.0 to 0.8.11 (final accepted candidate: 0.8.11; D317).
+- **Status:** Active. 0.8.7 is in Run and [0.8.10](../deliveries/tamlinux-0.8.10.json) is in Test on Arch. M11 is done: Gentoo is a supported rootstock (accepted 2026-12-24). M12 images for Gentoo, Arch, Alpine and Void are built, joined on one USB drive and tried on the older MacBook. Fred chose Alpine as the recommended rootstock on 2026-12-24, ahead of the final measurements. 0.8.11 is in Test on Arch; its faults are being fixed for 0.8.12.
+- **Versions:** 0.8.0 to 0.8.12 (final accepted candidate: 0.8.12; D317, D351).
 
 ## Goal approved 2026-12-14
 
@@ -106,7 +106,8 @@ installation on working hardware.
 | **0.8.8** | M9 — Alpine rootstock | Prove a clean Alpine Linux install with OpenRC, `apk` ecosystem packages and offline help. | Done. Accepted 2026-12-19 on a clean HP 15 laptop from the Internet source ([W106](../work/W106-alpine-accepted)); delivery tested 2026-12-19, superseded. |
 | **0.8.9** | M10 — Void rootstock | Prove a clean Void Linux install with runit and `xbps`, and review the existing WSLg trial. | Done. Void accepted 2026-12-21 and Windows WSLg accepted 2026-12-20 (D320); [delivery 3689682](../deliveries/tamlinux-0.8.9.json) tested 2026-12-21 (desktop battery 7/7 on packaged `tam-pane 0.8.47`). |
 | **0.8.10** | M11 — Gentoo rootstock | Prove a clean Gentoo Linux install with OpenRC and binary packages, from a USB drive written with the minimal installation CD. | [In Test on Arch](../deliveries/tamlinux-0.8.10.json). Done: accepted 2026-12-24. |
-| **0.8.11** | M12 — Preferred rootstock and acceptance | Measure the four Linux rootstocks on both comparison machines, let Fred choose the preferred one, then complete fleet acceptance and Release. | [Active](#m12-implementation): Gentoo, Arch, Alpine and Void images built, joined and tried on the older MacBook; Package and Test, final images and measurements follow. |
+| **0.8.11** | M12 — Preferred rootstock and acceptance | Measure the four Linux rootstocks on both comparison machines, let Fred choose the preferred one, then complete fleet acceptance and Release. | [Active](#m12-implementation): Gentoo, Arch, Alpine and Void images built, joined and tried on the older MacBook. In Test on Arch since 2026-12-25. |
+| **0.8.12** | M12 — Fixes and acceptance | Fix the faults found in 0.8.11, then make the final images, measure them, and complete fleet acceptance and Release (D351). | Collecting faults. |
 
 ## M10 implementation (Done)
 
