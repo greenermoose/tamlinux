@@ -1,8 +1,8 @@
 # P40 — Define a keyboard action once and find it several ways
 
 **Status** — In progress. KB01 to KB25 are done on `dev` (2026-12-24). KB26
-to KB29 remain; KB27, KB28 and KB29 can start. Fred's trials KT3 and KT4
-passed (2026-12-25); KT1 is partial (composer menu deferred); KT2, KT5 and
+to KB29 remain; KB27, KB28 and KB29 can start. Fred's trials KT3, KT4 and KT5
+passed (2026-12-25); KT1 is partial (composer menu deferred); KT2 and
 KT6 are open. Side work: no Tamlinux release waits for it.
 
 ## Goal
@@ -146,8 +146,11 @@ are Fred's trials, and their status is kept here.
 | KB19 | tam-last `plans/P08-keyboard-input.md` | 0.3.26 | Follow the session keyboard layout | KB16 |
 | KB20 | tam-twig `plans/P13-keyboard-input.md` | 0.4.48 | Follow layout changes and show pending keys | KB01, KB16, KB17 |
 
-- **KT5**, Fred, todo, after KB18, KB19, KB20. Switch between two layouts
-  while typing in three programs.
+- **KT5**, Fred, done 2026-12-25 on Tamlinux 0.8.11 (`libtam` 0.43.4,
+  `tam-atom` 0.6.20, `tam-last` 0.3.27, `tam-twig` 0.4.50, `tam-pane` 0.9.2),
+  after KB18, KB19, KB20. Switched between `us` and `de` while typing in
+  `tam-last`, a Ta window and Chromium; `tam-input` stayed running across
+  live keymap reloads. Alt+Shift closes the Caps composer, which Fred accepted.
 
 ### Milestone 6 — Typed text
 

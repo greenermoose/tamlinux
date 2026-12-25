@@ -2,7 +2,7 @@
 
 **Status** — Built on `dev`: KB16 (libtam 0.34.0), KB18 (tam-atom 0.6.11) and
 KB19 (tam-last 0.3.26) in [P40](P40-keyboard-actions.md#slice-order). Fred's
-layout-switching trial (KT5) is open. No product version assigned.
+layout-switching trial (KT5) passed on Tamlinux 0.8.11 (2026-12-25). No product version assigned.
 
 ## Goal
 
