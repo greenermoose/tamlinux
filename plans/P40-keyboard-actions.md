@@ -129,7 +129,9 @@ are Fred's trials, and their status is kept here.
 | KB14 | tam-keys `plans/P03-app-keymaps-and-rebinding.md` | 0.3.1 | Preview the composer live | KB11, KB13 |
 | KB15 | tam-clam `plans/P07-prompt-actions.md` | 0.5.0 | Search and insert actions at the prompt | KB08, KB12 |
 
-- **KT4**, Fred, todo, after KB13, KB14, KB15. Use sequences one-handed.
+- **KT4**, Fred, name still open, after KB13, KB14, KB15. On 2026-12-25 a
+  sequence worked in tam-pane 0.9.2, and Fred kept Enter and Escape: they
+  "feel right". Use sequences one-handed.
   Decide Enter to open, Escape to cancel, and the name tam-keys. An agent
   then records your choice as tam-idol 1.10.1.
 
@@ -189,10 +191,11 @@ remaining physical checks here.
 
 - 2026-12-21, Fred (D329): tam-pane inserts the text of a chosen macro, all
   programs read one line-based file, and the slices follow the order above.
+- 2026-12-25, Fred (KT4): Enter opens sequences and Escape cancels one.
 
 ## Open points
 
-- KT4 settles Enter to open sequences, Escape to cancel them and the name
-  `tam-keys`. Until then they are trial defaults.
+- KT4 still has to settle the name `tam-keys`. Then an agent records the
+  outcome as tam-idol 1.10.1 and removes the trial wording there.
 - Before templates read the clipboard or selection, agree on destinations
   whose sensitivity cannot be known.
