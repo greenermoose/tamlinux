@@ -1,8 +1,8 @@
 # P40 — Define a keyboard action once and find it several ways
 
 **Status** — In progress. KB01 to KB25 are done on `dev` (2026-12-24). KB26
-to KB29 remain; KB27 and KB28 can start. Fred's trial KT3 passed
-(2026-12-25); KT1, KT2 and KT4 to KT6 are open. Side work: no Tamlinux
+to KB29 remain; KB27, KB28 and KB29 can start. Fred's trials KT3 and KT4
+passed (2026-12-25); KT1, KT2, KT5 and KT6 are open. Side work: no Tamlinux
 release waits for it.
 
 ## Goal
@@ -129,9 +129,9 @@ are Fred's trials, and their status is kept here.
 | KB14 | tam-keys `plans/P03-app-keymaps-and-rebinding.md` | 0.3.1 | Preview the composer live | KB11, KB13 |
 | KB15 | tam-clam `plans/P07-prompt-actions.md` | 0.5.0 | Search and insert actions at the prompt | KB08, KB12 |
 
-- **KT4**, Fred, name still open, after KB13, KB14, KB15. On 2026-12-25 a
-  sequence worked in tam-pane 0.9.2, and Fred kept Enter and Escape: they
-  "feel right". Use sequences one-handed.
+- **KT4**, Fred, done 2026-12-25, after KB13, KB14, KB15. A sequence
+  worked in tam-pane 0.9.2. Fred kept Enter and Escape, which "feel
+  right", and the name tam-keys (tam-idol 1.10.1). Use sequences one-handed.
   Decide Enter to open, Escape to cancel, and the name tam-keys. An agent
   then records your choice as tam-idol 1.10.1.
 
@@ -191,11 +191,10 @@ remaining physical checks here.
 
 - 2026-12-21, Fred (D329): tam-pane inserts the text of a chosen macro, all
   programs read one line-based file, and the slices follow the order above.
-- 2026-12-25, Fred (KT4): Enter opens sequences and Escape cancels one.
+- 2026-12-25, Fred (KT4): Enter opens sequences, Escape cancels one, and
+  `tam-keys` keeps its name.
 
 ## Open points
 
-- KT4 still has to settle the name `tam-keys`. Then an agent records the
-  outcome as tam-idol 1.10.1 and removes the trial wording there.
 - Before templates read the clipboard or selection, agree on destinations
   whose sensitivity cannot be known.
