@@ -6,8 +6,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
-## [0.8.11] (development)
+## [0.8.11]
 
+- Package Bear Swamp `0.8.11` (`deliveries/tamlinux-0.8.11.json`) for Test on Arch, with the current `dev` heads of the components. `tam-alot` keeps `962ec07`, which `tam-bud/source-build.json` names, and `tam-dump` is unchanged. The [version notes](notes/tamlinux-0.8.11.txt) say what changes.
 - Gentoo with OpenRC is a supported rootstock for Bear Swamp in `rootstocks.json`.
 - Alpine and Void no longer ask for the GTK portal. Tamlinux's own file picker serves file choosing there.
 - Void needs fewer packages: `libgbm-devel` replaces `MesaLib-devel`, `binutils`, `gcc`, `make`, `patch`, `xz` and `groff` replace `base-devel`, and `linux-headers` and `dejavu-fonts-ttf` are gone. Text in fixed-width type uses Noto Sans Mono there.

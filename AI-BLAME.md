@@ -918,3 +918,5 @@ Candidate 0.6.30: [source selection](work/history/0.6.30-candidate-selection.md)
 2026-12-22: Claude Code `2.1.357` (Claude Opus 5.6) packages Bear Swamp `0.8.10` for Test on Arch, writes its version notes and records `deliveries/tamlinux-0.8.10.json`. [Record](work/W128-0.8.10-delivery).
 
 2026-12-23: Claude Code `2.1.357` (`claude-opus-5-6`) shortens Void's list in `dependencies.json`, proved by clean-root builds. [Record](work/W131-void-package-cuts).
+
+2026-12-25: Claude Code `2.1.358` (`claude-sonnet-5-6`) packages Bear Swamp `0.8.11` for Test on Arch, writes its version notes and records `deliveries/tamlinux-0.8.11.json`. [Record](work/W138-0.8.11-delivery).

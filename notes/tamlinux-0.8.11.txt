@@ -1,0 +1,39 @@
+Tamlinux 0.8.11 version notes
+
+Changes since Tamlinux 0.8.10 (Bear Swamp M11).
+
+- tam-twig 0.4.50: the Menu key is Compose everywhere. Abbreviations
+  you type expand, and templates ask for their fields. tam-macro is
+  rewritten in C, can import macros and no longer uses the clipboard.
+  Apps started from the menu work on a system without GTK.
+- tam-pane 0.9.2: inserts text into the focused editor and runs key
+  sequences from your action files. It draws on computers without a
+  usable graphics card. The pointer stays smooth when frames are slow,
+  and unusual pointer images no longer crash Chromium.
+- tam-keys 0.3.5: search, create, edit and rebind keyboard actions,
+  preview the composer as you type and browse application keys.
+- libtam 0.43.4: shared action files, terminal core, fonts, keyboard
+  and Wayland code for the programs above. Compose can produce whole
+  strings.
+- tam-atom 0.6.20: faster drawing and scrolling, less flicker in menus,
+  and windows follow the session keyboard layout.
+- tam-clam 0.5.1: Ctrl+E inserts your saved text actions. End accepts
+  the history suggestion.
+- tam-last 0.3.27: inserted text with several lines is treated as a
+  paste, the session keyboard layout applies, and the footer sits
+  flush at the bottom.
+- tam-edit 1.5.0: drag to select and right click to paste. --binds
+  prints the keys in effect.
+- tam-file 0.2.5: --binds prints the keys in effect.
+- tam-math 0.1.5: a header with the version and a close button. It
+  starts in simple mode and Escape closes it.
+- tam-stem 0.3.17: asks for your password on a text console.
+- tam 0.107.1: tam grow builds, combines and network-installs images of
+  Arch, Alpine, Void and Gentoo, and asks for the password on a text
+  console.
+- tam knowledge 0.189.0: install help covers image restore, why to
+  encrypt the disk and tested steps to do it on Arch.
+- tam-moon 0.9.0 and tam-stem correct faults that affect ARM64
+  computers.
+- Alpine and Void no longer need the GTK portal, and Void needs fewer
+  packages.

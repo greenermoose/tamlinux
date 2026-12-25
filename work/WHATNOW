@@ -1,8 +1,11 @@
 WHATNOW
 
-Updated: 2026-12-24, with W137
+Updated: 2026-12-25, with W138
 
 STATE
+
+  W138 on dev. The 0.8.11 delivery is recorded for Test on Arch. Test,
+  final images and measurements follow.
 
   W137 (documents only). Brought P34, P39, P40, ROADMAP, README and the
   repo map up to date before 0.8.11 is packaged. components.lock still

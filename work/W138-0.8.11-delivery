@@ -1,0 +1,32 @@
+W138 PACKAGE TAMLINUX 0.8.11 SOURCE DELIVERY
+
+Date: 2026-12-25
+AI harness: Claude Code 2.1.358
+AI model: claude-sonnet-5-6
+
+GUIDANCE
+
+  Fred: "Include all the recommended versions in Tamlinux 0.8.11, then
+  package up and test Tamlinux 0.8.11."
+
+DONE
+
+  - Pinned the recommended set in components.lock: the dev heads, with
+    tam-alot at 962ec07 as tam-bud/source-build.json requires.
+  - Wrote notes/tamlinux-0.8.11.txt and updated VERSION, CHANGELOG.md
+    and ROADMAP.md.
+  - Recorded deliveries/tamlinux-0.8.11.json, bound to the pin commit.
+
+VERIFIED
+
+  Component suites at these revisions, before staging. Results are kept
+  with the private Test records.
+
+FAILED
+
+  Nothing recorded at pin time.
+
+HANDOFF
+
+  Stage with fred-stage package-test 0.8.11. Each privileged install
+  step needs Fred's approval.
