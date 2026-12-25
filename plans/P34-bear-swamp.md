@@ -1,7 +1,7 @@
 # P34 — Guided installation across computers
 
 - **Phase:** PH04
-- **Status:** Active. 0.8.7 is in Run and [0.8.10](../deliveries/tamlinux-0.8.10.json) is in Test on Arch. M11 is done: Gentoo is a supported rootstock (accepted 2026-12-24). M12 images for Gentoo, Arch, Alpine and Void are built, joined on one USB drive and tried on the older MacBook. Fred chose Alpine as the recommended rootstock on 2026-12-24, ahead of the final measurements. 0.8.11 is in Test on Arch; its faults are being fixed for 0.8.12.
+- **Status:** Active. 0.8.7 is in Run and [0.8.11](../deliveries/tamlinux-0.8.11.json) is in Test on Arch. M11 is done: Gentoo is a supported rootstock (accepted 2026-12-24). M12 images for Gentoo, Arch, Alpine and Void are built, joined on one USB drive and tried on the older MacBook. Fred chose Alpine as the recommended rootstock on 2026-12-24, ahead of the final measurements. The faults found in 0.8.11 are being fixed for 0.8.12.
 - **Versions:** 0.8.0 to 0.8.12 (final accepted candidate: 0.8.12; D317, D351).
 
 ## Goal approved 2026-12-14
