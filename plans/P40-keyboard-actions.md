@@ -170,7 +170,7 @@ are Fred's trials, and their status is kept here.
 | KB24 | tam-keys `plans/P03-app-keymaps-and-rebinding.md` | 0.3.2 | Browse application keys | KB14 |
 | KB25 | tam-keys `plans/P03-app-keymaps-and-rebinding.md` | 0.3.3 | Change key bindings | KB24 |
 | KB26 | tam-clif `plans/P06-async-and-commands.md` | 0.6.1 | Use the shared binding format | KB08, and this repo's own 0.6.0 |
-| KB27 | tam-stem `plans/P02-keyboard-helpers.md` | 0.3.21 | Retire or keep the XCompose helper | KB20 |
+| KB27 | tam-stem `plans/P02-keyboard-helpers.md` | 0.3.22 | Retire or keep the XCompose helper | KB20 |
 | KB28 | tam-bud `plans/P04-keyboard-builds.md` | set when it lands | Check the keyboard libraries in builds | KB10, KB20 |
 | KB29 | tam-alot `plans/P15-accessibility-input-locale.md` | set when it lands | Teach the keyboard lesson | KB13, KB15, KB22, KT4 |
 
