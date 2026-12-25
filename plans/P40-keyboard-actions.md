@@ -2,8 +2,8 @@
 
 **Status** — In progress. KB01 to KB25 are done on `dev` (2026-12-24). KB26
 to KB29 remain; KB27, KB28 and KB29 can start. Fred's trials KT3 and KT4
-passed (2026-12-25); KT1, KT2, KT5 and KT6 are open. Side work: no Tamlinux
-release waits for it.
+passed (2026-12-25); KT1 is partial (composer menu deferred); KT2, KT5 and
+KT6 are open. Side work: no Tamlinux release waits for it.
 
 ## Goal
 
@@ -90,9 +90,10 @@ are Fred's trials, and their status is kept here.
 | KB02 | tam-twig `plans/P13-keyboard-input.md` | 0.4.45 | Remove Hyprland from tam-macro | none |
 | KB03 | tam-pane `plans/P09-composer.md` | 0.8.55 | Run the same macro by held, built and menu chord | none |
 
-- **KT1**, Fred, todo, after KB01, KB02, KB03. Type é from Caps in
-  Chromium, a Ta entry and tam-last. Run one macro held, built and from the
-  menu.
+- **KT1**, Fred, partial 2026-12-25 on Tamlinux 0.8.11, after KB01, KB02,
+  KB03. Typing é from Caps worked in Chromium, a Ta entry and tam-last;
+  running a macro worked by held chord and built chord. Running a macro
+  from the composer menu was hard to figure out and is deferred for now.
 
 ### Milestone 2 — Macros without the clipboard
 
