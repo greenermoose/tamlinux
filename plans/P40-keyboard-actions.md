@@ -1,8 +1,9 @@
 # P40 — Define a keyboard action once and find it several ways
 
 **Status** — In progress. KB01 to KB25 are done on `dev` (2026-12-24). KB26
-to KB29 remain; KB27 and KB28 can start. None of Fred's trials KT1 to KT6
-has a recorded result. Side work: no Tamlinux release waits for it.
+to KB29 remain; KB27 and KB28 can start. Fred's trial KT3 passed
+(2026-12-25); KT1, KT2 and KT4 to KT6 are open. Side work: no Tamlinux
+release waits for it.
 
 ## Goal
 
@@ -115,8 +116,9 @@ are Fred's trials, and their status is kept here.
 | KB10 | tam-twig `plans/P13-keyboard-input.md` | 0.4.47 | Rewrite tam-macro in C and add import | KB06, KB08, KB09 |
 | KB11 | tam-keys `plans/P03-app-keymaps-and-rebinding.md` | 0.3.0 | Search and edit actions in one place | KB08, KB10 |
 
-- **KT3**, Fred, todo, after KB11. Preview the import of your macros, accept
-  it, and edit one signature in tam-keys.
+- **KT3**, Fred, done 2026-12-25 with tam-keys 0.3.3, tam-atom 0.6.16,
+  tam-pane 0.9.2 and tam-twig 0.4.50. Preview the import of your macros,
+  accept it, and edit one signature in tam-keys.
 
 ### Milestone 4 — Discovery
 
