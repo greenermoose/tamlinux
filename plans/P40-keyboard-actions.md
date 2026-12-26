@@ -3,7 +3,8 @@
 **Status** — In progress. KB01 to KB25 and KB28 are done on `dev` (2026-12-25).
 KB26, KB27 and KB29 remain. Fred’s trials KT3, KT4 and KT5
 passed (2026-12-25); KT1 is partial (composer menu deferred); KT6 is partial
-(Ta passed; Chromium did not expand and Fred does not need it); KT2 is open.
+(Ta passed; Chromium did not expand and Fred does not need it); KT2 passed
+(2026-12-26).
 Side work: no Tamlinux release waits for it.
 
 ## Goal
@@ -104,9 +105,9 @@ are Fred's trials, and their status is kept here.
 | KB05 | tam-last `plans/P08-keyboard-input.md` | 0.3.24 | Treat inserted multiline text as a paste | none |
 | KB06 | tam-twig `plans/P13-keyboard-input.md` | 0.4.46 | Deliver macros without the clipboard | KB02, KB04, KB05 |
 
-- **KT2**, Fred, todo, after KB06. Run a macro in an editor and confirm that
-  the clipboard keeps its old text. Run a multiline macro at the tam-clam
-  prompt.
+- **KT2**, Fred, done 2026-12-26 with `tam-pane` 0.9.3, after KB06. A macro
+  typed into `tam-edit` and the clipboard kept its old text. A two-line macro
+  at the `tam-clam` prompt inserted both lines and ran nothing.
 
 ### Milestone 3 — One definition
 
