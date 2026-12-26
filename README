@@ -55,8 +55,8 @@ existing PCs and Intel Macs. See <plans/P34-bear-swamp.md> for the
 guided Make workflow from tam-bud, Internet and install-fest routes,
 offline troubleshooting, and <https://github.com/greenermoose/tam-zest>
 for the browser demo that lets people on Windows and macOS try Tamlinux.
-The roadmap then sequences session locking and voice, additional rootstocks,
-GitLab migration, and distribution; see <ROADMAP.md> for the current order.
+The roadmap then sequences one consistent set of programs for beta testers,
+GitLab migration, distribution, and additional rootstocks; see <ROADMAP.md> for the current order.
 Bear Swamp proves Arch, Alpine, Void and Gentoo rootstocks and chooses
 the preferred Linux rootstock at 0.8.11 (D317).
 

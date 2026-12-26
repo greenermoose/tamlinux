@@ -16,7 +16,7 @@ repository, developed in public on branch `dev`.
 | **PH02** | 0.6.42 | KBN WB dependable Arch/Hyprland baseline and locked source installs across the fleet | [P01-kbn-wb-baseline.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P01-kbn-wb-baseline.md) | Done (2026-11-27) |
 | **PH03** | 0.7.x | Northern Torch: native desktop, Arch dependency closure, fleet acceptance and Release | [P33-northern-torch.md](https://github.com/greenermoose/tamlinux/blob/a9c6b1ce314ebaf456d32790a0b221876cac638f/plans/P33-northern-torch.md) | Done (Released at 0.7.27, 2026-12-13) |
 | **PH04** | 0.8.0–0.8.12 | Bear Swamp: guided installation across computers, a desktop demo for Windows, then macOS, Arch/Alpine/Void/Gentoo rootstocks, and a measured choice of the preferred Linux rootstock | [P34-bear-swamp.md](plans/P34-bear-swamp.md) | Active (`0.8.0`–`0.8.11` done; `0.8.12` in Run on Arch, not released) |
-| **PH05** | 0.9 | Newport Beauty: full Craftsbury Flats program set, session locking and voice | [0.9 Full program set, locking and voice](#09--full-program-set-locking-and-voice) | Planned |
+| **PH05** | 0.9 | Newport Beauty: one consistent set of programs and repositories, ready for beta testers | [0.9 One system, ready for beta testers](#09--full-program-set-locking-and-voice) | Goals approved 2026-12-26 |
 | **PH06** | 0.10 | Nash Pendula: GitLab migration, website and public beta announcement | [0.10 Migration, website and beta](#010--migration-website-and-beta) | Planned |
 | **PH07** | 1.0.0 | Craftsbury Flats: bug squash and public distribution | [1.0 Distribution](#10--distribution) | Planned |
 | **PH08** | 1.1–1.3 | Postus (TBD), native Void packaging pilot, and minimal-base proofs | [P03-base-operating-system.md](plans/P03-base-operating-system.md) | Planned |
@@ -102,12 +102,27 @@ accepted hardware stop leaves that computer unsupported.
 
 <a id="09--full-program-set-locking-and-voice"></a>
 
-### Phase PH05: Newport Beauty full program set, locking and voice (0.9)
+### Phase PH05: Newport Beauty, one system ready for beta testers (0.9)
 
-Decide and make working the full program set to ship in Craftsbury Flats.
-Prove `tam-hide` session locking and fleet voice transcription on the installs
-accepted in Bear Swamp. Bring back notifications, Do Not Disturb and the
-volume and brightness display inside `tam-dock` (tam-twig P07). Prove the
+Fred approved these goals on 2026-12-26 (D354).
+
+- **One look and feel.** The terminal programs share one interface library,
+  with the same keys and full mouse and keyboard use.
+- **Files.** `tam-file`, `tam-view`, `tam-dump` and `tam-open` work together
+  to browse and open any file.
+- **Email, as a preview.** `tam-clif` and `tam-ring` start with download only,
+  then marks and moves, then sending.
+- **The console after login.** `tam-balm` starts at login on every rootstock.
+- **A simpler `tam`.** Separate programs for installing and updating, starting
+  programs and reading help, with contextual help everywhere.
+- **`tam-lets`.** A new repository for the programs behind the bar's widgets.
+- **Locking and desktop faults.** `tam-hide` locks when idle and before sleep.
+  Notifications, Mirror mode and live theme switching work.
+- **Repositories ready to move.** Each one is reviewed, and builds and passes
+  its tests from a fresh clone on all four rootstocks.
+
+Reading PDFs is enough for 0.9. PDF editing and fleet voice transcription wait
+for a later version. Prove the
 Arch installs by Internet, direct Ethernet and removable media, and check
 every supported host, on the final 0.9 delivery (moved from 0.8.12, D353).
 
