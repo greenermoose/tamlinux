@@ -1,7 +1,7 @@
 # P40 — Define a keyboard action once and find it several ways
 
-**Status** — In progress. KB01 to KB25 are done on `dev` (2026-12-24). KB26
-to KB29 remain; KB27, KB28 and KB29 can start. Fred's trials KT3, KT4 and KT5
+**Status** — In progress. KB01 to KB25 and KB28 are done on `dev` (2026-12-25).
+KB26, KB27 and KB29 remain. Fred’s trials KT3, KT4 and KT5
 passed (2026-12-25); KT1 is partial (composer menu deferred); KT6 is partial
 (Ta passed; Chromium did not expand and Fred does not need it); KT2 is open.
 Side work: no Tamlinux release waits for it.
@@ -176,10 +176,10 @@ are Fred's trials, and their status is kept here.
 | KB25 | tam-keys `plans/P03-app-keymaps-and-rebinding.md` | 0.3.3 | Change key bindings | KB24 |
 | KB26 | tam-clif `plans/P06-async-and-commands.md` | 0.6.1 | Use the shared binding format | KB08, and this repo's own 0.6.0 |
 | KB27 | tam-stem `plans/P02-keyboard-helpers.md` | 0.3.23 | Retire or keep the XCompose helper | KB20 |
-| KB28 | tam-bud `plans/P04-keyboard-builds.md` | set when it lands | Check the keyboard libraries in builds | KB10, KB20 |
+| KB28 | tam-bud `plans/P04-keyboard-builds.md` | 0.109.4 | Check the keyboard libraries in builds | KB10, KB20 |
 | KB29 | tam-alot `plans/P15-accessibility-input-locale.md` | set when it lands | Teach the keyboard lesson | KB13, KB15, KB22, KT4 |
 
-KB27 and KB28 can start at once. KB26 waits for tam-clif's own 0.6.0. A trial
+KB27 and KB29 can start at once. KB26 waits for tam-clif's own 0.6.0. A trial
 does not hold back later agent slices, except that KB29 waits for KT4.
 
 ## Dependencies and risks
