@@ -122,7 +122,24 @@ Fred approved these goals on 2026-12-26 (D354).
   its tests from a fresh clone on all four rootstocks.
 
 Reading PDFs is enough for 0.9. PDF editing and fleet voice transcription wait
-for a later version. Prove the
+for a later version.
+
+The planned order is below. A fix to a tested version takes the next number
+and moves later ones up.
+
+| Version | Milestone | Outcome |
+| --- | --- | --- |
+| **0.9.0** | M13 | One shared terminal interface, tried in `tam-file`. |
+| **0.9.1** | M14 | Download-only mail. |
+| **0.9.2** | M15 | Files: open, copy, move, delete and restore. |
+| **0.9.3** | M16 | Screen locking and desktop faults. |
+| **0.9.4** | M17 | `tam-balm` after login. |
+| **0.9.5** | M18 | A simpler `tam` and help in every program. |
+| **0.9.6** | M19 | `tam-lets`. |
+| **0.9.7** | M20 | Remaining programs, then mail marks, moves and sending. |
+| **0.9.8** | M21 | Repository review and final acceptance. |
+
+Prove the
 Arch installs by Internet, direct Ethernet and removable media, and check
 every supported host, on the final 0.9 delivery (moved from 0.8.12, D353).
 
