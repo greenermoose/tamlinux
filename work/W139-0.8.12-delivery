@@ -1,0 +1,32 @@
+W139 PACKAGE TAMLINUX 0.8.12 SOURCE DELIVERY
+
+Date: 2026-12-26
+AI harness: Claude Code 2.1.358
+AI model: claude-sonnet-5-6
+
+GUIDANCE
+
+  Fred: "Package up and test Tamlinux 0.8.12 on bosgame." On the
+  tam-alot revision he chose "Ship 4ee195e".
+
+DONE
+
+  - Pinned the recorded inclusions in components.lock and added
+    tam-balm. tam-moon keeps its 0.8.11 pin.
+  - Wrote notes/tamlinux-0.8.12.txt and updated VERSION, CHANGELOG.md
+    and ROADMAP.md.
+  - Recorded deliveries/tamlinux-0.8.12.json, bound to the pin commit.
+
+VERIFIED
+
+  Component suites at these revisions, before staging. Results are kept
+  with the private Test records.
+
+FAILED
+
+  Nothing recorded at pin time.
+
+HANDOFF
+
+  Stage with fred-stage package-test 0.8.12. Each privileged install
+  step needs Fred's approval.

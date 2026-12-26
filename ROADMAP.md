@@ -98,7 +98,7 @@ accepted hardware stop leaves that computer unsupported.
 | **0.8.9** | M10 — Prove a Void Linux rootstock with runit, and review the existing Windows WSLg trial. | Done (Void accepted 2026-12-21, Windows WSLg accepted 2026-12-20, D320; [delivery](deliveries/tamlinux-0.8.9.json) tested 2026-12-21) |
 | **0.8.10** | M11 — Prove a Gentoo Linux rootstock with OpenRC and binary packages, installed from a USB drive written with Gentoo's minimal installation CD (D317). | [In Test on Arch](deliveries/tamlinux-0.8.10.json). Gentoo accepted 2026-12-24 |
 | **0.8.11** | M12 — Compare Arch, Alpine, Void and Gentoo on both machines, choose the preferred rootstock, then complete fleet acceptance and Release. | [Active](plans/P34-bear-swamp.md#m12-implementation): Gentoo, Arch, Alpine and Void images built, joined and tried on the older MacBook; in Test on Arch since 2026-12-25 |
-| **0.8.12** | M12 — Fix the faults found in 0.8.11, then the final images, measurements, fleet acceptance and Release (D351). | Collecting faults |
+| **0.8.12** | M12 — Fix the faults found in 0.8.11, then the final images, measurements, fleet acceptance and Release (D351). | Packaged for Test on Arch, pending Test |
 
 <a id="09--full-program-set-locking-and-voice"></a>
 

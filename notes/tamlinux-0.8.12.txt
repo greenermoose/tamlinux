@@ -1,0 +1,30 @@
+Tamlinux 0.8.12 version notes
+
+Changes since Tamlinux 0.8.11 (Bear Swamp M12).
+
+- tam-twig 0.4.61: the desktop no longer drops to the console with
+  "Bad address" at login. Time zones can be chosen without systemd.
+  The menu hides items that cannot work on your system. The package
+  pickers work on a new Arch installation. Meta+L shows the name of
+  the new workspace layout.
+- tam-stem 0.3.24: Setup > DNS changes DNS again. SSH setup, Update >
+  Time and Sudoless Docker work on every supported system. Passwordless
+  sudo, crash notices and SSH are reported truthfully. tam-desktop can
+  start the desktop from tam-balm.
+- tam-balm 0.4.0: new. A text console that draws at each display's own
+  resolution, with mouse and touchpad support. Type tam-balm after you
+  log in. Starting it at login is opt-in.
+- tam-pane 0.9.3: a macro of more than one line types into a terminal,
+  or says why it cannot.
+- tam-ring 0.4.5: the password prompt keeps appearing after an older
+  console login ends.
+- tam-view 0.4.13: Esc clears the link message.
+- tam 0.113.2: tam grow changes the installed Tamlinux only with
+  --apply, and recovers after a power cut during an update. It builds
+  images without root, can encrypt the drive, and updates or replaces
+  one system on a shared drive. It installs from the mirror you choose,
+  builds tam-balm and sets the clock from the network on Alpine, Void
+  and Gentoo. ~/.local/bin is on the login PATH when it exists.
+- tam knowledge 0.189.3: updated Guide and help pages.
+- libtam 0.43.5 starts programs more reliably.
+- Arch now installs fzf, Alpine tzdata, and Void and Gentoo chrony.
