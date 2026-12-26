@@ -98,7 +98,7 @@ accepted hardware stop leaves that computer unsupported.
 | **0.8.9** | M10 — Prove a Void Linux rootstock with runit, and review the existing Windows WSLg trial. | Done (Void accepted 2026-12-21, Windows WSLg accepted 2026-12-20, D320; [delivery](deliveries/tamlinux-0.8.9.json) tested 2026-12-21) |
 | **0.8.10** | M11 — Prove a Gentoo Linux rootstock with OpenRC and binary packages, installed from a USB drive written with Gentoo's minimal installation CD (D317). | Done (Gentoo accepted 2026-12-24; [delivery](deliveries/tamlinux-0.8.10.json) tested on Arch, superseded) |
 | **0.8.11** | M12 — Compare Arch, Alpine, Void and Gentoo on both machines, choose the preferred rootstock, then complete fleet acceptance and Release. | Done (Gentoo, Arch, Alpine and Void images built, joined and tried on the older MacBook; [delivery](deliveries/tamlinux-0.8.11.json) tested on Arch 2026-12-25, superseded; rest of M12 moved to 0.8.12, D351) |
-| **0.8.12** | M12 — Fix the faults found in 0.8.11, then the final images, measurements, fleet acceptance and Release (D351). | [In Run](deliveries/tamlinux-0.8.12.json) on Arch since 2026-12-26; [M12](plans/P34-bear-swamp.md#m12-implementation) continues, not released |
+| **0.8.12** | M12 — Fix the faults found in 0.8.11, then the final images, measurements and Release (D351). The last Bear Swamp version (D353). | [In Run](deliveries/tamlinux-0.8.12.json) on Arch since 2026-12-26; [M12](plans/P34-bear-swamp.md#m12-implementation) continues, not released |
 
 <a id="09--full-program-set-locking-and-voice"></a>
 
@@ -107,7 +107,9 @@ accepted hardware stop leaves that computer unsupported.
 Decide and make working the full program set to ship in Craftsbury Flats.
 Prove `tam-hide` session locking and fleet voice transcription on the installs
 accepted in Bear Swamp. Bring back notifications, Do Not Disturb and the
-volume and brightness display inside `tam-dock` (tam-twig P07).
+volume and brightness display inside `tam-dock` (tam-twig P07). Prove the
+Arch installs by Internet, direct Ethernet and removable media, and check
+every supported host, on the final 0.9 delivery (moved from 0.8.12, D353).
 
 <a id="010--migration-website-and-beta"></a>
 
