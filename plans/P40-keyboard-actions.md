@@ -2,8 +2,9 @@
 
 **Status** — In progress. KB01 to KB25 are done on `dev` (2026-12-24). KB26
 to KB29 remain; KB27, KB28 and KB29 can start. Fred's trials KT3, KT4 and KT5
-passed (2026-12-25); KT1 is partial (composer menu deferred); KT2 and
-KT6 are open. Side work: no Tamlinux release waits for it.
+passed (2026-12-25); KT1 is partial (composer menu deferred); KT6 is partial
+(Ta passed; Chromium did not expand and Fred does not need it); KT2 is open.
+Side work: no Tamlinux release waits for it.
 
 ## Goal
 
@@ -160,8 +161,12 @@ are Fred's trials, and their status is kept here.
 | KB22 | tam-twig `plans/P13-keyboard-input.md` | 0.4.49 | Expand typed abbreviations | KB10, KB20, KB21 |
 | KB23 | tam-twig `plans/P13-keyboard-input.md` | 0.4.50 | Fill in template fields | KB22 |
 
-- **KT6**, Fred, todo, after KB22, KB23. Expand :sig and fill in one
-  template in an editor and in Chromium.
+- **KT6**, Fred, partial 2026-12-25 on Tamlinux 0.8.11 (`libtam` 0.43.4,
+  `tam-twig` 0.4.50, `tam-atom` 0.6.20), after KB22, KB23. Expanding `:sig`
+  and filling in a `:note` template (defaults, mirror, Tab, choice cycling,
+  Enter and Escape) passed in a Ta text entry. Neither expanded in Chromium
+  (even with `--enable-wayland-ime --wayland-text-input-version=3`), which
+  Fred deferred as unneeded while macro keybindings work.
 
 ### Milestone 7 — Applications and teaching
 
