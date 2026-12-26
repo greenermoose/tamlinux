@@ -129,6 +129,7 @@
               "systemd",
               "nftables",
               "jq",
+              "fzf",
               "man-db",
               "brightnessctl",
               "pipewire",
