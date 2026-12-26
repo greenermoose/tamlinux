@@ -22,8 +22,8 @@ Note: This repository is an explainer, not an installer.
   tam-pane + tam-dock (native Wayland + tam-atom; no Quickshell)
 
   Role
-  Cultivar version pinning and delivery records only (zero executable
-  code). Workstation commands live in tam-stem, the graphical session in
+  Cultivar version pinning, delivery records and checks across all
+  components (tools/). Workstation commands live in tam-stem, the graphical session in
   tam-twig (D303); scion growth and installation live in tam-bud.
 
   Standard
@@ -211,6 +211,7 @@ WHERE THINGS ARE
                     IBus, etc.)
   plans/            product development plans (P02, P03, ...)
   reviews/          implementation reviews (R1, ...)
+  tools/            checks across components (fresh-clone)
   work/             WHATNOW, W<n> session records, ai-blame-standard.md
                     and history/
   AI-BLAME.md       how AI work is recorded here

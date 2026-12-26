@@ -1,8 +1,11 @@
 WHATNOW
 
-Updated: 2026-12-25, with W138
+Updated: 2026-12-26, with W140
 
 STATE
+  W140 on dev. 0.9.0 development: tools/fresh-clone.lua passes on bosgame at
+  the 0.8.12 pins (NB07). Alpine, Void and Gentoo are untested.
+
   W139 on dev. The 0.8.12 delivery is recorded for Test on Arch. Test,
   final images and measurements follow.
 

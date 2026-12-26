@@ -1,0 +1,39 @@
+W140 FRESH-CLONE CHECK (NB07)
+
+Date: 2026-12-26
+AI harness: Claude Code
+AI model: claude-sonnet-5-6
+
+GUIDANCE
+
+  Fred: "Do the next work slice for Tamlinux 0.9. Coordinate with other
+  agents." He started the plan for NB07; NB04 was held by another session.
+
+DONE
+
+  - tools/fresh-clone.lua clones the pins, builds, tests and installs into a
+    throwaway prefix. tools/README-tools documents it.
+  - README now allows checks across components in this repository.
+  - VERSION is 0.9.0. No pins changed.
+
+VERIFIED
+
+  On bosgame (Arch), from local clones: all 22 pins pass. The tool's own test
+  reports broken samples as failed.
+
+FAILED
+
+  Earlier runs failed through the tool: LUA_PATH_5_5 (tam-moon), testing
+  before later programs were built (tam-twig) and TMPDIR (tam-twig).
+  tam-view's PTY test failed once (line 377) and passed in two later runs.
+
+NOT TESTED
+
+  Alpine, Void and Gentoo.
+
+HANDOFF
+
+  For NB59: run the tool on the other rootstocks. Seen on the way:
+    - tam-ring tests leave a dirmngr running.
+    - tam-twig's screenshot test runs "pkill -x slurp".
+    - The same test fails with TMPDIR set to a longer path; cause unknown.

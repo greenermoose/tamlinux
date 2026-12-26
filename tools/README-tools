@@ -1,0 +1,34 @@
+TOOLS
+
+Checks that span every component. Nothing here is installed, and these are
+not workstation commands (those live in tam-stem).
+
+
+FRESH-CLONE
+
+Proves that the pinned components can be cloned, built, tested and installed
+from nothing.
+
+  lua tools/fresh-clone.lua --source /path/to/clones
+
+It clones S/<component> from --source at the pins in components.lock, then
+runs "make" and "make install" for each, then "make test" for each. There is
+no default source, so a run never reaches the Internet unless you name an
+Internet address. Use lua5.5 in place of lua on Alpine, Void and Gentoo.
+
+Work happens in a new folder under /tmp. It gets its own home, runtime folder
+and install prefix, so nothing is installed on the machine. Tests see no
+display or session bus, and sudo, pkexec and doas are blocked. This is not a
+sandbox: tests can read the machine, including installed commands in
+/usr/bin, and can signal your processes. The tam-twig screenshot test runs
+"pkill -x slurp", which cancels a screen selection you have open.
+
+Processes that tests leave running are stopped and named.
+
+A failure does not stop the run. The report and one log for each step are in
+the work folder. The exit status is 0 when everything passed, 1 when a
+component failed and 2 when the run could not start. --help lists the options.
+
+Some tests bind Wayland sockets, so an agent runs this outside its sandbox.
+
+Test the tool itself with "lua tools/test-fresh-clone.lua".
