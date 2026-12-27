@@ -130,12 +130,12 @@ and moves later ones up.
 | Version | Milestone | Outcome |
 | --- | --- | --- |
 | **0.9.0** | M13 | One shared terminal interface, tried in `tam-file`. |
-| **0.9.1** | M14 | Download-only mail. |
-| **0.9.2** | M15 | Files: open, copy, move, delete and restore. |
-| **0.9.3** | M16 | Screen locking and desktop faults. |
-| **0.9.4** | M17 | `tam-balm` after login. |
-| **0.9.5** | M18 | A simpler `tam` and help in every program. |
-| **0.9.6** | M19 | `tam-lets`. |
+| **0.9.1** | M19 | The dock, and its applets in `tam-lets`. |
+| **0.9.2** | M14 | Download-only mail. |
+| **0.9.3** | M15 | Files: open, copy, move, delete and restore. |
+| **0.9.4** | M16 | Screen locking and desktop faults. |
+| **0.9.5** | M17 | `tam-balm` after login. |
+| **0.9.6** | M18 | A simpler `tam` and help in every program. |
 | **0.9.7** | M20 | Remaining programs, then mail marks, moves and sending. |
 | **0.9.8** | M21 | Repository review and final acceptance. |
 
