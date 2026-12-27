@@ -1,8 +1,11 @@
 WHATNOW
 
-Updated: 2026-12-27, with W142
+Updated: 2026-12-27, with W143
 
 STATE
+  W143 on dev. 0.9.1 is pinned, for a first Test on Alpine. It is not
+  installed.
+
   W142 on dev. 0.9.0 is pinned for Test on Arch. It is not installed.
 
   W141 on dev. The cultivar name is Newport Beauty, for 0.9. Everything on

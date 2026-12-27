@@ -1,0 +1,22 @@
+Tamlinux 0.9.1 version notes
+
+Changes since Tamlinux 0.9.0.
+
+- The dock can move: hold Meta and drag it with the left button to the top
+  or bottom edge. An outline shows where it will rest, and your windows
+  make room once.
+- tam-lets 0.1.0 (new): the dock's applets, each in a process of its own,
+  so one that stops or hangs does not take the dock with it. Tides is the
+  first. The others are still part of the dock.
+- tam-pane 0.9.11: the Caps Lock composer stays open when the mouse moves,
+  PrtSc photographs it, and its text uses a real font at the display's own
+  size.
+- tam-twig 0.4.66: moves the dock and starts the applets.
+- tam-atom 0.6.24: panels open at their final size on a scaled display.
+- tam-knox 1.2.7: plain 1 to 0 pick a tab. R opens repositories and
+  changes, E the explorer and C the commit graph. It builds on Alpine and
+  Void with musl again, which stopped 0.9.0 there.
+- libtam 0.51.0: the messages that the dock and its applets share.
+- tam 0.117.0: tam-image-update works on a computer with one system, and
+  a system started from USB can undo a failed update there. Grow builds
+  tam-lets.

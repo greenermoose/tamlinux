@@ -6,6 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.9.1]
+
+- The dock can move: hold Meta and drag it with the left button to the top or bottom edge. An outline shows where it will rest, and your windows make room once.
+- tam-lets 0.1.0 (new): the dock's applets, each in a process of its own, so one that stops or hangs does not take the dock with it. Tides is the first. The others are still part of the dock.
+- tam-pane 0.9.11: the Caps Lock composer stays open when the mouse moves, PrtSc photographs it, and its text uses a real font at the display's own size.
+- tam-twig 0.4.66: moves the dock and starts the applets.
+- tam-atom 0.6.24: panels open at their final size on a scaled display.
+- tam-knox 1.2.7: plain 1 to 0 pick a tab. R opens repositories and changes, E the explorer and C the commit graph. It builds on Alpine and Void with musl again, which stopped 0.9.0 there.
+- libtam 0.51.0: the messages that the dock and its applets share.
+- tam 0.117.0: tam-image-update works on a computer with one system, and a system started from USB can undo a failed update there. Grow builds tam-lets.
+- Delivery: `deliveries/tamlinux-0.9.1.json`, first tested on Alpine. Components not named here keep their 0.9.0 pins.
+
 ## [0.9.0]
 
 - Package Newport Beauty `0.9.0` (`deliveries/tamlinux-0.9.0.json`) for Test on Arch, the first 0.9 candidate, with the current `dev` heads of the components. `tam-grid`, `tam-last`, `tam-atom` and `tam-math` are unchanged. The [version notes](notes/tamlinux-0.9.0.txt) say what changes.
