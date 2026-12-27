@@ -1,160 +1,33 @@
 WHATNOW
 
-Updated: 2026-12-27, with W143
+Updated: 2026-12-27, with W144
 
 STATE
-  W143 on dev. 0.9.1 is pinned, for a first Test on Alpine. It is not
-  installed.
 
-  W142 on dev. 0.9.0 is pinned for Test on Arch. It is not installed.
+  Newport Beauty 0.9.1 is in Test (delivery 5d46383, W143). The Arch
+  fresh-clone checks passed for all 23 components. Bear Swamp 0.8.12 is
+  in Run. Northern Torch 0.7.27 remains the latest release.
 
-  W141 on dev. The cultivar name is Newport Beauty, for 0.9. Everything on
-  dev went into 0.9.0.
-
-  W140 on dev. 0.9.0 development: tools/fresh-clone.lua passes on bosgame at
-  the 0.8.12 pins (NB07). Alpine, Void and Gentoo are untested.
-
-  W139 on dev. The 0.8.12 delivery is recorded for Test on Arch. Test,
-  final images and measurements follow.
-
-
-  W138 on dev. The 0.8.11 delivery is recorded for Test on Arch. Test,
-  final images and measurements follow.
-
-  W137 (documents only). Brought P34, P39, P40, ROADMAP, README and the
-  repo map up to date before 0.8.11 is packaged. components.lock still
-  has the 0.8.10 pins.
-
-  W136 on dev. Audited plans and documentation across tamlinux: removed
-  completed plans (P10, P21, P33, P36) and obsolete/fixed bugs (B1-B3),
-  and reconciled P02, P03, P34, P35, P37, P38, ROADMAP, README,
-  VERSIONING, and arch/ maps with current Bear Swamp state.
-
-  W135 on dev. Alpine and Void ask for no GTK portal.
-
-  W134 on dev. The Arch Chromium recipe no longer requires oo7. The
-  Arch and Alpine images leave it out too.
-
-  W133 on dev. packaging/ keeps Chromium's graphics sandbox working on
-  Alpine and Void. Not in a booted image yet.
-
-  W131 on dev. Void's dependency list is shorter. tam-bud needs the
-  matching check before the Void image is built.
-
-  W130 on dev. packaging/alpine and packaging/void build IBus without
-  GTK. On Void the daemon also needs --emoji-extension=disable.
-
-  W129. Fred reviewed P34 M12. 0.8.10 is in Test on Arch. Gentoo
-  remains planned until the USB checks and removal proof are accepted.
-
-  W128 on dev. The 0.8.10 delivery is recorded for Test on Arch. The
-  tam-pane pointer fix (0.8.50) waits for a later candidate.
-
-  W127 on dev. components.lock moves tam-bud to 0.98.5. Everything builds
-  on Arch and tam-bud's suites pass.
-
-  W126 on dev. components.lock adds the Gentoo icon font fix (tam-atom
-  0.6.6, tam-last 0.3.22, tam-bud 0.98.4). The fresh Gentoo VM
-  run passed, with icons drawn.
-
-  W125 on dev. components.lock has the new 0.8.10 pins, including the
-  0.188.0 corpus. The Gentoo VM run passed,
-  but every bar icon was an empty box.
-
-  W124 on dev. Gentoo is glibc again and declares Chromium again.
-
-  W122 on dev, not VM tested. Gentoo dependencies no longer list xdg-desktop-portal-gtk.
-
-  W121 (documents only). Keyboard slices are in
-  plans/P40-keyboard-actions.md.
-  P40 holds the order for every repository.
-
-  W119 on dev. Advanced VERSION to 0.8.10 and added a development
-  ## [0.8.10] CHANGELOG.md section (no delivery record or stage move)
-  so check-sources does not compare updated components.lock against
-  deliveries/tamlinux-0.8.9.json.
-
-  W118 on dev. Updated components.lock to Gentoo-ready pins (including
-  tam-bud 51ec932, libtam 4835d8f, tam-stem d147e90, tam-twig 844b0d2,
-  tam-hide c102b02, tam-last 605ce22, tam-clam 56c5835, tam-knox 046c72b,
-  tam-ring cb0f839; tam-alot stays at a244186 per tam-bud/source-build.json)
-  and dropped mirror from tamlinux-chromium-bin RESTRICT so Portage fetches
-  from local GENTOO_MIRRORS. Ready for Gentoo VM Grow rehearsal.
-
-  0.8.9 (M10, Void with runit) was in Test (delivery 3689682, product
-  6331cba, pins from rehearsal/0.8.9-void 138cfaf; W116). Installed
-  verification passed (tam grow verify, tam start --check 20/20,
-  tam grow help void); desktop battery passed 7/7 on packaged
-  tam-pane 0.8.47.
-
-  Fred accepted M10 and approved M11 in P34 for development on
-  2026-12-21. W115 records the handoff. Reuse verified distribution
-  inputs across trials.
-
-  The Void hardware trial passed on rehearsal/0.8.9-void, product
-  138cfaf, with desktop verification 7/7, glyphs and Wi-Fi. The
-  booted VM passed removal and reboot at 69ba097. The final lock
-  adds tam-atom eaf35c2 and tam-bud a6b6379. Open defects are the
-  doubled boot welcome and missing regulatory.db. The final
-  rehearsal lock advances 12 component pins relative to dev.
-
-  W117 on dev. Declared the gentoo-openrc Portage package groups
-  (build_tools, build_libraries, runtime, desktop_defaults; 57 plain
-  category/package atoms including temporary overlay packages
-  dev-lang/tamlinux-lua, app-misc/brightnessctl, and
-  www-client/tamlinux-chromium-bin) for Bear Swamp in dependencies.json.
-  Kept gentoo-openrc planned in rootstocks.json until acceptance.
-
-  W112 on dev. Declared the void-runit XBPS package groups for Bear
-  Swamp in dependencies.json (including diffutils, versioned lua55,
-  DejaVu/Noto and Void Nerd Font symbols, and desktop portals) while
-  keeping void-runit planned in rootstocks.json.
-
-  Separate work on Compose, keyboard layout and clean Arch desktops
-  is tracked in P35 and P37 through P39.
-
-  0.8.8 (M9, Alpine with OpenRC) was in Test (delivery f8ca20d, product
-  d71a304) before 0.8.9. Grow builds every
-  component on Alpine 3.25.1, and the desktop runs from a console login
-  on a MacBookPro9,2. W98 pins the components. Guided installation
-  from GitHub passed on a clean encrypted HP 15 laptop, and Fred
-  confirmed the desktop there. W99 adds the welcome at the login prompt, and
-  W100 lets an update reuse existing source clones. W101 makes hi work
-  in Alpine's login shell. W102 adds a greeting after login.
-  W103 adds NetworkManager for Wi-Fi.
-  W105 installs the Alpine help for offline reading.
-  Fred accepted Alpine with OpenRC on 2026-12-19. W106 lists it as
-  supported and records the delivery. On Arch, installed verification
-  (tam grow verify, tam start --check 20/20, tam grow help alpine) and
-  the desktop test battery (7/7 on default workspace 9) passed.
-
-  Bear Swamp 0.8.5 (delivery 14beb94) was in Run until 0.8.7. Its
-  hardware checks and offline help passed on three Macs. The earlier
-  0.8.4 trial covered six computers plus software rendering on a seventh.
-
-  0.8.7 is in Run (delivery 7bce47d, product 6027ed2). It updates
-  tam-bud to 0.90.4 / 0.166.4 (B9 unreadable nouveau atomic warning fix
-  and updated source-path install instructions) on top of the 0.8.6
-  Lua 5.5 and tam-moon baseline. Installed verification (tam grow
-  verify, tam start --check) and the
-  full desktop test passed.
-
-  Northern Torch 0.7.27 remains the latest release. See P34 for Bear
-  Swamp progress, tam-zest for the desktop demo and W91 for terminal
-  research. Windows feasibility passed and the WSLg retest passed in
-  0.8.9 (D320). The M1 trial closed at tam-zest 0.3.4; remaining Mac
-  items moved past 0.8 (D344).
+  W144 updates ROADMAP.md. Dock placement and tides start M19. Weather,
+  agents, system information, calendar and monitor still run in the dock.
 
 NEXT
 
-  1. Follow P34 M12. The four images are joined and started on the
-     comparison MacBook, and M11 is closed. Package and Test of 0.8.11
-     come next, on Fred's words. Then build the final images.
-  2. Establish how to verify the same component pins on all four
-     rootstocks. Current delivery records name Arch.
+  1. Try the packaged dock on real displays and tides on both edges.
+     Follow tam-twig P15 and tam-lets P01. Weather waits for Fred's
+     acceptance of tides. Move one applet at a time.
+  2. Check Alpine test dependencies and results for tam-pane, tam-twig
+     and tam-atom. Repeat tools/fresh-clone.lua at the final pins on
+     all four Linux rootstocks. Record skipped tests separately.
+  3. For keyboard actions, follow plans/P40-keyboard-actions.md.
+     P35 and P37 through P39 cover the other desktop work.
 
 WAITING FOR FRED
 
-  Normal-use feedback on 0.8.10. Future stage decisions and privileged
-  steps need separate approval. The USB-Ethernet adapter has arrived
-  and its direct-link trial runs in 0.8.11 (D344).
+  Dock and tides trials, normal-use feedback and separate stage words.
+
+WATCH OUT
+
+  Keep prepared delivery records intact. Multiple candidates can serve
+  one milestone. The final Arch trials cover Internet, direct Ethernet
+  and removable media. Check earlier Void findings in W116 before reuse.

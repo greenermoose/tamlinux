@@ -4,7 +4,7 @@
 repository, developed in public on branch `dev`.
 
 - **Current version:** Bear Swamp `0.8.12` in Run · latest release [Northern Torch `0.7.27`](https://github.com/greenermoose/tamlinux/releases/tag/v0.7.27)
-- **Progress:** M1–M11 are complete. The [0.8.12 delivery](deliveries/tamlinux-0.8.12.json) has been in Run on Arch since 2026-12-26; Gentoo with OpenRC was accepted on 2026-12-24. M12 images for Gentoo, Arch, Alpine and Void are built, joined and tried on the older MacBook; final images, measurements, fleet acceptance and Release follow. Fred chose Alpine as the recommended rootstock on 2026-12-24. K89 closed under D344; Mac carries moved past 0.8. Remaining Mac app work continues in [tam-zest](https://github.com/greenermoose/tam-zest).
+- **Progress:** [Newport Beauty 0.9.1](notes/tamlinux-0.9.1.txt) is in Test. The [delivery](deliveries/tamlinux-0.9.1.json) includes dock dragging and tides, the first applet in its own process. Alpine remains the recommended rootstock.
 - **Versioning:** Cultivars name minor workstation releases. Phase IDs
   follow milestone order and plan IDs are independent. See [VERSIONING.md](VERSIONING.md).
 
@@ -15,8 +15,8 @@ repository, developed in public on branch `dev`.
 | **PH01** | 0.4.8–0.5.12 | Standalone Tamlinux and the Blue Sparkler input and appearance baseline | [P32-early-releases.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P32-early-releases.md) | Done (2026-11-01) |
 | **PH02** | 0.6.42 | KBN WB dependable Arch/Hyprland baseline and locked source installs across the fleet | [P01-kbn-wb-baseline.md](https://github.com/greenermoose/tamlinux/blob/3ef0f6ea3bed0df93b7113580058299203994512/plans/P01-kbn-wb-baseline.md) | Done (2026-11-27) |
 | **PH03** | 0.7.x | Northern Torch: native desktop, Arch dependency closure, fleet acceptance and Release | [P33-northern-torch.md](https://github.com/greenermoose/tamlinux/blob/a9c6b1ce314ebaf456d32790a0b221876cac638f/plans/P33-northern-torch.md) | Done (Released at 0.7.27, 2026-12-13) |
-| **PH04** | 0.8.0–0.8.12 | Bear Swamp: guided installation across computers, a desktop demo for Windows, then macOS, Arch/Alpine/Void/Gentoo rootstocks, and a measured choice of the preferred Linux rootstock | [P34-bear-swamp.md](plans/P34-bear-swamp.md) | Active (`0.8.0`–`0.8.11` done; `0.8.12` in Run on Arch, not released) |
-| **PH05** | 0.9 | Newport Beauty: one consistent set of programs and repositories, ready for beta testers | [0.9 One system, ready for beta testers](#09--full-program-set-locking-and-voice) | Goals approved 2026-12-26 |
+| **PH04** | 0.8.0–0.8.12 | Bear Swamp: guided installation across computers, a desktop demo for Windows, then macOS, Arch/Alpine/Void/Gentoo rootstocks, and a measured choice of the preferred Linux rootstock | [P34-bear-swamp.md](plans/P34-bear-swamp.md) | 0.8.12 in Run on Arch |
+| **PH05** | 0.9 | Newport Beauty: one consistent set of programs and repositories, ready for beta testers | [0.9 One system, ready for beta testers](#09--full-program-set-locking-and-voice) | In progress (0.9.1 in Test) |
 | **PH06** | 0.10 | Nash Pendula: GitLab migration, website and public beta announcement | [0.10 Migration, website and beta](#010--migration-website-and-beta) | Planned |
 | **PH07** | 1.0.0 | Craftsbury Flats: bug squash and public distribution | [1.0 Distribution](#10--distribution) | Planned |
 | **PH08** | 1.1–1.3 | Postus (TBD), native Void packaging pilot, and minimal-base proofs | [P03-base-operating-system.md](plans/P03-base-operating-system.md) | Planned |
@@ -98,24 +98,30 @@ accepted hardware stop leaves that computer unsupported.
 | **0.8.9** | M10 — Prove a Void Linux rootstock with runit, and review the existing Windows WSLg trial. | Done (Void accepted 2026-12-21, Windows WSLg accepted 2026-12-20, D320; [delivery](deliveries/tamlinux-0.8.9.json) tested 2026-12-21) |
 | **0.8.10** | M11 — Prove a Gentoo Linux rootstock with OpenRC and binary packages, installed from a USB drive written with Gentoo's minimal installation CD (D317). | Done (Gentoo accepted 2026-12-24; [delivery](deliveries/tamlinux-0.8.10.json) tested on Arch, superseded) |
 | **0.8.11** | M12 — Compare Arch, Alpine, Void and Gentoo on both machines, choose the preferred rootstock, then complete fleet acceptance and Release. | Done (Gentoo, Arch, Alpine and Void images built, joined and tried on the older MacBook; [delivery](deliveries/tamlinux-0.8.11.json) tested on Arch 2026-12-25, superseded; rest of M12 moved to 0.8.12, D351) |
-| **0.8.12** | M12 — Fix the faults found in 0.8.11, then the final images, measurements and Release (D351). The last Bear Swamp version (D353). | [In Run](deliveries/tamlinux-0.8.12.json) on Arch since 2026-12-26; [M12](plans/P34-bear-swamp.md#m12-implementation) continues, not released |
+| **0.8.12** | M12 — Fix the faults found in 0.8.11. Last Bear Swamp version. | [In Run](deliveries/tamlinux-0.8.12.json) on Arch since 2026-12-26. The Arch install trials and fleet check moved to 0.9. |
 
 <a id="09--full-program-set-locking-and-voice"></a>
 
 ### Phase PH05: Newport Beauty, one system ready for beta testers (0.9)
 
-Fred approved these goals on 2026-12-26 (D354).
+Goals approved on 2026-12-26.
 
 - **One look and feel.** The terminal programs share one interface library,
-  with the same keys and full mouse and keyboard use.
+  and graphical programs use `tam-atom`. Both support keyboard and mouse.
+  Programs share key files that reload on request. Use `g` for guidance,
+  `Ctrl+G` when typing and `Meta+G` on the desktop or in `tam-balm`.
 - **Files.** `tam-file`, `tam-view`, `tam-dump` and `tam-open` work together
   to browse and open any file.
 - **Email, as a preview.** `tam-clif` and `tam-ring` start with download only,
-  then marks and moves, then sending.
+  then marks and moves, then sending. Each step requires daily use and
+  acceptance before the next begins.
 - **The console after login.** `tam-balm` starts at login on every rootstock.
 - **A simpler `tam`.** Separate programs for installing and updating, starting
   programs and reading help, with contextual help everywhere.
-- **`tam-lets`.** A new repository for the programs behind the bar's widgets.
+- **`tam-lets`.** [Tides](https://github.com/greenermoose/tam-lets/blob/dev/plans/P01-applets.md)
+  gets a desktop trial before weather moves. Agents, system information,
+  calendar and monitor follow. Check saved placement on every display,
+  fault isolation and idle cost against 0.8.12, then accept all six in daily use.
 - **Locking and desktop faults.** `tam-hide` locks when idle and before sleep.
   Notifications, Mirror mode and live theme switching work.
 - **Repositories ready to move.** Each one is reviewed, and builds and passes
@@ -124,20 +130,25 @@ Fred approved these goals on 2026-12-26 (D354).
 Reading PDFs is enough for 0.9. PDF editing and fleet voice transcription wait
 for a later version.
 
-The planned order is below. A fix to a tested version takes the next number
-and moves later ones up.
+A milestone can span several candidates. The first two numbers identify
+recorded deliveries. Later numbers are targets and can move. Keep the
+milestone IDs and the history of tested candidates when targets change.
 
 | Version | Milestone | Outcome |
 | --- | --- | --- |
-| **0.9.0** | M13 | One shared terminal interface, tried in `tam-file`. |
-| **0.9.1** | M19 | The dock, and its applets in `tam-lets`. |
-| **0.9.2** | M14 | Download-only mail. |
-| **0.9.3** | M15 | Files: open, copy, move, delete and restore. |
-| **0.9.4** | M16 | Screen locking and desktop faults. |
-| **0.9.5** | M17 | `tam-balm` after login. |
-| **0.9.6** | M18 | A simpler `tam` and help in every program. |
-| **0.9.7** | M20 | Remaining programs, then mail marks, moves and sending. |
-| **0.9.8** | M21 | Repository review and final acceptance. |
+| 0.9.0 | M13 | Shared terminal interface tried in `tam-file` and a fresh-clone check. |
+| 0.9.1 | M19 | Dock dragging and tides in Test. Finish all six applets in later candidates. |
+| 0.9.2 | M14 | Accept download-only mail on Alpine and a systemd system. |
+| 0.9.3 | M15 | Open, copy, move, rename, delete and restore files. |
+| 0.9.4 | M16 | Prove idle and sleep locking separately from desktop and laptop fixes. |
+| 0.9.5 | M17 | Prove the escape to Bash before making `tam-balm` the login default. |
+| 0.9.6 | M18 | Simplify `tam`, preserve old commands and provide offline contextual help. |
+| 0.9.7 | M20 | Accept the remaining programs independently of mail. Accept marks and moves before sending. |
+| 0.9.8 | M21 | Finish repository reviews, prove one delivery on all four rootstocks and the fleet, then Run and Release. |
+
+Review each repository as it changes. Check portability early, starting with
+Alpine. Repeat the fresh-clone checks at the final pins on Alpine, Arch,
+Gentoo and Void. The last row sets no limit on the number of candidates.
 
 Prove the
 Arch installs by Internet, direct Ethernet and removable media, and check

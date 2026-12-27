@@ -1,0 +1,27 @@
+W144 NEWPORT BEAUTY MILESTONES
+
+Date: 2026-12-27
+AI harness: codex 0.180.0
+AI model: gpt-6.3-astra
+
+GUIDANCE
+
+  Fred: "Examine the plans for Tamlinux 0.9.1 across all repos. Do they
+  make sense?" (excerpt)
+  Fred: "Do the next planning slice: reconcile [redacted: private plan],
+  the checklist, both roadmaps, and the next-slice runbook." (excerpt)
+
+DONE
+
+  - Compared the 0.9.1 delivery and notes with the dock and applet plans.
+  - Checked all nine milestone mappings. Kept the first two deliveries
+    fixed and identified later numbers as targets.
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  Try dock placement and tides. The remaining five applets and the
+  full idle measurements belong to later builds.
