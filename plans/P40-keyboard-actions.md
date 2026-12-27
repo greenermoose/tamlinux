@@ -179,6 +179,7 @@ are Fred's trials, and their status is kept here.
 | KB27 | tam-stem `plans/P02-keyboard-helpers.md` | 0.3.27 | Retire or keep the XCompose helper | KB20 |
 | KB28 | tam-bud `plans/P04-keyboard-builds.md` | 0.109.4 | Check the keyboard libraries in builds | KB10, KB20 |
 | KB29 | tam-alot `plans/P15-accessibility-input-locale.md` | set when it lands | Teach the keyboard lesson | KB13, KB15, KB22, KT4 |
+| KB30 | tam-balm `plans/P05-macros.md` | 0.4.4 | Type text macros on the text console | KB08 |
 
 KB27 and KB29 can start at once. KB26 waits for tam-clif's own 0.6.0. A trial
 does not hold back later agent slices, except that KB29 waits for KT4.
