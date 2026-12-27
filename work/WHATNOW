@@ -1,10 +1,12 @@
 WHATNOW
 
-Updated: 2026-12-27, with W141
+Updated: 2026-12-27, with W142
 
 STATE
+  W142 on dev. 0.9.0 is pinned for Test on Arch. It is not installed.
+
   W141 on dev. The cultivar name is Newport Beauty, for 0.9. Everything on
-  dev is to go in 0.9.0; the pins are still those of 0.8.12.
+  dev went into 0.9.0.
 
   W140 on dev. 0.9.0 development: tools/fresh-clone.lua passes on bosgame at
   the 0.8.12 pins (NB07). Alpine, Void and Gentoo are untested.

@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.9.0]
+
+- Package Newport Beauty `0.9.0` (`deliveries/tamlinux-0.9.0.json`) for Test on Arch, the first 0.9 candidate, with the current `dev` heads of the components. `tam-grid`, `tam-last`, `tam-atom` and `tam-math` are unchanged. The [version notes](notes/tamlinux-0.9.0.txt) say what changes.
+- `CULTIVAR` is Newport Beauty, and `dependencies.json` and `rootstocks.json` name it. Arch also asks for `isync`.
+- `tools/fresh-clone.lua` checks every component from a fresh clone.
+
 ## [0.8.12]
 
 - Package Bear Swamp `0.8.12` (`deliveries/tamlinux-0.8.12.json`) for Test on Arch, with fixes for the faults found in 0.8.11 and `tam-balm` `0.4.0`, the text console. `tam-moon` keeps its 0.8.11 pin; its newer commit changes only tests. The [version notes](notes/tamlinux-0.8.12.txt) say what changes.

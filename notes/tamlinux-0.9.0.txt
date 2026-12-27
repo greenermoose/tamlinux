@@ -1,0 +1,40 @@
+Tamlinux 0.9.0 version notes
+
+Changes since Tamlinux 0.8.12 (first Newport Beauty 0.9 candidate).
+
+- libtam 0.50.0: one shared terminal interface, with lists, menus,
+  prompts, a status line, colors and the mouse. Programs read key files
+  and reload them. Pausing a program opened by another returns you to
+  the shell.
+- tam-file 0.3.11: three columns that follow the pointer. Open a file and
+  come back to the same row. New keys: g opens the help, and G, h and l
+  no longer move.
+- tam-view 0.4.23: the shared interface, with mouse control and Ctrl+O to
+  open another file. Some keys changed; press g for the list.
+- tam-knox 1.2.4: one key for each action, plain letters for Git actions
+  and the mouse. Sync now runs without asking, except on protected
+  branches.
+- tam-dump 0.5.3: g opens the guide and j jumps.
+- tam-stem 0.3.27: tam-open opens text in tam-view, data in tam-dump and
+  folders in tam-file, and says why when it cannot. The tree in the login
+  welcome has color.
+- tam-pane 0.9.5: Mirror Mode shows one arrangement on every display. In
+  Set Mode, Meta and a number goes to that tag.
+- tam-twig 0.4.64: Set Mode shows the tags each display can reach. The
+  tides widget shows NOAA predictions for the nearest station.
+- tam-balm 0.4.4: Meta+Alt and a key types a text macro.
+- tam-clif 0.6.2 (preview): downloads mail with Ctrl+U or on a timer
+  that is off until you turn it on. It does not send mail.
+- tam-ring 0.4.8: app passwords and Gmail and Yahoo presets. No core dump
+  is written while a secret is in memory.
+- tam-hide 0.3.10: locking works without systemd. This version does not
+  turn on locking when idle.
+- tam-edit 1.5.2 and tam-clam 0.5.3: key hints on the left of the bottom
+  row, version on the right.
+- tam-keys 0.3.7: tam-keys reload reads the key files again.
+- tam 0.115.2: a new installation gets your time zone, resolves names on
+  Arch and prints the welcome once on Void and Gentoo. tam-image-update
+  takes its sources from /etc/tamlinux/mirrors.
+- tam knowledge 0.190.0: the same words throughout for display, desktop,
+  workspace, dock, window, backdrop and tag.
+- Arch now installs isync, which mail download uses.

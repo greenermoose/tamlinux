@@ -1,0 +1,25 @@
+W142 PACKAGE TAMLINUX 0.9.0
+
+Date: 2026-12-27
+AI harness: Claude Code 2.1.358
+AI model: claude-sonnet-5-6
+
+GUIDANCE
+
+  Fred: "Include the latest versions from the dev branches of programs
+  that are in tamlinux 0.9.x"
+  Fred: "On bosgame, package up and test Tamlinux 0.9.0."
+
+DONE
+
+  - components.lock pins the dev heads. Notes and changelog written.
+  - The delivery record follows in the next commit.
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  The Test result and the Test report are recorded in the private stage
+  records.
