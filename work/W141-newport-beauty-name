@@ -1,0 +1,28 @@
+W141 NEWPORT BEAUTY CULTIVAR NAME
+
+Date: 2026-12-27
+AI harness: Claude Code 2.1.358
+AI model: claude-sonnet-5-6
+
+GUIDANCE
+
+  Fred: "Let's create Tamlinux 0.9.0 so we can test it on bosgame. What
+  should be included?"
+  Fred: "Yes, include everything on dev in Tamlinux 0.9.0"
+
+DONE
+
+  - CULTIVAR is Newport Beauty.
+  - dependencies.json has the package lists under Newport Beauty, series
+    0.9. rootstocks.json adds it as in development.
+  - tam-bud 0.115.1 names it for new installs.
+  - No pins changed. No stage moved.
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  Run tools/fresh-clone.lua at the dev revisions. Pins wait for Fred's
+  "Package and test".

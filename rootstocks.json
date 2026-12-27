@@ -106,6 +106,16 @@
     }
   },
   "cultivars": {
+    "Newport Beauty": {
+      "series": "0.9",
+      "status": "development",
+      "rootstocks": [
+        "arch-systemd",
+        "alpine-openrc",
+        "void-runit",
+        "gentoo-openrc"
+      ]
+    },
     "Bear Swamp": {
       "series": "0.8",
       "status": "current",

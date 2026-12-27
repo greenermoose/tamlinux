@@ -2,8 +2,8 @@
   "schema": 1,
   "description": "Public third-party ecosystem dependencies required to build and run each Tamlinux cultivar on each supported rootstock.",
   "cultivars": {
-    "Bear Swamp": {
-      "series": "0.8",
+    "Newport Beauty": {
+      "series": "0.9",
       "rootstocks": {
         "alpine-openrc": {
           "package_manager": "apk",
