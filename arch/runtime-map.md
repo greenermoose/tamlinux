@@ -68,6 +68,7 @@ flowchart TD
         target["tam-pane-session.target<br/>graphical-session.target"]
         dockstart["dock_start.lua"]
         dock["tam-dock<br/>bar, menu, panels"]
+        lets["tam-lets<br/>applets, from 0.9.1"]
         polkit["tam-ring-polkit"]
         sleepw["tam-sleep-watch"]
         crashw["tam-crash-watch"]
@@ -103,6 +104,8 @@ flowchart TD
     target -->|wants| crashw
     crashw -->|notifications over D-Bus to| dock
     dock -->|tam-pane msg over| pane
+    dock -->|starts, one per applet| lets
+    lets -->|panel| pane
     polkit -->|D-Bus agent for| polkitd
     pane -->|on idle runs| locker
     sleepw -->|before sleep locks with| locker
@@ -133,6 +136,7 @@ itself on a private bus. The picture is otherwise the same.
 | xdg-desktop-portal-tamlinux | tam-twig | tam-pane startup hook | tam-pane, D-Bus | Wayland; portal D-Bus API |
 | tam-input | tam-twig | tam-pane startup hook | tam-pane | Wayland input-method protocol |
 | tam-dock | tam-twig | tamlinux-dock.service via dock_start.lua | tam-pane | Wayland layer surfaces; `tam-pane msg` |
+| tam-lets, shown as tam-tides | tam-lets | tam-dock, one for each applet in its layout; from 0.9.1 | tam-dock, tam-pane | socket pair on standard input; Wayland layer surface for the panel |
 | tam-ring-polkit | tam-ring | tam-ring-polkit.service | polkitd, tam-pane | system D-Bus; Wayland overlay |
 | tam-sleep-watch | tam-twig | tam-sleep-watch.service | tam-hide | runs the locker before sleep |
 | tam-crash-watch | tam-twig | tam-crash-watch.service | tam-dock | session D-Bus org.freedesktop.Notifications (tam-dock owns it from tam-twig 0.4.33 on dev) |

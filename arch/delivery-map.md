@@ -12,14 +12,14 @@ flowchart LR
     classDef future stroke-dasharray: 5 5;
 
     subgraph pins["tamlinux repo: records only"]
-        lock["components.lock<br/>21 revisions"]
+        lock["components.lock<br/>22 revisions"]
         deps["dependencies.json<br/>per-rootstock packages"]
         roots["rootstocks.json<br/>Arch, Alpine, Void, Gentoo (planned)"]
         delivery["deliveries/tamlinux-V.json<br/>format-1 source-install"]
         notes["VERSION, CHANGELOG.md,<br/>notes/tamlinux-V.txt"]
     end
 
-    clones["21 Git clones<br/>at the pinned commits"]
+    clones["22 Git clones<br/>at the pinned commits"]
     rootpm["rootstock package manager<br/>pacman, apk, xbps or emerge"]
 
     subgraph grow["tam-bud: Grow"]

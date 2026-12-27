@@ -1,10 +1,12 @@
 # Repo map: where the code lives and what it builds on
 
-The 21 repositories pinned in `components.lock`, grouped by layer, with
+The 22 repositories pinned in `components.lock`, and tam-lets, which
+joins them in 0.9.1, grouped by layer, with
 the build-time links between them. Every pinned component is developed
 in its own same-named repository at `github.com/greenermoose/<name>`,
 so a node name is both the component and the repo. Drawn on 2026-12-21
-from each clone's `Makefile` and `README`; the link arrows are only the
+from each clone's `Makefile` and `README`, with tam-balm and tam-lets
+added on 2026-12-27; the link arrows are only the
 ones those Makefiles state. For which processes start and talk to each
 other, see [runtime-map.md](runtime-map.md).
 
@@ -15,7 +17,7 @@ target when it is installed and works without it.
 flowchart BT
     classDef future stroke-dasharray: 5 5;
 
-    lock["tamlinux: components.lock<br/>21 pinned commits"]
+    lock["tamlinux: components.lock<br/>22 pinned commits"]
 
     subgraph foundation["Foundation libraries"]
         libtam["libtam<br/>C foundation: D-Bus, keymap,<br/>KMS, session, Wayland wire"]
@@ -30,6 +32,8 @@ flowchart BT
         hide["tam-hide<br/>locker and tam-hided"]
         ring["tam-ring<br/>tam-ring, tam-ring-polkit"]
         keys["tam-keys<br/>keybinding explorer"]
+        balm["tam-balm<br/>text console"]
+        lets["tam-lets<br/>dock applets"]
     end
 
     subgraph gui["Graphical programs"]
@@ -63,6 +67,9 @@ flowchart BT
     ring -->|tam-ring-polkit builds on| atom
     keys -->|builds on| libtam
     keys -->|builds on| atom
+    balm -->|builds on| libtam
+    lets -->|builds on| libtam
+    lets -->|builds on| atom
     last -->|builds on| libtam
     math -->|builds on| libtam
     math -->|builds on| atom
@@ -109,14 +116,13 @@ full per-rootstock list is `dependencies.json`.
 | 19 | tam-file | terminal | directory browser | tam-file | libtam |
 | 20 | tam-ring | desktop | authorization: OAuth token CLI and polkit agent | tam-ring, tam-ring-polkit | libtam, tam-atom |
 | 21 | tam-math | graphical | calculator (Meta+M) | tam-math | libtam, tam-atom |
+| 22 | tam-balm | desktop | full-screen text console that draws on the display itself, without a graphical desktop | tam-balm | libtam |
+| 23 | tam-lets | desktop | the applets in the dock's bar, each in a process of its own; pinned from 0.9.1 | tam-lets | libtam, tam-atom |
 
 ## Related repositories that are not pinned
 
 - **tam-idol**: the repository standard every README cites ("Follows
   the tam-idol 1.8.1 standard"). No program in it.
-- **tam-balm**: a full-screen text console that draws on the display
-  itself, without a graphical desktop. In development; no Tamlinux
-  version includes it yet.
 - **tam-zest**: runs Tamlinux in a web browser, from a web server on the
   visitor's own computer, so people can try it on Windows and macOS
   (D347); not pinned in `components.lock`.
