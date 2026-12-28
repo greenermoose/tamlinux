@@ -14,7 +14,7 @@ Changes since Tamlinux 0.9.2.
   and slurp.
 - tam-pane 0.9.24 and tam-balm 0.4.5: the tree wallpaper, and an easy
   way out if tam-balm hangs on the console.
-- tam-stem 0.3.33: About shows the cultivar, version and rootstock, and
+- tam-stem 0.3.34: About shows the cultivar, version and rootstock, and
   works from any path.
 - tam 0.121.2: Grow sets up the console login, measures what it
   installs, checks feature prerequisites, trims Arch programs and no

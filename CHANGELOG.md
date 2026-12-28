@@ -12,7 +12,7 @@ as defined in [`VERSIONING.md`](VERSIONING.md).
 - Backdrops show the Tamlinux tree. Theme background and preview images are gone, with the commands and menu rows that set them, so the install is much smaller. Your own background files are kept but no longer read.
 - tam-twig 0.4.83: a new Go menu with Quick Launch, search and power actions. Screenshots use our own tam-shot and tam-pick instead of grim and slurp.
 - tam-pane 0.9.24 and tam-balm 0.4.5: the tree wallpaper, and an easy way out if tam-balm hangs on the console.
-- tam-stem 0.3.33: About shows the cultivar, version and rootstock, and works from any path.
+- tam-stem 0.3.34: About shows the cultivar, version and rootstock, and works from any path.
 - tam 0.121.2: Grow sets up the console login, measures what it installs, checks feature prerequisites, trims Arch programs and no longer asks for grim or slurp.
 - tam-glot 0.1.3: fixes reading some DOCX files and inline content.
 - tam-lets 0.3.4: the agent usage collectors share one helper.
