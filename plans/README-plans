@@ -51,6 +51,7 @@ IN THIS REPOSITORY
   P38   a clean Arch desktop without GTK or Qt
   P39   following the session's keyboard layout in Ta and tam-last
   P40   the composer, keyboard actions and text macros
+  P41   faster builds and shared libraries
 
   Finished plans are removed from this folder; Git keeps them. PH01
   (P32), PH02 (P01), PH03 (P33), P10, P21 and P36 are done or retired,

@@ -13,6 +13,7 @@ usage: lua tools/fresh-clone.lua --source DIR_OR_URL [options]
                  build against are still built and installed
   --lua NAME     Lua command for make (default: lua5.5 off Arch, else lua)
   --keep         keep sources and the prefix after a passing run
+  --profile      measure builds and incremental edits in the disposable clones
 ]]
 
 -- Components that others build against, in the order they must be built.
@@ -57,6 +58,8 @@ do
     if name == "help" then io.write(USAGE) os.exit(0) end
     if name == "keep" then
       options.keep = true
+    elseif name == "profile" then
+      options.profile = true
     elseif name and takes_value[name] then
       index = index + 1
       options[name] = arg[index] or die("--" .. name .. " needs a value")
@@ -158,13 +161,26 @@ local lua_paths = " " .. quote("LUA_CPATH=" .. prefix .. "/lib/lua/5.5/?.so;;") 
   .. quote("LUA_PATH=" .. src .. "/libtam/lua/?.lua;" .. prefix .. "/share/tamlinux/lua/?.lua;;")
 
 local jobs = capture("nproc") or "2"
+local profile = work .. "/profile.tsv"
+if options.profile then
+  local file = assert(io.open(profile, "w"))
+  file:write("component\tphase\twall_s\tcpu_s\tmaxrss_kib\tcc_commands\tstatus\n")
+  file:close()
+end
 
 local function step(name, phase, command)
   local log = logs .. "/" .. name .. "." .. phase .. ".log"
   io.write("  ", phase, " ... ")
   io.flush()
   local start = os.time()
-  local ok = run("{ " .. command .. " ; } </dev/null >" .. quote(log) .. " 2>&1")
+  local ok
+  if options.profile and phase ~= "clone" then
+    ok = run(quote(arg[-1]) .. " " .. quote(here .. "/measure.lua") .. " "
+      .. quote(profile) .. " " .. quote(name) .. " " .. quote(phase) .. " "
+      .. quote(log) .. " " .. quote(command))
+  else
+    ok = run("{ " .. command .. " ; } </dev/null >" .. quote(log) .. " 2>&1")
+  end
   io.write(ok and "ok" or "FAILED", " (", os.time() - start, " s)\n")
   if not ok then
     io.write("    log: ", log, "\n")
@@ -192,6 +208,24 @@ local function make(name)
     .. (name ~= "tam-moon" and lua_paths or "") .. " make" .. make_lua
 end
 
+-- Only touch inputs in the newly created clone. Use the same representative
+-- source and header across runs and print their paths alongside the timing.
+local function incremental(name, command)
+  if not step(name, "repeat", command) then return false end
+  if name == "tam-alot" then return true end
+  local dir = src .. "/" .. name
+  for _, probe in ipairs({ { "source", "'src/*.c'" }, { "header", "'src/*.h' 'include/*.h'" },
+                           { "version", "VERSION" } }) do
+    local path = capture("git -C " .. quote(dir) .. " ls-files -- " .. probe[2] .. " | head -1")
+    if path and path ~= "" then
+      io.write("    ", probe[1], " ", path, "\n")
+      if not run("touch -ch -- " .. quote(dir .. "/" .. path))
+        or not step(name, probe[1], command) then return false end
+    end
+  end
+  return true
+end
+
 -- Build and install everything before testing anything: some tests run
 -- programs that are built later.
 io.write("\nbuild and install\n")
@@ -199,9 +233,14 @@ for index, name in ipairs(order) do
   local entry = result[name]
   if entry.clone then
     io.write("[", index, "/", #order, "] ", name, "\n")
-    entry.build = step(name, "build", make(name) .. " -j" .. jobs)
+    local command = make(name) .. " -j" .. jobs
+    if options.profile and name == "tam-alot" then command = command .. " corpus" end
+    entry.build = step(name, "build", command)
     if entry.build then
-      entry.install = step(name, "install", make(name) .. " " .. (INSTALL_GOALS[name] or "install"))
+      entry.install = step(name, "install", make(name) .. " -j" .. jobs .. " " .. (INSTALL_GOALS[name] or "install"))
+      if options.profile and entry.install then
+        entry.incremental = incremental(name, command .. (name == "tam-bud" and " command" or ""))
+      end
     end
   end
 end
@@ -228,7 +267,7 @@ local lines, failed = {}, 0
 for _, name in ipairs(order) do
   local entry = result[name]
   local bad
-  for _, phase in ipairs({ "clone", "build", "install", "test" }) do
+  for _, phase in ipairs({ "clone", "build", "install", "incremental", "test" }) do
     if entry[phase] == false then bad = phase break end
   end
   if bad then failed = failed + 1 end

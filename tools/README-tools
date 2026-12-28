@@ -31,4 +31,11 @@ component failed and 2 when the run could not start. --help lists the options.
 
 Some tests bind Wayland sockets, so an agent runs this outside its sandbox.
 
+--profile also measures each component: a build, an install, a repeat with
+nothing changed, and rebuilds after touching one source file, one header and
+VERSION. It writes profile.tsv in the work folder with the time, CPU time,
+largest process and compiler commands of each step. It needs Lua 5.5 with
+tam-moon's ffi module. Run nothing else at the same time, and compare
+medians of three runs. --lock takes another list of pins.
+
 Test the tool itself with "lua tools/test-fresh-clone.lua".

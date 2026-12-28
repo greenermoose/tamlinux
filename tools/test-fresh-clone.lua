@@ -85,5 +85,12 @@ ok, out = check("only", { good, bad_test }, "--only good")
 assert(ok, out)
 assert(out:match("bad%-test +%x+ +built, not tested"), out)
 
+if pcall(require, "ffi") then
+  ok, out = check("profile", { good, bad_build }, "--profile")
+  assert(not ok and out:match("bad%-build +%x+ +FAIL build"), out)
+  local report = read(root .. "/profile/profile.tsv")
+  assert(report:find("good\trepeat\t", 1, true) and report:find("bad-build\tbuild\t", 1, true), report)
+end
+
 assert(run("rm -rf -- " .. quote(root)))
 print("fresh-clone: all tests passed")
