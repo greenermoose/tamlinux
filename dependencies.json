@@ -83,9 +83,7 @@
               "pipewire-pulse",
               "pipewire-alsa",
               "wireplumber",
-              "xdg-desktop-portal",
-              "grim",
-              "slurp"
+              "xdg-desktop-portal"
             ],
             "desktop_defaults": [
               "adwaita-icon-theme",
@@ -143,9 +141,7 @@
               "pipewire-alsa",
               "wireplumber",
               "xdg-desktop-portal",
-              "xdg-desktop-portal-gtk",
-              "grim",
-              "slurp"
+              "xdg-desktop-portal-gtk"
             ],
             "desktop_defaults": [
               "adwaita-cursors",
@@ -176,8 +172,6 @@
               "gdk-pixbuf2",
               "libpipewire",
               "libpng",
-              "grim",
-              "slurp",
               "xdg-desktop-portal",
               "xdg-desktop-portal-gtk"
             ]
@@ -242,9 +236,7 @@
               "sys-apps/grep",
               "app-misc/brightnessctl",
               "media-video/wireplumber",
-              "sys-apps/xdg-desktop-portal",
-              "gui-apps/grim",
-              "gui-apps/slurp"
+              "sys-apps/xdg-desktop-portal"
             ],
             "desktop_defaults": [
               "x11-themes/adwaita-icon-theme",
@@ -328,9 +320,7 @@
               "pipewire",
               "alsa-pipewire",
               "wireplumber",
-              "xdg-desktop-portal",
-              "grim",
-              "slurp"
+              "xdg-desktop-portal"
             ],
             "desktop_defaults": [
               "adwaita-icon-theme",
@@ -388,9 +378,7 @@
               "pipewire-alsa",
               "wireplumber",
               "xdg-desktop-portal",
-              "xdg-desktop-portal-gtk",
-              "grim",
-              "slurp"
+              "xdg-desktop-portal-gtk"
             ],
             "desktop_defaults": [
               "adwaita-cursors",
@@ -415,8 +403,6 @@
               "glib2",
               "libpipewire",
               "libpng",
-              "grim",
-              "slurp",
               "xdg-desktop-portal",
               "xdg-desktop-portal-gtk"
             ]

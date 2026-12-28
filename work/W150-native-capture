@@ -1,0 +1,27 @@
+W150 NEWPORT BEAUTY NO LONGER ASKS FOR GRIM OR SLURP
+
+Date: 2026-12-28
+AI harness: Claude Code
+AI model: claude-sonnet-5-6
+Commits: the one that adds this record
+
+GUIDANCE
+
+  Fred: "Codex is out of tokens. Take over any work it was in the middle
+  of doing, and complete it."
+
+DONE
+
+  - Removed grim and slurp from dependencies.json on all four
+    rootstocks. tam-twig 0.4.80 builds tam-shot and tam-pick instead.
+  - Checked that the file is still valid JSON.
+
+FAILED
+
+  - Nothing.
+
+HANDOFF
+
+  - Pin tam-twig 0.4.80 and tam-bud 0.121.1 together for 0.9.3.
+  - Removing the two packages from an installed machine is a separate
+    step that needs Fred's approval.

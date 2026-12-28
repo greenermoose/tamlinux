@@ -26,8 +26,8 @@
   `tam-bud 0.120.0` (`grow/arch-packages`) and the other three rootstocks.
   `tam-taos` now requires `cairo` (so step 8 removes `cairo` from
   `tam-hide` only, not from Newport Beauty), and `xdg-desktop-portal-gtk`
-  still supplies FileChooser fallback. `grim` and `slurp` remain declared
-  until `tam-twig`'s native capture replacement (step 9) lands on `dev`.
+  still supplies FileChooser fallback. `grim` and `slurp` left the
+  dependency lists with `tam-twig` 0.4.80 (step 9, W150).
 - **Kind:** Supporting plan for PH04 ([P34](P34-bear-swamp.md)).
 - **Target:** 45 packages to 39 after phase 1 and 33 after phase 2.
 
