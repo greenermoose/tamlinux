@@ -3,6 +3,12 @@
 **Status** — In progress, for Tamlinux 0.9.2. WS01 and WS02 are done.
 Next: WS03. WS07 can be done at the same time by another agent.
 
+**The workshop itself comes first** (Fred, 2026-12-27): "first let's get the
+mechanics of the workshop itself ironed out, then I'll use the workshop to
+explore design ideas for the dock bar." Do not add or change dock designs
+until he asks for a specific one. Today and Quiet are there to try the
+workshop with.
+
 ## Goal
 
 An agent shows Fred several designs of the same thing. Fred uses each one,
@@ -48,8 +54,9 @@ Fred decided these on 2026-12-27.
   `tam-stem`. No workshop code goes in a private repository.
 - Each display has a role, and Fred can change it. By default the control
   panel is on the left, the showcase in the middle, prompting on the right.
-- The first designs are about the graphical dock: Today, Quiet, Islands and
-  Named.
+- The first designs are about the graphical dock. Today and Quiet exist.
+  Fred will ask for the next ones himself, after the mechanics work well, and
+  give his opinion then. Islands and Named are ideas until he asks.
 - The dock Fred uses every day is never touched. A design that needs new
   code uses a second build.
 - Workshops written for one question stay in
@@ -131,9 +138,9 @@ installs it and restarts the desktop. Say so in the report.
 
 ### WS04 — The Islands design
 
-- **Status:** todo
-- **Who:** agent
-- **Needs:** WS02
+- **Status:** idea, waits for Fred to ask for it
+- **Who:** agent, on Fred's request
+- **Needs:** WS06
 - **Repositories:** tam-twig
 
 **Goal.** The dock as three separate rounded groups, with the backdrop
@@ -154,9 +161,9 @@ from the right group, and `build/tam-dock` contains no `TAM_DOCK_DESIGN`.
 
 ### WS05 — The Named design
 
-- **Status:** todo
-- **Who:** agent
-- **Needs:** WS04
+- **Status:** idea, waits for Fred to ask for it
+- **Who:** agent, on Fred's request
+- **Needs:** WS06
 - **Repositories:** tam-twig
 
 **Goal.** Fewer dock items, each with a short word beside its icon, such as
@@ -166,17 +173,27 @@ the network's name or the volume.
 the dock is still in one list, as in Quiet. Words must not make the items
 move about when they change: give each one a steady width.
 
-**Checks and Done when.** As WS04.
+**Checks and Done when.** As WS04, whose notes on the code apply to any
+design that Fred asks for.
 
-### WS06 — Fred tries the four dock designs
+### WS06 — Fred tries how the workshop works
 
 - **Status:** todo
 - **Who:** Fred
-- **Needs:** WS03, WS05
+- **Needs:** WS03
 
-Fred runs `tam-workshop`, uses each design, and presses Choose and Note.
-`tam-workshop picks` prints what he said. Copy that here. Ask whether
-anything in the workshop itself got in the way.
+Fred runs `tam-workshop` and judges the workshop, not the designs. He can say
+what bothers him at any time before this too. Worth trying:
+
+- starting it, and quitting it with `q` and by closing the panel
+- Next, Back, Reset, Choose and Note, by mouse and by keyboard
+- giving the displays other roles on the Displays page
+- `Meta` keys and `Meta`+drag in the showcase, and getting out of it
+- a real click on Quiet's status button, which no agent can test
+
+Write what he reports here. Add each problem as a WS slice of its own, or
+fix it in this one if it is small. When he is content, he asks for the dock
+designs he wants.
 
 ### WS07 — The text showcase
 
@@ -250,7 +267,7 @@ Once, on the text console of a computer with three displays. He types only
 - **Needs:** WS06, WS09
 - **Repositories:** tam-stem, tam-twig, tamlinux
 
-Fix what Fred reported. Read both guides as an agent that has never seen a
+This does not wait for more dock designs. Fix what Fred reported. Read both guides as an agent that has never seen a
 workshop: write a small one by following them, and correct what was missing.
 Check that every changed repository is recorded for 0.9.2 at the revision
 that has the work. Close P06, P17 and this plan. Packaging, Test and Run
