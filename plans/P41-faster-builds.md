@@ -65,11 +65,11 @@ time old and new in turn.
 
 ### FB02 — tam-pane: the same for the largest Makefile
 
-- **Status:** todo
-- **Goal:** Describe programs and tests once, as in libtam's Makefile.
-  Compile tests apart from linking, and use `-Og` for sanitizer builds.
-- **Why:** It has 1,295 lines and about 61 commands that compile a test
-  together with its sources.
+- **Status:** done 2026-12-28, tam-pane 0.9.15
+- **Result:** The Makefile went from 1,295 lines to 343. Building the tests
+  after a new version takes 1.1 s instead of 2.2 s, and after editing one
+  source file 0.9 to 1.1 s instead of 1.1 to 2.5 s. tam-pane
+  `work/W201-describe-tests-once` has the details.
 
 ### FB03 — tam-twig: the same, and one failing test
 
