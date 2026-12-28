@@ -1,10 +1,11 @@
 # P40 — Define a keyboard action once and find it several ways
 
-**Status** — In progress. KB01 to KB25 and KB28 are done on `dev` (2026-12-25).
-KB26, KB27 and KB29 remain. Fred’s trials KT3, KT4 and KT5
-passed (2026-12-25); KT1 is partial (composer menu deferred); KT6 is partial
-(Ta passed; Chromium did not expand and Fred does not need it); KT2 passed
-(2026-12-26).
+**Status** — Complete in Develop (2026-12-27). KB01 to KB30 are done on
+`dev` (KB26 in `tam-clif` 0.6.4, KB27 in `tam-stem` 0.3.30, KB29 in
+`tam-alot` 0.191.0). Fred’s trials KT2, KT3, KT4 and KT5 passed; KT1
+(composer menu deferred) and KT6 (Chromium expansion unneeded) were
+accepted as-is by Fred (2026-12-27). Clipboard/selection template
+variables remain deferred below.
 Side work: no Tamlinux release waits for it.
 
 ## Goal
@@ -175,14 +176,13 @@ are Fred's trials, and their status is kept here.
 | --- | --- | --- | --- | --- |
 | KB24 | tam-keys `plans/P03-app-keymaps-and-rebinding.md` | 0.3.2 | Browse application keys | KB14 |
 | KB25 | tam-keys `plans/P03-app-keymaps-and-rebinding.md` | 0.3.3 | Change key bindings | KB24 |
-| KB26 | tam-clif `plans/P06-async-and-commands.md` | 0.6.1 | Use the shared binding format | KB08, and this repo's own 0.6.0 |
-| KB27 | tam-stem `plans/P02-keyboard-helpers.md` | 0.3.27 | Retire or keep the XCompose helper | KB20 |
+| KB26 | tam-clif `plans/P06-async-and-commands.md` | 0.6.4 | Use the shared binding format | KB08, and this repo's own 0.6.0 |
+| KB27 | tam-stem `plans/P02-keyboard-helpers.md` | 0.3.30 | Retire or keep the XCompose helper | KB20 |
 | KB28 | tam-bud `plans/P04-keyboard-builds.md` | 0.109.4 | Check the keyboard libraries in builds | KB10, KB20 |
-| KB29 | tam-alot `plans/P15-accessibility-input-locale.md` | set when it lands | Teach the keyboard lesson | KB13, KB15, KB22, KT4 |
+| KB29 | tam-alot `plans/P15-accessibility-input-locale.md` | 0.191.0 | Teach the keyboard lesson | KB13, KB15, KB22, KT4 |
 | KB30 | tam-balm `plans/P05-macros.md` | 0.4.4 | Type text macros on the text console | KB08 |
 
-KB27 and KB29 can start at once. KB26 waits for tam-clif's own 0.6.0. A trial
-does not hold back later agent slices, except that KB29 waits for KT4.
+All 30 slices (KB01 to KB30) are done on `dev`.
 
 ## Dependencies and risks
 
