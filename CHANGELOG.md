@@ -6,6 +6,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.9.3]
+
+- Logging in on a text console now starts tam-balm with a tam-clam prompt. Closing the last terminal returns to the login shell. To turn it off, create the file ~/.config/tam-balm/no-autostart.
+- Backdrops show the Tamlinux tree. Theme background and preview images are gone, with the commands and menu rows that set them, so the install is much smaller. Your own background files are kept but no longer read.
+- tam-twig 0.4.83: a new Go menu with Quick Launch, search and power actions. Screenshots use our own tam-shot and tam-pick instead of grim and slurp.
+- tam-pane 0.9.24 and tam-balm 0.4.5: the tree wallpaper, and an easy way out if tam-balm hangs on the console.
+- tam-stem 0.3.33: About shows the cultivar, version and rootstock, and works from any path.
+- tam 0.121.1: Grow sets up the console login, measures what it installs, checks feature prerequisites, trims Arch programs and no longer asks for grim or slurp.
+- tam-glot 0.1.3: fixes reading some DOCX files and inline content.
+- tam-lets 0.3.4: the agent usage collectors share one helper.
+- tam knowledge 0.191.2: the Guide no longer describes theme backgrounds or previews.
+- Delivery: `deliveries/tamlinux-0.9.3.json`. Components not named here keep their 0.9.2 pins.
+
 ## [0.9.2]
 
 - Weather, agents, system information, the calendar and Monitors now run in processes of their own, as tides does. One that stops or hangs does not take the dock with it.

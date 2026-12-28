@@ -139,10 +139,9 @@ milestone IDs and the history of tested candidates when targets change.
 | 0.9.0 | M13 | Shared terminal interface tried in `tam-file` and a fresh-clone check. |
 | 0.9.1 | M19 | Dock dragging and tides. In Run since 2026-12-27. The other applets follow in 0.9.2 and by 0.9.8. |
 | 0.9.2 | M22 | Weather and agents run in processes of their own, and the [workshop](plans/P42-workshop.md) lets you try designs before choosing one. |
-| 0.9.3 | M14 | Accept download-only mail on Alpine and a systemd system. |
+| 0.9.3 | M14, M17 | Accept download-only mail on Alpine and a systemd system. Start `tam-balm` with `tam-clam` at console login, with a tested way back to the login shell. |
 | 0.9.4 | M15 | Open, copy, move, rename, delete and restore files. |
 | 0.9.5 | M16 | Prove idle and sleep locking separately from desktop and laptop fixes. |
-| 0.9.6 | M17 | Prove the escape to Bash before making `tam-balm` the login default. |
 | 0.9.7 | M18 | Simplify `tam`, preserve old commands and provide offline contextual help. |
 | 0.9.8 | M20 | Finish the last three applets and accept all six. Accept the remaining programs independently of mail. Accept marks and moves before sending. |
 | 0.9.9 | M21 | Finish repository reviews, prove one delivery on all four rootstocks and the fleet, then Run and Release. |
