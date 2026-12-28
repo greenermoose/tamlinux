@@ -1,6 +1,6 @@
 WHATNOW
 
-Updated: 2026-12-27, with W146
+Updated: 2026-12-27, with FB01 of P41
 
 STATE
 
@@ -11,6 +11,9 @@ STATE
   W145 makes builds faster (plans/P41-faster-builds.md). A fresh Grow build
   takes 39 s instead of 58 s. The work is on dev in 18 repositories and in
   no delivery; components.lock is unchanged.
+
+  P41 now has slices. FB01, libtam's Makefile, is done in libtam 0.51.3.
+  FB02, the same for tam-pane, is next.
 
   Newport Beauty 0.9.1 is in Test (delivery 5d46383, W143). The Arch
   fresh-clone checks passed for all 23 components. Bear Swamp 0.8.12 is

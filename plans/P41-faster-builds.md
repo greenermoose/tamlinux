@@ -1,6 +1,7 @@
 # P41. Faster, smaller Tamlinux builds
 
-Approved by Fred and built 2026-12-27. The baseline is Tamlinux 0.9.1.
+Approved by Fred. Its first part was built 2026-12-27; the slices below are
+the rest. The baseline is Tamlinux 0.9.1.
 Fresh Grow builds met their aim. Everyday edits met theirs only in some
 components. The [record](../work/W145-faster-builds) has the measurements.
 
@@ -43,6 +44,67 @@ skips in the comparison.
    job budget between them, retain serial and low-memory behavior, and
    preserve cache identity, staging order and recovery on failure. Measure
    the cross-build and image steps in tam-zest separately.
+
+## Slices
+
+"Do the next work slice of P41" means the first slice here whose Status is
+`todo`. One prompt means one slice. An agent proposed this order on
+2026-12-27 from the counts below; Fred can change it.
+
+Each slice keeps the installed files the same, or explains the difference.
+Compare the output of the old and new Makefile, run every test group, and
+time old and new in turn.
+
+### FB01 — libtam: one description per library
+
+- **Status:** done 2026-12-27, libtam 0.51.3
+- **Result:** The Makefile went from 1,261 lines to 681. After one source
+  edit the tests build in about 1 s instead of 6 to 11 s, and after a new
+  version in about 1 s instead of 14 to 20 s. libtam
+  `work/W94-one-description-per-library` has the details.
+
+### FB02 — tam-pane: the same for the largest Makefile
+
+- **Status:** todo
+- **Goal:** Describe programs and tests once, as in libtam's Makefile.
+  Compile tests apart from linking, and use `-Og` for sanitizer builds.
+- **Why:** It has 1,295 lines and about 61 commands that compile a test
+  together with its sources.
+
+### FB03 — tam-twig: the same, and one failing test
+
+- **Status:** todo
+- **Goal:** As FB02, for 399 lines and about 19 such commands. Also let the
+  test that expects no tam-lets hide the installed one (W145).
+
+### FB04 — The smaller Makefiles
+
+- **Status:** todo
+- **Goal:** Compile tests apart from linking where a repository still does
+  both at once: one to four commands each in tam-atom, tam-balm, tam-bud,
+  tam-clam, tam-clif, tam-dump, tam-edit, tam-file, tam-keys, tam-knox,
+  tam-last, tam-lets, tam-math, tam-moon, tam-ring, tam-taos and tam-view.
+  Use `-Og` for their sanitizer builds. Measure first and leave a
+  repository alone where it gains nothing. Split this slice if it is long.
+
+### FB05 — One copy of the shared Make lines
+
+- **Status:** todo
+- **Goal:** 24 Makefiles repeat the same lines that set up the timer. Keep
+  them in one file in tam-idol and copy it to each repository, as with
+  `tools/make-timer.lua`. Each repository still builds alone.
+
+### FB06 — Measure again
+
+- **Status:** todo
+- **Needs:** FB02 to FB05
+- **Goal:** Repeat the W145 comparison with `tools/fresh-clone.lua
+  --profile`, and record what is still slow.
+
+A scan of `src/` in the `tam-*` repositories found one identical C function
+of six lines or more in two repositories: `set_err`, in tam-clif, tam-file
+and tam-ring. Any more code to share is similar rather than identical, so
+look for it while working in a repository.
 
 ## Acceptance
 
