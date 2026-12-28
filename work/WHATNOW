@@ -1,8 +1,11 @@
 WHATNOW
 
-Updated: 2026-12-27, with W145
+Updated: 2026-12-27, with W146
 
 STATE
+
+  W146 planned the workshop, a place to try designs, for 0.9.2
+  (plans/P42-workshop.md). WS01 and WS02 are done. WS03 is next.
 
   W145 makes builds faster (plans/P41-faster-builds.md). A fresh Grow build
   takes 39 s instead of 58 s. The work is on dev in 18 repositories and in
@@ -25,6 +28,7 @@ NEXT
      all four Linux rootstocks. Record skipped tests separately.
   3. For keyboard actions, follow plans/P40-keyboard-actions.md.
      P35 and P37 through P39 cover the other desktop work.
+  4. For the workshop, follow plans/P42-workshop.md.
 
 WAITING FOR FRED
 

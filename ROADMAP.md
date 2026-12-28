@@ -138,7 +138,7 @@ milestone IDs and the history of tested candidates when targets change.
 | --- | --- | --- |
 | 0.9.0 | M13 | Shared terminal interface tried in `tam-file` and a fresh-clone check. |
 | 0.9.1 | M19 | Dock dragging and tides in Test. Finish all six applets in later candidates. |
-| 0.9.2 | M14 | Accept download-only mail on Alpine and a systemd system. |
+| 0.9.2 | M14 | Accept download-only mail on Alpine and a systemd system. Also the [workshop](plans/P42-workshop.md), for trying designs before choosing one. |
 | 0.9.3 | M15 | Open, copy, move, rename, delete and restore files. |
 | 0.9.4 | M16 | Prove idle and sleep locking separately from desktop and laptop fixes. |
 | 0.9.5 | M17 | Prove the escape to Bash before making `tam-balm` the login default. |

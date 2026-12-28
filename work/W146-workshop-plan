@@ -1,0 +1,18 @@
+W146 - One queue for the workshop (2026-12-27)
+
+AI: Claude Code 2.1.358 with claude-opus-5-6
+
+ASKED
+  "Good first work slice. Prep everything so that I can prompt any agent,
+  Do the next work slice of the workshop project, and it will know what to
+  do."
+
+DONE
+  plans/P42-workshop.md has the slices WS01 to WS10 in order, the decisions,
+  and what agents need to know to do them. The plans in tam-stem (P06) and
+  tam-twig (P17) describe their parts and point here for the order.
+  ROADMAP.md lists the workshop with 0.9.2.
+
+NOT DONE
+  No code changed here. Fred has not yet said what he thinks of the designs
+  Today and Quiet.
