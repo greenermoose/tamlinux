@@ -1,7 +1,8 @@
 # P42 — The workshop: try designs before choosing one
 
 **Status** — In progress, for Tamlinux 0.9.2. WS01, WS02 and WS07
-are done. Next: WS03. WS08 can be done at the same time by another agent.
+are done. Next: WS03, which completes the part for 0.9.2. WS08 can be done
+at the same time by another agent. WS08 to WS10 go in a later version.
 
 **The workshop itself comes first** (Fred, 2026-12-27): "first let's get the
 mechanics of the workshop itself ironed out, then I'll use the workshop to
@@ -268,7 +269,7 @@ another display, and killing the showcase gives that display back.
 Once, on the text console of a computer with three displays. He types only
 `tam-workshop`.
 
-### WS10 — Finish for 0.9.2
+### WS10 — Finish the workshop
 
 - **Status:** todo
 - **Who:** agent
@@ -277,8 +278,8 @@ Once, on the text console of a computer with three displays. He types only
 
 This does not wait for more dock designs. Fix what Fred reported. Read both guides as an agent that has never seen a
 workshop: write a small one by following them, and correct what was missing.
-Check that every changed repository is recorded for 0.9.2 at the revision
-that has the work. Close P06, P17 and this plan. Packaging, Test and Run
+Check that every changed repository is recorded, at the revision that has
+the work, for the Tamlinux version that takes it. Close P06, P17 and this plan. Packaging, Test and Run
 wait for Fred's word.
 
 ## Trying it
@@ -328,4 +329,4 @@ Do not replace the copy in `~/.local` while a workshop is running
 - The graphical showcase copies each picture through memory, so do not judge
   smoothness in it.
 - It is one display. Set and Mirror modes cannot be tried in it.
-- 0.9.2 is also the mail version, so it waits for both.
+- 0.9.2 waits for WS03 and not for WS08 to WS10. Mail is in 0.9.3.

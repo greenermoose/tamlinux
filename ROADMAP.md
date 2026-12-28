@@ -137,14 +137,15 @@ milestone IDs and the history of tested candidates when targets change.
 | Version | Milestone | Outcome |
 | --- | --- | --- |
 | 0.9.0 | M13 | Shared terminal interface tried in `tam-file` and a fresh-clone check. |
-| 0.9.1 | M19 | Dock dragging and tides in Test. Finish all six applets in later candidates. |
-| 0.9.2 | M14 | Accept download-only mail on Alpine and a systemd system. Also the [workshop](plans/P42-workshop.md), for trying designs before choosing one. |
-| 0.9.3 | M15 | Open, copy, move, rename, delete and restore files. |
-| 0.9.4 | M16 | Prove idle and sleep locking separately from desktop and laptop fixes. |
-| 0.9.5 | M17 | Prove the escape to Bash before making `tam-balm` the login default. |
-| 0.9.6 | M18 | Simplify `tam`, preserve old commands and provide offline contextual help. |
-| 0.9.7 | M20 | Accept the remaining programs independently of mail. Accept marks and moves before sending. |
-| 0.9.8 | M21 | Finish repository reviews, prove one delivery on all four rootstocks and the fleet, then Run and Release. |
+| 0.9.1 | M19 | Dock dragging and tides. In Run since 2026-12-27. The other applets follow in 0.9.2 and by 0.9.8. |
+| 0.9.2 | M22 | Weather and agents run in processes of their own, and the [workshop](plans/P42-workshop.md) lets you try designs before choosing one. |
+| 0.9.3 | M14 | Accept download-only mail on Alpine and a systemd system. |
+| 0.9.4 | M15 | Open, copy, move, rename, delete and restore files. |
+| 0.9.5 | M16 | Prove idle and sleep locking separately from desktop and laptop fixes. |
+| 0.9.6 | M17 | Prove the escape to Bash before making `tam-balm` the login default. |
+| 0.9.7 | M18 | Simplify `tam`, preserve old commands and provide offline contextual help. |
+| 0.9.8 | M20 | Finish the last three applets and accept all six. Accept the remaining programs independently of mail. Accept marks and moves before sending. |
+| 0.9.9 | M21 | Finish repository reviews, prove one delivery on all four rootstocks and the fleet, then Run and Release. |
 
 Review each repository as it changes. Check portability early, starting with
 Alpine. Repeat the fresh-clone checks at the final pins on Alpine, Arch,

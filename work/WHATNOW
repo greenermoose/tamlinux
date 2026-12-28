@@ -1,8 +1,11 @@
 WHATNOW
 
-Updated: 2026-12-28, with FB02 of P41
+Updated: 2026-12-28, with W147
 
 STATE
+
+  W147 puts a second desktop version at 0.9.2 (M22): weather, agents and
+  the workshop up to WS03. Mail is 0.9.3 and 0.9 ends at 0.9.9.
 
   W146 planned the workshop, a place to try designs, for 0.9.2
   (plans/P42-workshop.md). WS01 and WS02 are done. WS03 is next.
@@ -15,18 +18,17 @@ STATE
   P41 has slices. FB01, libtam's Makefile, is done in libtam 0.51.3, and
   FB02, tam-pane's, in tam-pane 0.9.15. FB03, tam-twig's, is next.
 
-  Newport Beauty 0.9.1 is in Test (delivery 5d46383, W143). The Arch
-  fresh-clone checks passed for all 23 components. Bear Swamp 0.8.12 is
-  in Run. Northern Torch 0.7.27 remains the latest release.
+  Newport Beauty 0.9.1 is in Run (delivery 5d46383, W143). The Arch
+  fresh-clone checks passed for all 23 components. Northern Torch 0.7.27
+  remains the latest release.
 
-  W144 updates ROADMAP.md. Dock placement and tides start M19. Weather,
-  agents, system information, calendar and monitor still run in the dock.
+  Tides and weather run in tam-lets; weather is on dev only. Agents,
+  system information, calendar and monitor still run in the dock.
 
 NEXT
 
-  1. Try the packaged dock on real displays and tides on both edges.
-     Follow tam-twig P15 and tam-lets P01. Weather waits for Fred's
-     acceptance of tides. Move one applet at a time.
+  1. For 0.9.2, move agents to tam-lets (tam-twig P15, tam-lets P01),
+     then do WS03 of plans/P42-workshop.md. One applet at a time.
   2. Check Alpine test dependencies and results for tam-pane, tam-twig
      and tam-atom. Repeat tools/fresh-clone.lua at the final pins on
      all four Linux rootstocks. Record skipped tests separately.
@@ -36,7 +38,8 @@ NEXT
 
 WAITING FOR FRED
 
-  Dock and tides trials, normal-use feedback and separate stage words.
+  A trial of weather on dev, normal-use feedback and separate stage
+  words.
 
 WATCH OUT
 

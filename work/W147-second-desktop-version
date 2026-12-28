@@ -1,0 +1,20 @@
+W147 - A second desktop version at 0.9.2 (2026-12-28)
+
+AI: Claude Code with claude-opus-5-6
+
+ASKED
+  "What should we include and when should we package up and test Tamlinux
+  0.9.2?" Then: "Rewrite the milestones and version numbers for Tamlinux
+  0.9. Figure out how to describe 0.9.2 and insert it into the list of
+  milestones."
+
+DONE
+  ROADMAP.md has 0.9.2 as milestone M22: weather and agents in processes
+  of their own, and the workshop. Mail is 0.9.3, each later target moves
+  one version, and 0.9 ends at 0.9.9. Milestone IDs did not change. The
+  last three applets are due by 0.9.8.
+  plans/P42-workshop.md: 0.9.2 waits for WS03 and not for WS08 to WS10.
+
+NOT DONE
+  No code or pins changed. Agents and WS03 are not built. The workshop
+  plans in tam-stem (P06) and tam-twig (P17) still name only 0.9.2.
