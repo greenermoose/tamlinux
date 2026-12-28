@@ -1,6 +1,6 @@
 # Repo map: where the code lives and what it builds on
 
-The 23 repositories pinned in `components.lock`, grouped by layer, with the build-time links between them. Every pinned component is developed
+The 25 repositories pinned in `components.lock`, grouped by layer, with the build-time links between them. Every pinned component is developed
 in its own same-named repository at `github.com/greenermoose/<name>`,
 so a node name is both the component and the repo. Drawn on 2026-12-21
 from each clone's `Makefile` and `README`, with tam-balm and tam-lets
@@ -15,7 +15,7 @@ target when it is installed and works without it.
 flowchart BT
     classDef future stroke-dasharray: 5 5;
 
-    lock["tamlinux: components.lock<br/>23 pinned commits"]
+    lock["tamlinux: components.lock<br/>25 pinned commits"]
 
     subgraph foundation["Foundation libraries"]
         libtam["libtam<br/>C foundation: D-Bus, keymap,<br/>KMS, session, Wayland wire"]
@@ -32,6 +32,8 @@ flowchart BT
         keys["tam-keys<br/>keybinding explorer"]
         balm["tam-balm<br/>text console"]
         lets["tam-lets<br/>dock applets"]
+        glot["tam-glot<br/>document converter"]
+        taos["tam-taos<br/>PDF viewer"]
     end
 
     subgraph gui["Graphical programs"]
@@ -68,6 +70,9 @@ flowchart BT
     balm -->|builds on| libtam
     lets -->|builds on| libtam
     lets -->|builds on| atom
+    glot -->|builds on| libtam
+    taos -->|builds on| libtam
+    taos -->|builds on| atom
     last -->|builds on| libtam
     math -->|builds on| libtam
     math -->|builds on| atom
@@ -116,6 +121,8 @@ full per-rootstock list is `dependencies.json`.
 | 21 | tam-math | graphical | calculator (Meta+M) | tam-math | libtam, tam-atom |
 | 22 | tam-balm | desktop | full-screen text console that draws on the display itself, without a graphical desktop | tam-balm | libtam |
 | 23 | tam-lets | desktop | the applets in the dock's bar, each in a process of its own | tam-lets | libtam, tam-atom |
+| 24 | tam-glot | desktop | converts documents to text, Markdown, HTML, CSS or PDF | tam-glot | libtam |
+| 25 | tam-taos | graphical | PDF viewer and editor | tam-taos | libtam, tam-atom |
 
 ## Related repositories that are not pinned
 

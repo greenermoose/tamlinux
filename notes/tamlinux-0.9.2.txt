@@ -1,0 +1,36 @@
+Tamlinux 0.9.2 version notes
+
+Changes since Tamlinux 0.9.1.
+
+- Weather, agents, system information, the calendar and Monitors now run
+  in processes of their own, as tides does. One that stops or hangs does
+  not take the dock with it.
+- tam-lets 0.3.3: the five new applets, and cheaper scans of agent usage.
+- tam-twig 0.4.79: the dock hands those panels to tam-lets, saves applet
+  settings, and marks a display focused only when it is. The workshop
+  shows the dock designs Today and Quiet, with Meta keys.
+- tam-pane 0.9.22: a window dragged with Meta and the left button lands
+  where the outline shows, also on another display. A panel that changes
+  size keeps the control under the pointer. A nested desktop gets the Meta
+  keys.
+- tam-atom 0.6.29: panels stay open while a drop-down list has the
+  keyboard, keep their old picture until the new size arrives, and update
+  tooltips in place.
+- tam-stem 0.3.30: tam-workshop (new) tries designs on the desktop or as
+  text in a terminal.
+- tam-glot 0.1.2 (new): converts DOCX, PDF, PPT and PPTX to text,
+  Markdown, HTML, CSS or PDF. It is an early preview.
+- tam-taos 0.2.2 (new): a graphical PDF viewer. Start it from a terminal.
+- tam-file 0.3.13: Name, Size, Created and Updated columns; click a
+  heading to sort.
+- tam-knox 1.3.0: with the keys in Changes, the repositories fold away and
+  one tab shows the whole chosen file.
+- tam-clif 0.6.4: reads the shared key file, and --binds lists its keys.
+- libtam 0.54.0: resizing panels, sortable column headings, power
+  profiles.
+- tam 0.119.1: Grow builds components together, so a fresh build is
+  faster, and it builds tam-glot and tam-taos.
+- tam knowledge 0.191.1: a Guide lesson on keyboard actions, and which bar
+  widgets are now applets.
+- tam-dump, tam-edit, tam-grid, tam-hide, tam-keys, tam-moon and tam-ring:
+  faster rebuilds; they behave as before.
