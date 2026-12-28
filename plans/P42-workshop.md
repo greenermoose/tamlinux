@@ -1,7 +1,7 @@
 # P42 — The workshop: try designs before choosing one
 
-**Status** — In progress, for Tamlinux 0.9.2. WS01 and WS02 are done.
-Next: WS03. WS07 can be done at the same time by another agent.
+**Status** — In progress, for Tamlinux 0.9.2. WS01, WS02 and WS07
+are done. Next: WS03. WS08 can be done at the same time by another agent.
 
 **The workshop itself comes first** (Fred, 2026-12-27): "first let's get the
 mechanics of the workshop itself ironed out, then I'll use the workshop to
@@ -71,6 +71,8 @@ Fred decided these on 2026-12-27.
     tam-twig plans/P17-workshop.md  the graphical showcase and dock designs
     tam-stem src/commands/tam-workshop/          the control panel (C)
     tam-stem src/share/workshops/README          how to write a workshop
+    tam-stem src/share/workshops/README-text     what a text design may hold,
+                                                 beside the status-line sample
     tam-twig src/commands/tam-workshop-showcase/ the showcase (Lua)
     tam-twig workshops/                          the dock workshop, and
                                                  README-graphical
@@ -197,7 +199,7 @@ designs he wants.
 
 ### WS07 — The text showcase
 
-- **Status:** todo
+- **Status:** done 2026-12-27, tam-stem 0.3.29
 - **Who:** agent
 - **Needs:** WS01
 - **Repositories:** tam-stem
@@ -226,6 +228,10 @@ with `tam-workshop-showcase` absent from `PATH`.
 **Done when.** On a plain text terminal, both sample designs can be shown,
 used, compared and chosen.
 
+**What it became.** `tam-workshop show FOLDER` shows a design in the terminal
+it runs in, until F12, and the control panel runs that. It is tested in
+pseudo-terminals. Fred has not tried it, and no real console has been used.
+
 ### WS08 — Displays for the text workshop in `tam-balm`
 
 - **Status:** todo
@@ -243,7 +249,9 @@ runs, its display gives up the status line, and most `Meta` keys go to the
 showcase. `Meta+,`, `Meta+.` and VT switches always stay with `tam-balm`,
 so there is always a way out. When the program ends, however it ends, the
 display goes back to what it showed. `tam-workshop` then uses these where it
-now uses `tam-workshop-showcase`.
+now uses `tam-workshop-showcase`. The program to start is `tam-workshop show
+FOLDER`, which ends with F12 or SIGTERM and then leaves nothing running. The
+private home is the panel's: it passes it on in `TAM_WORKSHOP_HOME`.
 
 **Checks.** `make test` in both, and `tests/vm.lua` in tam-balm with more
 than one display.
@@ -296,6 +304,8 @@ Do not replace the copy in `~/.local` while a workshop is running
 - **A known failure.** On a computer with Tamlinux 0.9.1 installed,
   tam-twig's `make test` fails "without tam-lets the bar has no item" and
   stops there. Run `make test-session` as well for the rest.
+- **Tests in tam-stem** are in `src/commands/tam-workshop/tests`; `make -C
+  src/commands/tam-workshop check` runs only them.
 - **What `make test` covers.** In tam-stem it tests the last commit, not the
   files in the folder. Commit first, then trust it.
 - **Testing without a display.** `D.headless()` in tam-twig
