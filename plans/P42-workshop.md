@@ -1,8 +1,8 @@
 # P42 — The workshop: try designs before choosing one
 
 **Status** — In progress, for Tamlinux 0.9.2. WS01, WS02 and WS07
-are done. Next: WS03, which completes the part for 0.9.2. WS08 can be done
-at the same time by another agent. WS08 to WS10 go in a later version.
+are done, and WS03, which completes the part for 0.9.2. Next: WS06, Fred's
+trial. WS08 can be done by an agent meanwhile. WS08 to WS10 go in a later version.
 
 **The workshop itself comes first** (Fred, 2026-12-27): "first let's get the
 mechanics of the workshop itself ironed out, then I'll use the workshop to
@@ -98,7 +98,7 @@ opinion yet on the two designs.
 
 ### WS03 — `Meta` keys and `Meta`+drag in the showcase
 
-- **Status:** todo
+- **Status:** done 2026-12-28, tam-pane 0.9.20 and tam-twig 0.4.72
 - **Who:** agent
 - **Needs:** WS02
 - **Repositories:** tam-pane, then tam-twig
