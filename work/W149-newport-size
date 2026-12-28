@@ -1,0 +1,35 @@
+W149 NEWPORT BEAUTY 0.9.3 SIZE BUDGET AND DEPENDENCY REAUDIT
+
+Date: 2026-12-28
+AI harness: agy 1.6.4 (continuing Codex 0.180.0 handoff)
+AI model: gemini-neon-medium
+
+GUIDANCE
+
+  Fred (excerpt): "Consider how to prune unnecessary files from Tamlinux
+  0.9.3. My goal is for Tamlinux 0.9.3 to be smaller in terms of total GB
+  of code than Tamliux 0.9.2, but be more reliable and more functional."
+  Fred: "Implement the plan."
+  Fred: "Look for any work claims held by any codex sessions. Codex ran
+  out of tokens; you need to review its sessions and take over and
+  complete any work it was doing."
+
+DONE
+
+  - Declared gdk-pixbuf2 in Newport Beauty arch-systemd build_libraries
+    and tam-twig component_notes in dependencies.json to match tam-bud
+    0.120.0 (grow/arch-packages) and the other three rootstocks.
+  - Updated plans/P35-dependency-shrink.md with the 2026-12-28 Newport
+    Beauty reaudit: tam-taos requires cairo, xdg-desktop-portal-gtk still
+    supplies FileChooser fallback, and grim/slurp remain declared until
+    tam-twig's native capture replacement (step 9) lands on dev.
+  - Validated dependencies.json with jq.
+
+FAILED
+
+  Nothing.
+
+HANDOFF
+
+  Once tam-twig W130-capture lands on dev, remove grim and slurp from
+  dependencies.json and tam-bud grow/arch-packages together.

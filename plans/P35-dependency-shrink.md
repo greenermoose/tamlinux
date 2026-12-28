@@ -21,6 +21,13 @@
   the live `tam-pane 0.8.40` display checks. Phase 2 (steps 7–9) is next and
   has not started. Audit done 2026-12-14 against
   `dependencies.json` as of Bear Swamp `0.8.0` (45 packages).
+  Newport Beauty 0.9.3 reaudit (2026-12-28, W149): declared `gdk-pixbuf2`
+  in `arch-systemd` `build_libraries` and `tam-twig` notes to match
+  `tam-bud 0.120.0` (`grow/arch-packages`) and the other three rootstocks.
+  `tam-taos` now requires `cairo` (so step 8 removes `cairo` from
+  `tam-hide` only, not from Newport Beauty), and `xdg-desktop-portal-gtk`
+  still supplies FileChooser fallback. `grim` and `slurp` remain declared
+  until `tam-twig`'s native capture replacement (step 9) lands on `dev`.
 - **Kind:** Supporting plan for PH04 ([P34](P34-bear-swamp.md)).
 - **Target:** 45 packages to 39 after phase 1 and 33 after phase 2.
 

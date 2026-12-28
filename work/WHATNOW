@@ -1,8 +1,16 @@
 WHATNOW
 
-Updated: 2026-12-28, with W148
+Updated: 2026-12-28, with W149
 
 STATE
+
+  W149 on dev. Newport Beauty 0.9.3 size work is under way: tam-bud
+  0.120.0 (W155) adds tam grow size and trims staged Arch builds
+  (184.38 MB vs 210.02 MB baseline; executable code -1.55 MB), tam-lets
+  0.3.4 (W9) shares agent collector helpers, and tam-stem 0.3.31 (W69)
+  repacks 38 JPEG backgrounds losslessly (-4.39 MB). dependencies.json
+  now declares gdk-pixbuf2 for arch-systemd; grim and slurp stay until
+  tam-twig's native capture lands on dev.
 
   W148 on dev. 0.9.2 is pinned for Test on Arch. It is not installed.
 

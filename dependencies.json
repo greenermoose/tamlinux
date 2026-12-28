@@ -123,6 +123,7 @@
               "argon2",
               "pam",
               "glib2",
+              "gdk-pixbuf2",
               "libpipewire",
               "libpng"
             ],
@@ -172,6 +173,7 @@
             ],
             "tam-twig": [
               "glib2",
+              "gdk-pixbuf2",
               "libpipewire",
               "libpng",
               "grim",
