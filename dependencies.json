@@ -22,6 +22,7 @@
               "bash"
             ],
             "build_libraries": [
+              "poppler-dev",
               "dbus-dev",
               "elogind-dev",
               "eudev-dev",
@@ -43,6 +44,7 @@
               "linux-pam-dev"
             ],
             "runtime": [
+              "poppler-glib",
               "openrc",
               "dbus",
               "dbus-openrc",
@@ -107,6 +109,7 @@
               "pkgconf"
             ],
             "build_libraries": [
+              "poppler-glib",
               "dbus",
               "systemd-libs",
               "ncurses",
@@ -151,6 +154,11 @@
             ]
           },
           "component_notes": {
+            "tam-taos": [
+              "cairo",
+              "glib2",
+              "poppler-glib"
+            ],
             "tam-hide": [
               "cairo",
               "pango",
@@ -192,6 +200,7 @@
               "app-shells/bash"
             ],
             "build_libraries": [
+              "app-text/poppler",
               "sys-apps/dbus",
               "sys-auth/elogind",
               "virtual/libudev",
@@ -265,6 +274,7 @@
               "bash"
             ],
             "build_libraries": [
+              "poppler-glib-devel",
               "dbus-devel",
               "elogind-devel",
               "eudev-libudev-devel",
@@ -287,6 +297,7 @@
               "pam-devel"
             ],
             "runtime": [
+              "poppler-glib",
               "runit-void",
               "dbus",
               "elogind",
