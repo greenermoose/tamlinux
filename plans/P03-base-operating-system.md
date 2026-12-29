@@ -17,10 +17,10 @@ not a universal age cutoff.
 ## Target
 
 The Arch workstation remains the working development system. Bear Swamp
-proved Alpine with OpenRC at 0.8.8 and Void with runit at 0.8.9, proves
-Gentoo with OpenRC at 0.8.10, and at 0.8.11 Fred chooses a preferred Linux
-rootstock from measurements on `slowhp` and `macpeggy` (D317). That choice
-may lead Fred to revise the milestones below. Tamlinux stays at four Linux
+proved Alpine with OpenRC at 0.8.8, Void with runit at 0.8.9 and Gentoo
+with OpenRC at 0.8.10 (D317). Fred chose Alpine as the preferred rootstock
+on 2026-12-24 (D350). That choice may lead him to revise the milestones
+below. Tamlinux stays at four Linux
 rootstocks: Alpine, Arch, Gentoo and Void (D330). This phase pilots native
 **Void Linux**, which uses **runit** for init and service supervision and
 **Btrfs** as the preferred filesystem. Build on the

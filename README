@@ -30,7 +30,7 @@ Note: This repository is an explainer, not an installer.
   Follows the tam-idol 1.8.1 standard.
 
   Status
-  Latest release: 0.7.27 Northern Torch. Bear Swamp 0.8 is in
+  Latest release: 0.7.27 Northern Torch. Newport Beauty 0.9 is in
   development; <ROADMAP.md> has the current milestone.
 
 
@@ -41,9 +41,10 @@ for computers running Linux. Its goal is a responsive, reliable, accessible
 daily experience that gets the most from desktop systems, mini PCs, and
 laptops so they can be kept in delightful, productive use for decades.
 
-Arch Linux is the base operating system, while Tamlinux is the installed
-workstation environment on top of it. Cultivar names, such as Northern
-Torch, identify versions of Tamlinux.
+The base operating system is called the rootstock, and Tamlinux is the
+workstation environment installed on top of it. There are four rootstocks:
+Alpine Linux, the preferred one for new computers, and Arch, Gentoo and Void
+Linux. Cultivar names, such as Northern Torch, identify versions of Tamlinux.
 
 Tam can mean tamarack, total addressable market, the absolute max, or teaching
 and making. Like the tamarack's needles, Tamlinux sheds old packages to make
@@ -56,9 +57,9 @@ guided Make workflow from tam-bud, Internet and install-fest routes,
 offline troubleshooting, and <https://github.com/greenermoose/tam-zest>
 for the browser demo that lets people on Windows and macOS try Tamlinux.
 The roadmap then sequences one consistent set of programs for beta testers,
-GitLab migration, distribution, and additional rootstocks; see <ROADMAP.md> for the current order.
-Bear Swamp proves Arch, Alpine, Void and Gentoo rootstocks and chooses
-the preferred Linux rootstock at 0.8.11 (D317).
+GitLab migration, distribution, and native Void packages; see <ROADMAP.md>
+for the current order. Bear Swamp proved the Alpine, Arch, Gentoo and Void
+rootstocks (D317), and Fred chose Alpine as the preferred one (D350).
 
 Simplifying and minimizing resource use not merely accommodates older
 computers: it is a virtue. Removing bloat, resident daemons, and polling loops
@@ -75,9 +76,9 @@ inspired by the Omarchy user experience.
 
 CURRENT BASE AND HISTORY
 
-Tamlinux runs tam-pane and tam-dock on Arch Linux (with Alpine, Void and
-Gentoo added in Bear Swamp 0.8), with a text login and an optional
-graphical session. The current version is in <VERSION> and the changelog
+Tamlinux runs tam-pane and tam-dock on Alpine, Arch, Gentoo and Void Linux,
+with a text login and an optional graphical session. Versions before Bear
+Swamp 0.8 ran on Arch only. The current version is in <VERSION> and the changelog
 is in <CHANGELOG.md>.
 
 The <ROADMAP.md> lists project phases:
@@ -86,7 +87,7 @@ The <ROADMAP.md> lists project phases:
 2. PH02: Dependable Arch/Hyprland baseline and locked source installs.
 3. PH03: Hyprland retirement (Northern Torch, released at 0.7.27).
 4. PH04–PH06: Bear Swamp install breadth, Newport Beauty, and Nash Pendula.
-5. PH07–PH08: public distribution and other-rootstock proofs.
+5. PH07–PH08: public distribution, native Void packages and a minimal base.
 
 Core desktop and terminal components include:
 
@@ -109,9 +110,9 @@ PROJECT GOALS
   testing. Circa-2006 machines are useful validation examples. Select a
   graphical or terminal profile by capability rather than excluding a machine
   by age alone.
-- Arch Linux first. Northern Torch targets Arch. Bear Swamp adds Alpine
-  (OpenRC), Void (runit) and Gentoo (OpenRC), measures all four on the
-  weakest machines, and chooses the preferred Linux rootstock at 0.8.11.
+- Four Linux rootstocks, and no fifth (D330). Alpine (OpenRC) is preferred
+  and goes on new computers. Tamlinux is also tested on Arch (systemd),
+  Gentoo (OpenRC) and Void (runit).
 - tam-pane. Provide a keyboard-driven tiling Wayland desktop inspired by the
   UI Omarchy provides, in Tamlinux's own compositor. Test its rendering
   paths on representative older graphics hardware. tam-pane takes the seat

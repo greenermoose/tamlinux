@@ -12,11 +12,10 @@ distinct kinds of influence: historical base, system building blocks, and
 ideas for the future. Neither an inspiration nor a survey finding commits
 Tamlinux to adopting a project's code or design without deliberate review.
 
-Next rootstocks after Arch: **Alpine** with OpenRC (0.8.8) and **Void Linux
-with runit and Btrfs** (0.8.9), then **Gentoo** with OpenRC (0.8.10), proved
-inside Bear Swamp; 0.8.11 measures them on the weakest machines and Fred
-chooses the preferred rootstock (D317). Tamlinux stays at these four Linux
-rootstocks (D330). See the
+Tamlinux has four Linux rootstocks: **Alpine** with OpenRC, the preferred
+one (D350), **Arch** with systemd, **Gentoo** with OpenRC and **Void** with
+runit. Bear Swamp proved them (D317), and Tamlinux stays at these four
+(D330). See the
 [base operating system plan](plans/P03-base-operating-system.md). Historical
 surveys describe the target in scope when they were conducted.
 

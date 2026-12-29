@@ -14,7 +14,7 @@ flowchart LR
     subgraph pins["tamlinux repo: records only"]
         lock["components.lock<br/>25 revisions"]
         deps["dependencies.json<br/>per-rootstock packages"]
-        roots["rootstocks.json<br/>Arch, Alpine, Void, Gentoo (planned)"]
+        roots["rootstocks.json<br/>Alpine, Arch, Gentoo, Void"]
         delivery["deliveries/tamlinux-V.json<br/>format-1 source-install"]
         notes["VERSION, CHANGELOG.md,<br/>notes/tamlinux-V.txt"]
     end
@@ -71,7 +71,7 @@ flowchart LR
 | Verify | installed version | `tam grow verify` result, desktop test battery | agent, then Fred plays |
 | Roll back | `active.json` | `current` points at the previous manifest; 0.7.27 anchor by digest | Fred, undo script |
 
-Arch, Alpine and Void are `supported` for Bear Swamp in `rootstocks.json`,
-and Gentoo is `planned` pending M11 acceptance; every recorded delivery
-through 0.8.10 names `arch-systemd`. Future publishing (GitLab,
+Alpine, Arch, Gentoo and Void are all `supported` in `rootstocks.json`, and
+Alpine is preferred for new computers (D350). Recorded deliveries still
+name `arch-systemd`. Future publishing (GitLab,
 tamlinux.org, AUR at 1.0) is dashed because it does not exist yet.

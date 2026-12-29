@@ -159,9 +159,9 @@ every supported host, on the final 0.9 delivery (moved from 0.8.12, D353).
 ### Phase PH06: Nash Pendula migration, website and beta (0.10)
 
 Move the repositories from GitHub to GitLab, bring `tamlinux.org` online with
-a swag store, and make the Tamlinux-only public beta announcement. Alpine,
-Void and Gentoo rootstock proofs are in Bear Swamp 0.8.8 to 0.8.10, and the
-preferred rootstock is chosen at 0.8.11 (D309, D317).
+a swag store, and make the Tamlinux-only public beta announcement. The Alpine,
+Void and Gentoo rootstocks joined Arch in Bear Swamp 0.8.8 to 0.8.10, and
+Alpine is the preferred one (D309, D317, D350).
 
 <a id="10--distribution"></a>
 
