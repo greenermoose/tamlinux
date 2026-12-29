@@ -1,0 +1,43 @@
+Tamlinux 0.9.4 version notes
+
+Changes since Tamlinux 0.9.3.
+
+- tam-twig 0.4.100: the dock is now Glance. Workspaces are at the left,
+  the clock, weather and tides in the middle, and a gear at the right in
+  place of Overflow. The gear's page has every control. The Go menu
+  opens its sections on hover, grows to the full display and has a
+  System section. The version opens a list of the components and their
+  notes.
+- tam-pane 0.9.35: a program's window frame opens as soon as you launch
+  it, with a loading message if the program is slow. The Set desktop
+  mode is now called Tuple and the Omarchy mode Wend.
+- tam-balm 0.4.12: a Go menu at the far left of the status line (click
+  Go or press Meta+Space) runs programs, starts the desktop or quits to
+  the shell. The status line also has a clock with a calendar, each
+  display's tags, the version and a close button. Meta+Left and
+  Meta+Right move between displays.
+- tam-file 0.3.16: copy, move, paste and rename files, with progress and
+  a Stop button. Delete moves a file to Compost, and you can restore it
+  from there.
+- tam-view 0.4.24: shows the text of PDF and Word files on the console.
+- tam-clif 0.6.5: Gmail can sign in with a token instead of an app
+  password.
+- tam-lets 0.4.3: weather, tides and agents show words beside their
+  icons, and no longer keep a processor core busy.
+- tam-ring 0.4.11 and libtam 0.57.0: copies of passwords and keys no
+  longer stay in freed memory.
+- tam-stem 0.3.40: terminals draw emoji on every rootstock. The new
+  tam-launch-times lists how long programs take to open. Fixes tam-open,
+  tam-meter, tam-monitor and tam-boot.
+- A program in ~/.local/bin now comes before the packaged one
+  everywhere, also in the desktop's services. Remove it to return to the
+  packaged one.
+- tam-last 0.3.29 shows the Tamlinux tree behind its text. tam-clam
+  0.5.4 shows the frame of a program you type at once.
+- tam-atom 0.6.30, tam-dump 0.5.5 and tam-keys 0.3.9: small fixes to
+  closing windows, the shared terminal interface and the name of the
+  terminal key binding.
+- tam 0.124.2: Grow installs the emoji font and the component list that
+  the dock shows, and new installs put ~/.local/bin first.
+- tam knowledge 0.191.3: the Guide names all four rootstocks, with
+  Alpine preferred, and compares them.
