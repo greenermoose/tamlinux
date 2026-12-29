@@ -311,6 +311,14 @@ The source links below are the authority for complete notices and exceptions. A 
 - **Stated copyright / limits:** No project-specific holder established from the inspected license text; see source notices. The license-text author is not assumed to own the software.
 - **Source:** [Upstream project](https://github.com/NixOS/nix). [Wider contributor community](https://github.com/NixOS/nix/graphs/contributors).
 
+<a id="noto-emoji"></a>
+### Noto Emoji
+
+- **Connection:** One-colour emoji font, supplied with Tamlinux by tam-stem and drawn by the terminals.
+- **License:** OFL-1.1. [License/source notices](https://github.com/google/fonts/blob/main/ofl/notoemoji/OFL.txt).
+- **Stated copyright / limits:** Copyright 2013 Google LLC. Noto is a trademark of Google Inc.
+- **Source:** [Upstream project](https://github.com/googlefonts/noto-emoji). [Wider contributor community](https://github.com/googlefonts/noto-emoji/graphs/contributors).
+
 <a id="omarchy"></a>
 ### Omarchy
 
