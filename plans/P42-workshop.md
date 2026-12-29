@@ -1,14 +1,13 @@
 # P42 — The workshop: try designs before choosing one
 
 **Status** — In progress, for Tamlinux 0.9.2. WS01, WS02 and WS07
-are done, and WS03, which completes the part for 0.9.2. Next: WS06, Fred's
-trial. WS08 can be done by an agent meanwhile. WS08 to WS10 go in a later version.
+are done, and WS03, which completes the part for 0.9.2. WS11, three dock
+designs, is done too. Next: WS06, Fred's trial, now with those designs. WS08 can be done by an agent meanwhile. WS08 to WS10 go in a later version.
 
 **The workshop itself comes first** (Fred, 2026-12-27): "first let's get the
 mechanics of the workshop itself ironed out, then I'll use the workshop to
-explore design ideas for the dock bar." Do not add or change dock designs
-until he asks for a specific one. Today and Quiet are there to try the
-workshop with.
+explore design ideas for the dock bar." On 2026-12-28 he asked for three
+dock designs (WS11). Do not add others until he asks.
 
 ## Goal
 
@@ -55,9 +54,8 @@ Fred decided these on 2026-12-27.
   `tam-stem`. No workshop code goes in a private repository.
 - Each display has a role, and Fred can change it. By default the control
   panel is on the left, the showcase in the middle, prompting on the right.
-- The first designs are about the graphical dock. Today and Quiet exist.
-  Fred will ask for the next ones himself, after the mechanics work well, and
-  give his opinion then. Islands and Named are ideas until he asks.
+- The first designs are about the graphical dock. Today and the three of
+  WS11 exist. Islands and Named are ideas until he asks.
 - The dock Fred uses every day is never touched. A design that needs new
   code uses a second build.
 - Workshops written for one question stay in
@@ -77,7 +75,7 @@ Fred decided these on 2026-12-27.
     tam-twig src/commands/tam-workshop-showcase/ the showcase (Lua)
     tam-twig workshops/                          the dock workshop, and
                                                  README-graphical
-    tam-twig src/dock-designs.h                  designs that need code
+    tam-twig src/designs, src/dock-designs.h     designs that need code
 
 ## Slices
 
@@ -149,8 +147,8 @@ installs it and restarts the desktop. Say so in the report.
 **Goal.** The dock as three separate rounded groups, with the backdrop
 showing between them: Go and workspaces, the clock, and status items.
 
-**Design.** Add it to `src/dock-designs.h` as `TAM_DOCK_DESIGN=islands`.
-Follow Quiet there, and keep the hooks in `src/main.c` as small as they are.
+**Design.** Add it to `src/designs` as `TAM_DOCK_DESIGN=islands`.
+Follow Essentials there, and keep the hooks in `src/main.c` as small as they are.
 The bar's window becomes transparent and each group gets a background of its
 own. The showcase draws no backdrop yet, so Islands would show black gaps.
 Find out how the real desktop draws the backdrop, and give the showcase
@@ -159,7 +157,7 @@ one.
 **Checks.** `make test`. `tests/workshop-headless.lua` also shows this
 design. Look at a picture of it at 2048x1152 and at 1280x720.
 
-**Done when.** `tam-workshop` lists Islands after Quiet, its panels open
+**Done when.** `tam-workshop` lists Islands, its panels open
 from the right group, and `build/tam-dock` contains no `TAM_DOCK_DESIGN`.
 
 ### WS05 — The Named design
@@ -173,7 +171,8 @@ from the right group, and `build/tam-dock` contains no `TAM_DOCK_DESIGN`.
 the network's name or the volume.
 
 **Design.** As WS04, `TAM_DOCK_DESIGN=named`. Everything without a place on
-the dock is still in one list, as in Quiet. Words must not make the items
+the dock is still in one list, as in Essentials. Glance (WS11) already
+shows words. Words must not make the items
 move about when they change: give each one a steady width.
 
 **Checks and Done when.** As WS04, whose notes on the code apply to any
@@ -192,7 +191,8 @@ what bothers him at any time before this too. Worth trying:
 - Next, Back, Reset, Choose and Note, by mouse and by keyboard
 - giving the displays other roles on the Displays page
 - `Meta` keys and `Meta`+drag in the showcase, and getting out of it
-- a real click on Quiet's status button, which no agent can test
+- pointing at and clicking the System item in each design, and the arrow
+  keys and Enter inside it, which no agent can test
 
 Write what he reports here. Add each problem as a WS slice of its own, or
 fix it in this one if it is small. When he is content, he asks for the dock
@@ -282,6 +282,20 @@ Check that every changed repository is recorded, at the revision that has
 the work, for the Tamlinux version that takes it. Close P06, P17 and this plan. Packaging, Test and Run
 wait for Fred's word.
 
+### WS11 — Three dock designs
+
+- **Status:** done 2026-12-28, tam-twig 0.4.86
+- **Who:** agent, on Fred's request
+- **Needs:** WS02
+- **Repositories:** tam-twig
+
+Essentials, Glance and Windows. Each always shows Go, the workspaces, the
+date and time, the Tamlinux version and one System item, which opens the
+network, Bluetooth, sound, keyboard and display controls. What differs is in
+tam-twig `plans/P17-workshop.md`. They replace Quiet. Fred tries them in
+`tam-workshop` and chooses one. Building it into the real dock is separate
+work.
+
 ## Trying it
 
 `tam-workshop` starts it. On `bosgame` a development copy is in `~/.local`.
@@ -313,12 +327,13 @@ Do not replace the copy in `~/.local` while a workshop is running
   `tests/dock-test.lua` starts a tam-pane with invisible displays.
   `tests/workshop-headless.lua` shows the showcase inside it. These need to
   run outside an agent's sandbox.
-- **Pictures.** Only programs that tam-pane itself starts may take one. In a
-  test configuration, call `tp.capture{"grim", FILE}` from an event such as
-  `window.close`. Changing the tag on one display can change the others too,
-  so do not use `tag.change` for this.
-- **Clicks.** Nothing can click inside a headless tam-pane. Open panels with
-  `tam-dock shell toggle ID`, and leave real clicks to Fred.
+- **Pictures.** Only programs that tam-pane itself starts may take one. Run
+  `tam-pane msg -S SOCKET dispatch capture grim FILE` on the socket of the
+  desktop inside the showcase (the second line of its `session` file). A
+  picture of the outer desktop is sometimes black.
+- **Clicks and keys.** Nothing can click or type inside a headless tam-pane.
+  Open panels with `tam-dock shell toggle ID`, choose in a design's System
+  panel with `tam-dock shell designPick NAME`, and leave the rest to Fred.
 - **`tam-pane msg subscribe`** does not say when it is ready. Read the
   socket, as `window_events()` in the showcase does.
 - **While it runs**, `$XDG_RUNTIME_DIR/tam-workshop` holds `pane.log`,
