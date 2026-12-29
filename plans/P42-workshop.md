@@ -171,7 +171,7 @@ from the right group, and `build/tam-dock` contains no `TAM_DOCK_DESIGN`.
 the network's name or the volume.
 
 **Design.** As WS04, `TAM_DOCK_DESIGN=named`. Everything without a place on
-the dock is still in one list, as in Essentials. Glance (WS11) already
+the dock is still in one list, as in Essentials. The dock (WS11) already
 shows words. Words must not make the items
 move about when they change: give each one a steady width.
 
@@ -298,7 +298,9 @@ work.
 
 Fred likes Glance best (2026-12-28). At his request it now ends with the
 version, which opens the components and their release notes, and a gear for
-the controls (tam-twig 0.4.89). He has not tried that yet.
+the controls (tam-twig 0.4.89). On his word it is the dock itself since
+tam-twig 0.4.93, so the workshop shows Today, Essentials and Windows. He
+has not tried that yet.
 
 ## Trying it
 
