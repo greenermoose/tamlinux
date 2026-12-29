@@ -296,6 +296,10 @@ tam-twig `plans/P17-workshop.md`. They replace Quiet. Fred tries them in
 `tam-workshop` and chooses one. Building it into the real dock is separate
 work.
 
+Fred likes Glance best (2026-12-28). At his request it now ends with the
+version, which opens the components and their release notes, and a gear for
+the controls (tam-twig 0.4.89). He has not tried that yet.
+
 ## Trying it
 
 `tam-workshop` starts it. On `bosgame` a development copy is in `~/.local`.
