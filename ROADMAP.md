@@ -110,6 +110,9 @@ Goals approved on 2026-12-26.
   and graphical programs use `tam-atom`. Both support keyboard and mouse.
   Programs share key files that reload on request. Use `g` for guidance,
   `Ctrl+G` when typing and `Meta+G` on the desktop or in `tam-balm`.
+- **Craft, delight and Easter eggs.** Beta testers are delighted using
+  Tamlinux. Every UI/UX element is well crafted and best in class, with
+  playful touches, small animations and Easter eggs where they fit naturally.
 - **Files.** `tam-file`, `tam-view`, `tam-dump` and `tam-open` work together
   to browse and open any file.
 - **Email, as a preview.** `tam-clif` and `tam-ring` start with download only,
