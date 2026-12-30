@@ -142,9 +142,11 @@ milestone IDs and the history of tested candidates when targets change.
 | 0.9.3 | M14, M17 | Accept download-only mail on Alpine and a systemd system. Start `tam-balm` with `tam-clam` at console login, with a tested way back to the login shell. |
 | 0.9.4 | M15 | Open, copy, move, rename, delete and restore files. |
 | 0.9.5 | M16 | Prove idle and sleep locking separately from desktop and laptop fixes. |
+| 0.9.6 | M23 | One command works as text and as a window. `tam-view` and `tam-file` do it first, from both Go menus. |
 | 0.9.7 | M18 | Simplify `tam`, preserve old commands and provide offline contextual help. |
-| 0.9.8 | M20 | Finish the last three applets and accept all six. Accept the remaining programs independently of mail. Accept marks and moves before sending. |
-| 0.9.9 | M21 | Finish repository reviews, prove one delivery on all four rootstocks and the fleet, then Run and Release. |
+| 0.9.8 | M20 | Finish the last three applets and accept all six. Accept marks and moves in mail before sending. |
+| 0.9.9 | M24 | The other eight programs work as text and as windows. Accept each one, independently of mail. |
+| 0.9.10 | M21 | Finish repository reviews, prove one delivery on all four rootstocks and the fleet, then Run and Release. |
 
 Review each repository as it changes. Check portability early, starting with
 Alpine. Repeat the fresh-clone checks at the final pins on Alpine, Arch,
