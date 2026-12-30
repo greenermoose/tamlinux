@@ -1,4 +1,4 @@
-#!/usr/bin/env lua
+#!/usr/bin/env lua5.5
 -- SPDX-License-Identifier: GPL-3.0-or-later
 -- Run: lua tools/test-fresh-clone.lua
 -- fresh-clone must pass a good sample, report broken ones and keep secrets of

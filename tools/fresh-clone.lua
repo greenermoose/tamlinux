@@ -1,4 +1,4 @@
-#!/usr/bin/env lua
+#!/usr/bin/env lua5.5
 -- SPDX-License-Identifier: GPL-3.0-or-later
 -- Clone every component at its pin, then build, test and install each into a
 -- throwaway prefix. See README-tools.
@@ -137,7 +137,7 @@ if not lua then
   local text = release and release:read("a") or ""
   if release then release:close() end
   local arch = ("\n" .. text):match('\nID="?arch"?\n') ~= nil
-  lua = (not arch and capture("command -v lua5.5")) and "lua5.5" or "lua"
+  lua = "lua5.5"
 end
 
 -- Nothing from the caller's session: no display, bus, config or home.

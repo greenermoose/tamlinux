@@ -1,4 +1,4 @@
-#!/usr/bin/env lua
+#!/usr/bin/env lua5.5
 -- SPDX-License-Identifier: GPL-3.0-or-later
 -- One process per measurement so the child high-water mark starts at zero.
 -- Linux LP64, Lua 5.5 with tam-moon's ffi module on the measuring host.
