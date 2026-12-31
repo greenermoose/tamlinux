@@ -5,7 +5,8 @@ Updated: 2026-12-31, with W151
 STATE
 
   W151 records what each repository holds after the GitLab move
-  (plans/P02-0.10-gitlab-cutover.md, D373). No code has moved.
+  (plans/P02-0.10-gitlab-cutover.md, D373) and plans the website
+  (plans/P45-tam-site.md). No code has moved.
 
   W149 on dev. Newport Beauty 0.9.3 size work is under way: tam-bud
   0.120.0 (W155) adds tam grow size and trims staged Arch builds
