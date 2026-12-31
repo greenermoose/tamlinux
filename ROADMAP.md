@@ -168,6 +168,11 @@ a swag store, and make the Tamlinux-only public beta announcement. The Alpine,
 Void and Gentoo rootstocks joined Arch in Bear Swamp 0.8.8 to 0.8.10, and
 Alpine is the preferred one (D309, D317, D350).
 
+In 0.10 `tamlinux` becomes the installer and the only repository people clone,
+`tam-bud` holds the `tam` command, `tam-alot` holds the whole Guide, and a new
+`tam-site` holds the website (D373). See
+[P02-0.10-gitlab-cutover.md](plans/P02-0.10-gitlab-cutover.md).
+
 <a id="10--distribution"></a>
 
 ### Phase PH07: Craftsbury Flats distribution (1.0.0)

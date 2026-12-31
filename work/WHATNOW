@@ -1,8 +1,11 @@
 WHATNOW
 
-Updated: 2026-12-28, with W150
+Updated: 2026-12-31, with W151
 
 STATE
+
+  W151 records what each repository holds after the GitLab move
+  (plans/P02-0.10-gitlab-cutover.md, D373). No code has moved.
 
   W149 on dev. Newport Beauty 0.9.3 size work is under way: tam-bud
   0.120.0 (W155) adds tam grow size and trims staged Arch builds
@@ -45,6 +48,7 @@ NEXT
   3. For keyboard actions, follow plans/P40-keyboard-actions.md.
      P35 and P37 through P39 cover the other desktop work.
   4. For the workshop, follow plans/P42-workshop.md.
+  5. After the 0.9 Release, start the GitLab split at P02 milestone 1.
 
 WAITING FOR FRED
 

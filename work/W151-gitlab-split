@@ -1,0 +1,34 @@
+W151 WHAT EACH REPOSITORY HOLDS AFTER THE GITLAB MOVE
+
+Date: 2026-12-31
+AI harness: Claude Code 2.1.358
+AI model: claude-opus-5-6
+Commits: the one that adds this record
+
+GUIDANCE
+
+  Fred: "the tamlinux repo on GitLab should be the only one people need to
+  clone to get started." "I'm not sure we've created the right repo
+  structure for that code. In particular, what to include and move around
+  in these four repos is what I'd like you to ponder, then propose a
+  split for GitLab that makes more sense than what we're doing now".
+  He accepted the proposed split, tam-site as an exception to the rule on
+  new repositories, the group name tamlinux, and making the GitHub
+  repositories read-only after the move.
+
+DONE
+
+  - Rewrote plans/P02-0.10-gitlab-cutover.md with the split, the current
+    repository list (tam-balm, tam-giza, tam-lets, tam-taos and tam-site
+    added), the four install commands and the order of work (D373).
+  - Closed P02's two open points: what tam-bud does at boot, and what
+    happens to the GitHub repositories.
+  - Pointed phase PH06 in ROADMAP.md at the split.
+
+FAILED
+
+  - Nothing. No code moved and nothing was built.
+
+HANDOFF
+
+  - No code moves until the 0.9 Release. Then start at P02 milestone 1.
