@@ -1,0 +1,48 @@
+Tamlinux 0.9.5 version notes
+
+Changes since Tamlinux 0.9.4.
+
+- Every component now uses lua5.5 in its Makefiles, shebangs and
+  scripts so builds and helpers behave the same on Alpine, Arch,
+  Gentoo and Void.
+- tam-atom 0.6.38: standard window header and close X, document, list
+  and character-grid widgets, sticky hover and click-locked scrollbars,
+  modal dialogs, and live theme reload via inotify.
+- tam-edit 1.7.1: runs on the shared terminal interface and opens in a
+  window on the character grid when started on the desktop; --tui and
+  --gui choose explicitly.
+- tam-file 0.4.3: collapsible explorer redesign and windowed mode with
+  the standard header.
+- tam-view 0.5.2, tam-keys 0.3.11, tam-math 0.1.7 and tam-taos 0.2.3:
+  start in windows with the standard header; tam-view also installs a
+  .desktop entry and asks for a file when started from a menu.
+- tam-balm 0.7.0 and tam-pane 0.9.36: switch directly with Meta+Grave,
+  cover displays until the login password is typed, and cover sleep and
+  idle locking with power commands in Go. tam-pane also swallows
+  tam-last behind launched GUI windows, adds workspace tags to launch
+  notices, and fixes rejected selection sources.
+- tam-hide 0.5.0: idle and sleep locking across all four rootstocks,
+  plus tam-hide --tui for terminal covers.
+- tam-twig 0.4.112: Meta+Grave text mode, offline User Guide browser in
+  the version panel, structured Quick Launch modal editor, Settings Find
+  filter and grouped rail, consistent left-click pin/toggle on dock
+  items, cross-output empty-bar dismissal, live theme reload, and
+  tam-workshop-showcase launching tam-file --gui directly.
+- tam-last 0.3.31: standard close X, active Tamlinux theme palette, and
+  live SIGUSR1 theme reload.
+- tam-lets 0.4.4: standard close X, dock pin handling, and
+  column-aligned agents rail.
+- tam-knox 1.4.0: reloads shared key files in the running workbench.
+- tam-stem 0.3.47: windowed tam-open, TAM_BALM_LINK_FD handoff, atom
+  and tam-last theme templates with live reload, and zombie-safe process
+  checks in tam-workshop tests.
+- libtam 0.63.0: text-or-window selection, shared keys, unwrapped
+  Markdown and source readers, and tam_sv_list_contains.
+- tam 0.124.7: Grow builds windowed programs with tam-atom, fixes B8
+  desktop checks and running-version prune protection, and describes
+  tam-pane as a tiling Wayland compositor.
+- tam-moon 0.9.1: keeps compare-script outputting "lua" as the
+  recommendation token when Lua is faster.
+- tam-alot 0.191.3, tam-clam 0.5.4, tam-clif 0.6.5, tam-dump 0.5.5,
+  tam-glot 0.1.3, tam-grid 1.2.2 and tam-ring 0.4.11: lua5.5 updates
+  only.

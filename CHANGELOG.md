@@ -6,6 +6,25 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 as defined in [`VERSIONING.md`](VERSIONING.md).
 
+## [0.9.5]
+
+- Every component now uses `lua5.5` in its Makefiles, shebangs and scripts across Alpine, Arch, Gentoo and Void.
+- tam-atom 0.6.38: standard window header and close X, document, list and character-grid widgets, sticky hover and click-locked scrollbars, modal dialogs, and live theme reload via inotify.
+- tam-edit 1.7.1: shared terminal interface and windowed mode on the character grid; `--tui` and `--gui` choose explicitly.
+- tam-file 0.4.3: collapsible explorer redesign and windowed mode with the standard header.
+- tam-view 0.5.2, tam-keys 0.3.11, tam-math 0.1.7 and tam-taos 0.2.3: windowed startup with the standard header; `tam-view` installs a `.desktop` entry and prompts for a file from a menu.
+- tam-balm 0.7.0 and tam-pane 0.9.36: `Meta+Grave` switching over `TAM_BALM_LINK_FD`, login password display covers, sleep/idle locking and power commands in Go, `tam-last` swallowing for tiled GUI launches, workspace tags on launch notices, and clipboard rejection fix.
+- tam-hide 0.5.0: idle and sleep locking across all four rootstocks plus `tam-hide --tui`.
+- tam-twig 0.4.112: `Meta+Grave` text mode, offline User Guide browser, Quick Launch modal editor, Settings Find filter and grouped rail, consistent dock pin/toggle clicks, cross-output empty-bar dismissal, live theme reload, and `tam-workshop-showcase` launching `tam-file --gui` directly.
+- tam-last 0.3.31: standard close X, active theme palette, and live `SIGUSR1` theme reload.
+- tam-lets 0.4.4: standard close X, dock pin handling, and column-aligned agents rail.
+- tam-knox 1.4.0: reloads shared key files in the running workbench.
+- tam-stem 0.3.47: windowed `tam-open`, `TAM_BALM_LINK_FD` handoff, atom and `tam-last` theme templates with live reload, and zombie-safe `tam-workshop` process checks.
+- libtam 0.63.0: text-or-window selection, shared keys, unwrapped Markdown and source readers, and `tam_sv_list_contains`.
+- tam 0.124.7: Grow builds windowed programs with `tam-atom`, fixes B8 desktop checks and running-version prune protection, and describes `tam-pane` as a tiling Wayland compositor.
+- tam-moon 0.9.1: restores `recommend = "lua"` in `tools/compare-script`.
+- Delivery: `deliveries/tamlinux-0.9.5.json`. `tam-alot`, `tam-clam`, `tam-clif`, `tam-dump`, `tam-glot`, `tam-grid` and `tam-ring` changed only for `lua5.5`.
+
 ## [0.9.4]
 
 - tam-twig 0.4.100: the dock is now Glance. Workspaces are at the left, the clock, weather and tides in the middle, and a gear at the right in place of Overflow. The gear's page has every control. The Go menu opens its sections on hover, grows to the full display and has a System section. The version opens a list of the components and their notes.
