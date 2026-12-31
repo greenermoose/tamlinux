@@ -21,7 +21,7 @@ as defined in [`VERSIONING.md`](VERSIONING.md).
 - tam-knox 1.4.0: reloads shared key files in the running workbench.
 - tam-stem 0.3.47: windowed `tam-open`, `TAM_BALM_LINK_FD` handoff, atom and `tam-last` theme templates with live reload, and zombie-safe `tam-workshop` process checks.
 - libtam 0.63.0: text-or-window selection, shared keys, unwrapped Markdown and source readers, and `tam_sv_list_contains`.
-- tam 0.124.7: Grow builds windowed programs with `tam-atom`, fixes B8 desktop checks and running-version prune protection, and describes `tam-pane` as a tiling Wayland compositor.
+- tam 0.124.8: Grow builds windowed programs with `tam-atom`, fixes B8 desktop checks and running-version prune protection, describes `tam-pane` as a tiling Wayland compositor, and accepts `tam-alot` `f95a1347aaf7`.
 - tam-moon 0.9.1: restores `recommend = "lua"` in `tools/compare-script`.
 - Delivery: `deliveries/tamlinux-0.9.5.json`. `tam-alot`, `tam-clam`, `tam-clif`, `tam-dump`, `tam-glot`, `tam-grid` and `tam-ring` changed only for `lua5.5`.
 

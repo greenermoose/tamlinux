@@ -38,9 +38,10 @@ Changes since Tamlinux 0.9.4.
   checks in tam-workshop tests.
 - libtam 0.63.0: text-or-window selection, shared keys, unwrapped
   Markdown and source readers, and tam_sv_list_contains.
-- tam 0.124.7: Grow builds windowed programs with tam-atom, fixes B8
-  desktop checks and running-version prune protection, and describes
-  tam-pane as a tiling Wayland compositor.
+- tam 0.124.8: Grow builds windowed programs with tam-atom, fixes B8
+  desktop checks and running-version prune protection, describes
+  tam-pane as a tiling Wayland compositor, and accepts tam-alot
+  f95a1347aaf7.
 - tam-moon 0.9.1: keeps compare-script outputting "lua" as the
   recommendation token when Lua is faster.
 - tam-alot 0.191.3, tam-clam 0.5.4, tam-clif 0.6.5, tam-dump 0.5.5,
