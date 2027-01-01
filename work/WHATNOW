@@ -1,13 +1,12 @@
 WHATNOW
 
-Updated: 2027-01-01, with W152
+Updated: 2027-01-01, with W153
 
 STATE
 
   W152 adds tools/check-prefixes.lua, which proves that each component
-  builds only with the libtam and tam-atom it is given. tam-edit, tam-file,
-  tam-giza, tam-lets and tam-twig still fail it. Fix their Makefiles when
-  their claims are free, as in tam-clif 0.6.7 and tam-math 0.1.9.
+  builds only with the libtam and tam-atom it is given. W153 fixed the last
+  five, and all 22 components pass.
 
   W151 records what each repository holds after the GitLab move
   (plans/P02-0.10-gitlab-cutover.md, D373) and plans the website

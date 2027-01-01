@@ -57,6 +57,9 @@ builds each component twice:
                   broken.
   nothing named   ~/.local is good. The checkouts beside it are broken.
 
+For tam-twig it also runs "make install" into the work folder, which builds
+parts that "make" does not.
+
 A component that uses a broken copy fails, and the report says which. Your
 own ~/.local and clones are only read. tam-zest is left out: it builds for
 other systems and downloads packages. It takes about a minute on 16

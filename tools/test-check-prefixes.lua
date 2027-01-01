@@ -91,6 +91,8 @@ INCLUDES = -I$(ATOM_PREFIX)/include -I$(LIBTAM_PREFIX)/include
 LIBRARIES = ../tam-atom/build/libatom.a $(LIBTAM_PREFIX)/lib/libtam.a
 all:]] .. LINK)
 program("broken", "# libtam\nall:\n\tfalse\n")
+sample("inner", { Makefile = "all:\n\t$(MAKE) -C src/one\n", ["src/one/main.c"] = MAIN,
+  ["src/one/Makefile"] = "INCLUDES = -I../../../tam-atom/include -I$(HOME)/.local/include\nall:" .. LINK })
 sample("unrelated", { Makefile = "all:\n\tfalse\n" })
 -- Uncommitted work is not checked.
 assert(run("echo 'not a makefile' >" .. quote(root .. "/source/good/Makefile")))
@@ -108,9 +110,10 @@ expect(out, "home-headers", "FAIL folders named: uses ~/.local")
 expect(out, "home-archive", "FAIL folders named: uses ~/.local")
 expect(out, "neighbour", "FAIL folders named: uses the checkout beside it; nothing named: uses the checkout beside it")
 expect(out, "neighbour-archive", "FAIL folders named: uses the checkout beside it")
+expect(out, "inner", "FAIL folders named: uses the checkout beside it")
 expect(out, "broken", "does not build")
 assert(not out:find("unrelated", 1, true), out)
-assert(out:find("5 of 6 failed", 1, true), out)
+assert(out:find("6 of 7 failed", 1, true), out)
 local logs = out:match("Logs: (/tmp/tam%-prefixes%.%w+)/logs")
 assert(logs, out)
 run("rm -rf -- " .. quote(logs))

@@ -83,7 +83,7 @@ end
 -- tam-zest builds for other systems and downloads packages to do it.
 local SKIP = { ["libtam"] = true, ["tam-atom"] = true, ["tam-zest"] = true }
 
--- A component is checked when its Makefile mentions either library.
+-- A component is checked when one of its Makefiles mentions either library.
 local names, wanted = {}, nil
 if options.only then
   wanted = {}
@@ -91,7 +91,7 @@ if options.only then
 end
 for name in (capture("ls " .. quote(source)) or ""):gmatch("[^\n]+") do
   if not SKIP[name] and (not wanted or wanted[name])
-    and run("git -C " .. quote(clone_of(name)) .. " show HEAD:Makefile 2>/dev/null | grep -qiE 'libtam|tam-atom'") then
+    and run("git -C " .. quote(clone_of(name)) .. " grep -qiE 'libtam|tam-atom' HEAD -- Makefile 'src/**/Makefile' 2>/dev/null") then
     names[#names + 1] = name
   end
   if wanted then wanted[name] = nil end
@@ -161,6 +161,8 @@ end
 -- Each component is built twice, from separate copies so that both can run
 -- at once: with the folders named, and with nothing named.
 local GOALS = { ["tam-bud"] = "command" }
+-- Parts of tam-twig are built only by its install.
+local STAGED = { ["tam-twig"] = true }
 local MODES = {
   { id = "named", text = "folders named", home = broken_home, settings = given },
   { id = "default", text = "nothing named", home = good_home, settings = "" },
@@ -176,7 +178,7 @@ for _, mode in ipairs(MODES) do
   for _, name in ipairs(names) do
     copy(name, place)
     local base = logs .. "/" .. name .. "." .. mode.id
-    write(base .. ".sh", make(place .. "/" .. name, mode.home, GOALS[name] or "", mode.settings .. " -j" .. each)
+    write(base .. ".sh", make(place .. "/" .. name, mode.home, GOALS[name] or STAGED[name] and "install " .. quote("DESTDIR=" .. place .. "/out") or "", mode.settings .. " -j" .. each)
       .. " </dev/null >" .. quote(base .. ".log") .. " 2>&1 && echo ok >" .. quote(base .. ".ok") .. "\n")
     list[#list + 1] = base .. ".sh"
   end
