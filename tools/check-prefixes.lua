@@ -75,14 +75,6 @@ end
 local source = folder(options.source)
 local fixed = options.fixed and folder(options.fixed)
 
-local work = capture("mktemp -d /tmp/tam-prefixes.XXXXXX") or die("mktemp failed")
-local src, stage, logs = work .. "/src", work .. "/stage", work .. "/logs"
--- One home holds broken libraries; the other holds good ones.
-local broken_home, good_home = work .. "/broken-home", work .. "/good-home"
-for _, path in ipairs({ src, stage, logs, broken_home, good_home }) do
-  assert(run("mkdir -p " .. quote(path)))
-end
-
 local function clone_of(name)
   if fixed and run("test -e " .. quote(fixed .. "/" .. name .. "/.git")) then return fixed .. "/" .. name end
   return source .. "/" .. name
@@ -106,6 +98,14 @@ for name in (capture("ls " .. quote(source)) or ""):gmatch("[^\n]+") do
 end
 if wanted and next(wanted) then die("no clone of " .. next(wanted) .. " in " .. source) end
 if #names == 0 then die("nothing to check in " .. source) end
+
+local work = capture("mktemp -d /tmp/tam-prefixes.XXXXXX") or die("mktemp failed")
+local src, stage, logs = work .. "/src", work .. "/stage", work .. "/logs"
+-- One home holds broken libraries; the other holds good ones.
+local broken_home, good_home = work .. "/broken-home", work .. "/good-home"
+for _, path in ipairs({ src, stage, logs, broken_home, good_home }) do
+  assert(run("mkdir -p " .. quote(path)))
+end
 
 local function copy(name, into)
   local target = into .. "/" .. name

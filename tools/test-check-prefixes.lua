@@ -124,7 +124,9 @@ assert(run("mkdir " .. quote(root .. "/fixed") .. " && cp -a " .. quote(root .. 
 out, ok = capture(command .. " --only neighbour --fixed " .. quote(root .. "/fixed") .. " 2>&1")
 assert(ok, out)
 
+local before = capture("ls -d /tmp/tam-prefixes.* 2>/dev/null")
 out, ok = capture(command .. " --only absent 2>&1")
+assert(capture("ls -d /tmp/tam-prefixes.* 2>/dev/null") == before, "left a folder behind")
 assert(not ok and out:find("no clone of absent", 1, true), out)
 
 run("rm -rf -- " .. quote(root))
