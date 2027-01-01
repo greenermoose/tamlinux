@@ -39,3 +39,31 @@ tam-moon's ffi module. Run nothing else at the same time, and compare
 medians of three runs. --lock takes another list of pins.
 
 Test the tool itself with "lua tools/test-fresh-clone.lua".
+
+
+CHECK-PREFIXES
+
+Proves that each component builds with the libtam and tam-atom it is given,
+and with no other copy.
+
+  lua5.5 tools/check-prefixes.lua
+
+It copies the last commit of every clone beside this one into a new folder
+under /tmp and plants broken libraries where a build must not look. Then it
+builds each component twice:
+
+  folders named   LIBTAM_PREFIX and ATOM_PREFIX name good libraries. The
+                  copies in ~/.local and in the checkouts beside it are
+                  broken.
+  nothing named   ~/.local is good. The checkouts beside it are broken.
+
+A component that uses a broken copy fails, and the report says which. Your
+own ~/.local and clones are only read. tam-zest is left out: it builds for
+other systems and downloads packages. It takes about a minute on 16
+processors. The exit status is as for fresh-clone.
+
+Run it after changing how a Makefile finds a library, and before pinning a
+new component. To try a fix before committing it to the shared clone, name a
+folder of fixed clones with --fixed.
+
+Test the tool itself with "lua5.5 tools/test-check-prefixes.lua".
