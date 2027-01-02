@@ -147,9 +147,10 @@ milestone IDs and the history of tested candidates when targets change.
 | 0.9.5 | M16 | Prove idle and sleep locking separately from desktop and laptop fixes. |
 | 0.9.6 | M23 | One command works as text and as a window. `tam-view` and `tam-file` do it first, from both Go menus. |
 | 0.9.7 | M18 | Simplify `tam`, preserve old commands and provide offline contextual help. |
-| 0.9.8 | M20 | Finish the last three applets and accept all six. Accept marks and moves in mail before sending. |
-| 0.9.9 | M24 | The other eight programs work as text and as windows. Accept each one, independently of mail. |
-| 0.9.10 | M21 | Finish repository reviews, prove one delivery on all four rootstocks and the fleet, then Run and Release. |
+| 0.9.8 | M20 | Finish the last three applets and accept all six. Mail stays download only. |
+| 0.9.9 | M24 | The other programs work as text and as windows. Accept each one, independently of mail. |
+| 0.9.10 | M25 | Ready for beta testers: everyday files and printing, the first ten minutes, a way back, bug reports, a security review and an install by someone else. |
+| 0.9.11 | M21 | Finish repository reviews, prove one delivery on all four rootstocks and the fleet, then Run and Release. |
 
 Review each repository as it changes. Check portability early, starting with
 Alpine. Repeat the fresh-clone checks at the final pins on Alpine, Arch,
@@ -163,8 +164,8 @@ every supported host, on the final 0.9 delivery (moved from 0.8.12, D353).
 
 ### Phase PH06: Nash Pendula migration, website and beta (0.10)
 
-Move the repositories from GitHub to GitLab, bring `tamlinux.org` online with
-a swag store, and make the Tamlinux-only public beta announcement. The Alpine,
+Move the repositories from GitHub to GitLab, offer x86_64 binaries with each
+release, bring `tamlinux.org` online, and make the Tamlinux-only public beta announcement. The Alpine,
 Void and Gentoo rootstocks joined Arch in Bear Swamp 0.8.8 to 0.8.10, and
 Alpine is the preferred one (D309, D317, D350).
 
@@ -179,7 +180,7 @@ In 0.10 `tamlinux` becomes the installer and the only repository people clone,
 
 | Version | Milestone | Status |
 | --- | --- | --- |
-| **1.0.0** | Squash bugs and polish rough edges reported by beta testers; distribute Tamlinux through AUR and the project website. | Planned |
+| **1.0.0** | Squash bugs and polish rough edges reported by beta testers; distribute Tamlinux through AUR and the project website; open a swag store. | Planned |
 
 ### Phase PH08: Other distributions and minimal base (1.1–1.3) — [P03-base-operating-system.md](plans/P03-base-operating-system.md)
 

@@ -1,7 +1,7 @@
 # P45 · The tamlinux.org website (`tam-site`)
 
 - **Phase:** PH06
-- **Status:** Planned for 0.10 Nash Pendula, as milestone 6 of
+- **Status:** Planned for 0.10 Nash Pendula, as milestone 7 of
   [P02](P02-0.10-gitlab-cutover.md). Nothing is built yet.
 
 `tam-site` is a new repository in <https://gitlab.com/tamlinux>. It holds
@@ -23,10 +23,10 @@ the website, and GitLab Pages builds and hosts it at tamlinux.org.
   try it or install it.
 - **Try it:** clone and run `tam-zest`.
 - **Install it:** choose a rootstock (Alpine is preferred), save your files,
-  wipe the computer, install the rootstock, then the four commands.
+  wipe the computer, install the rootstock, then the four commands or the
+  release's binaries.
 - **Guide:** every page from `tam-alot`.
 - **Source and help:** links to the repositories and how to report a bug.
-- **Store:** a link to the swag store.
 
 The install and wipe steps are Guide pages in `tam-alot`. The site takes
 them from there and never keeps its own copy.
@@ -56,13 +56,13 @@ them from there and never keeps its own copy.
    GitLab gives, point the domain at Pages and turn on its automatic Let's
    Encrypt certificate. GitLab's guide allows one A or CNAME record for the
    domain and no AAAA record.
-6. **SI06: Store link.** After Fred chooses a store.
+6. **SI06: Store link.** In 1.0, after Fred chooses a store.
 
 SI01 to SI03 can be built locally before the repositories move.
 
 ## Open points
 
-- Which swag store to use. GitLab Pages only serves files, so orders and
+- Which swag store to use in 1.0. GitLab Pages only serves files, so orders and
   payments need an outside service.
 - Where tamlinux.org is registered, and who changes its DNS records.
 - What the front page says and shows.
